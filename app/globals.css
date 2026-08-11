@@ -1,0 +1,667 @@
+@import "tailwindcss";
+
+/* ============================================================================
+   APNEDOCTORS DESIGN SYSTEM
+   ----------------------------------------------------------------------------
+   Foundation: warm-white clinical. Deep navy ink, muted blue-grey for the
+   second line of every headline, one restrained teal, cyan reserved strictly
+   for live/realtime state, amber strictly for attention.
+   Connective tissue (eyebrows, node labels, codes, timestamps) is monospace —
+   because this is infrastructure, and infrastructure labels its parts.
+   ========================================================================== */
+
+@theme {
+  /* --- ink ------------------------------------------------------------- */
+  --color-ink: #0a1220;
+  --color-ink-2: #16202f;
+  --color-muted: #5d6b7e;
+  --color-slate: #98a3b4;
+  --color-faint: #b7c0cb;
+
+  /* --- surfaces -------------------------------------------------------- */
+  --color-paper: #ffffff;
+  --color-warm: #f7f6f3;
+  --color-wash: #edf1f2;
+  --color-wash-2: #e4eaec;
+  --color-rule: #e2e7ea;
+  --color-rule-2: #eef1f3;
+
+  /* --- signal ---------------------------------------------------------- */
+  --color-vital: #0e7a63;
+  --color-vital-soft: #e7f2ef;
+  --color-live: #17b0c8;
+  --color-live-soft: #e4f5f8;
+  --color-alert: #b45309;
+  --color-alert-soft: #fbf0e4;
+
+  /* --- inverted (control plane only) ----------------------------------- */
+  --color-deep: #070c14;
+  --color-deep-2: #0e1521;
+  --color-deep-3: #161f2d;
+
+  /* --- type ------------------------------------------------------------ */
+  --font-sans: var(--font-onest), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, "SFMono-Regular", monospace;
+
+  /* --- geometry -------------------------------------------------------- */
+  --radius-chip: 8px;
+  --radius-inner: 14px;
+  --radius-card: 22px;
+  --radius-slab: 32px;
+
+  /* --- motion ---------------------------------------------------------- */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  :root {
+    --shadow-soft: 0 1px 2px rgba(10, 18, 32, 0.04),
+      0 10px 30px -14px rgba(10, 18, 32, 0.1);
+    --shadow-lift: 0 2px 4px rgba(10, 18, 32, 0.05),
+      0 22px 50px -20px rgba(10, 18, 32, 0.16);
+    --shadow-inset-rule: inset 0 0 0 1px var(--color-rule);
+
+    --gutter: 24px;
+    --container: 1240px;
+  }
+
+  * {
+    border-color: var(--color-rule);
+  }
+
+  /* Grid and flex children default to min-width:auto, so one long mono token
+     (a hospital code, a timestamp) can push a whole column past the viewport.
+     Content that genuinely must not shrink scrolls inside .rail instead. */
+  main :is(.grid, .flex) > * {
+    min-width: 0;
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    /* No global smooth scrolling: it makes the browser animate its own scroll
+       restoration on reload, so a page reopened mid-document visibly slides
+       for seconds. Anchor jumps are instant instead. */
+    scroll-padding-top: 96px;
+  }
+
+  body {
+    background: var(--color-wash);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 17px;
+    line-height: 1.6;
+    letter-spacing: -0.011em;
+  }
+
+  ::selection {
+    background: var(--color-ink);
+    color: #fff;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-vital);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-weight: 500;
+    letter-spacing: -0.035em;
+    line-height: 1.06;
+    text-wrap: balance;
+  }
+}
+
+/* ============================================================================
+   TYPE SCALE
+   ========================================================================== */
+
+/* Reserved for the opening statement of a page. Nothing else gets this size. */
+.t-hero {
+  font-size: clamp(3.25rem, 8.4vw, 7.25rem);
+  line-height: 0.94;
+  letter-spacing: -0.048em;
+  font-weight: 500;
+  text-wrap: balance;
+}
+
+.t-display {
+  font-size: clamp(2.75rem, 6.2vw, 4.75rem);
+  line-height: 1.01;
+  letter-spacing: -0.042em;
+  font-weight: 500;
+}
+
+.t-h1 {
+  font-size: clamp(2.25rem, 4.6vw, 3.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.038em;
+  font-weight: 500;
+}
+
+.t-h2 {
+  font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+  line-height: 1.1;
+  letter-spacing: -0.032em;
+  font-weight: 500;
+}
+
+.t-h3 {
+  font-size: clamp(1.25rem, 1.9vw, 1.5rem);
+  line-height: 1.25;
+  letter-spacing: -0.024em;
+  font-weight: 500;
+}
+
+.t-lead {
+  font-size: clamp(1.0625rem, 1.35vw, 1.1875rem);
+  line-height: 1.55;
+  letter-spacing: -0.012em;
+  color: var(--color-muted);
+}
+
+.t-body {
+  font-size: 1.0625rem;
+  line-height: 1.62;
+  color: var(--color-muted);
+}
+
+.t-small {
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  color: var(--color-muted);
+}
+
+/* The second line of a headline drops to slate. Used across every product
+   surface already — it is the house voice, not decoration. */
+.t-drop {
+  color: var(--color-slate);
+}
+
+/* ============================================================================
+   MICRO-LABEL — the mono connective tissue
+   ========================================================================== */
+
+.label {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  line-height: 1;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: var(--color-slate);
+}
+
+.label-sm {
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  line-height: 1;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: var(--color-slate);
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+
+/* ============================================================================
+   LAYOUT
+   ========================================================================== */
+
+.container-ad {
+  width: 100%;
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.container-wide {
+  width: 100%;
+  max-width: 1480px;
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.section {
+  padding-block: clamp(72px, 9vw, 128px);
+}
+
+.section-tight {
+  padding-block: clamp(56px, 6vw, 88px);
+}
+
+.rule-top {
+  border-top: 1px solid var(--color-rule);
+}
+
+/* ============================================================================
+   SURFACES
+   ========================================================================== */
+
+.card {
+  background: var(--color-paper);
+  border: 1px solid var(--color-rule);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-soft);
+}
+
+.card-inner {
+  background: var(--color-paper);
+  border: 1px solid var(--color-rule);
+  border-radius: var(--radius-inner);
+}
+
+.slab {
+  background: var(--color-paper);
+  border: 1px solid var(--color-rule);
+  border-radius: var(--radius-slab);
+  box-shadow: var(--shadow-lift);
+  overflow: hidden;
+}
+
+/* The warm panel, lifted from the product sign-in screens. */
+.panel-warm {
+  background: linear-gradient(158deg, #faf9f7 0%, #f5f4f1 52%, #f1f2f1 100%);
+}
+
+.panel-cool {
+  background: linear-gradient(158deg, #f6f9fa 0%, #eef3f5 100%);
+}
+
+/* ============================================================================
+   COMPONENTS
+   ========================================================================== */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  height: 44px;
+  padding-inline: 1.25rem;
+  border-radius: 999px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  letter-spacing: -0.014em;
+  white-space: nowrap;
+  transition: background 220ms var(--ease-out-expo),
+    color 220ms var(--ease-out-expo), border-color 220ms var(--ease-out-expo),
+    transform 220ms var(--ease-out-expo), box-shadow 220ms var(--ease-out-expo);
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn-primary {
+  background: var(--color-ink);
+  color: #fff;
+  box-shadow: 0 1px 2px rgba(10, 18, 32, 0.16),
+    0 12px 24px -14px rgba(10, 18, 32, 0.5);
+}
+
+.btn-primary:hover {
+  background: var(--color-ink-2);
+  box-shadow: 0 1px 2px rgba(10, 18, 32, 0.2),
+    0 16px 30px -14px rgba(10, 18, 32, 0.55);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--color-ink);
+  border: 1px solid var(--color-rule);
+}
+
+.btn-ghost:hover {
+  background: var(--color-paper);
+  border-color: #d3dade;
+}
+
+.btn-quiet {
+  background: transparent;
+  color: var(--color-muted);
+  padding-inline: 0.75rem;
+}
+
+.btn-quiet:hover {
+  color: var(--color-ink);
+}
+
+.btn-invert {
+  background: #fff;
+  color: var(--color-deep);
+}
+
+.btn-invert:hover {
+  background: #eef1f3;
+}
+
+.btn-invert-ghost {
+  background: transparent;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.btn-invert-ghost:hover {
+  border-color: rgba(255, 255, 255, 0.34);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* Status badge — VERIFIED / AWAITING / LIVE, straight from the product UI. */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  height: 24px;
+  padding-inline: 0.5rem;
+  border-radius: var(--radius-chip);
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.badge-vital {
+  background: var(--color-vital-soft);
+  color: var(--color-vital);
+}
+
+.badge-live {
+  background: var(--color-live-soft);
+  color: #0e7f92;
+}
+
+.badge-alert {
+  background: var(--color-alert-soft);
+  color: var(--color-alert);
+}
+
+.badge-neutral {
+  background: var(--color-wash);
+  color: var(--color-muted);
+}
+
+/* Status dot */
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  flex: none;
+}
+
+.dot-live {
+  background: var(--color-live);
+  box-shadow: 0 0 0 3px var(--color-live-soft);
+  animation: pulse-dot 2.6s var(--ease-out-expo) infinite;
+}
+
+.dot-vital {
+  background: var(--color-vital);
+  box-shadow: 0 0 0 3px var(--color-vital-soft);
+}
+
+.dot-alert {
+  background: var(--color-alert);
+  box-shadow: 0 0 0 3px var(--color-alert-soft);
+}
+
+.dot-idle {
+  background: var(--color-faint);
+}
+
+@keyframes pulse-dot {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.42;
+  }
+}
+
+/* Eyebrow: dot + mono label, the standard section opener */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Footer links: quiet by default, full white on hover. Small and dense —
+   a directory, not a menu. */
+.footer-link {
+  color: #7d8b9c;
+  transition: color 200ms var(--ease-out-expo);
+}
+
+.footer-link:hover {
+  color: #ffffff;
+}
+
+/* Mega-menu row hover. The tint is passed in per tone so the same markup works
+   on the light bar and over the dark hero. */
+.nav-item:hover {
+  background: var(--nav-hover);
+}
+
+/* Hairline grid backdrop — the technical substrate under hero + diagrams */
+.grid-field {
+  background-image: linear-gradient(
+      to right,
+      rgba(10, 18, 32, 0.045) 1px,
+      transparent 1px
+    ),
+    linear-gradient(to bottom, rgba(10, 18, 32, 0.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.grid-field-deep {
+  background-image: linear-gradient(
+      to right,
+      rgba(255, 255, 255, 0.05) 1px,
+      transparent 1px
+    ),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.fade-edges {
+  mask-image: radial-gradient(
+    ellipse 80% 68% at 50% 42%,
+    #000 38%,
+    transparent 100%
+  );
+}
+
+/* ============================================================================
+   LOADING & CONNECTION STATE
+   ----------------------------------------------------------------------------
+   Placeholders keep the geometry of the thing they stand in for, so nothing
+   jumps when the real content lands. The pulse is slow and low-contrast — a
+   waiting room, not a slot machine.
+   ========================================================================== */
+
+.skeleton {
+  position: relative;
+  overflow: hidden;
+  background: var(--color-wash-2);
+  border-radius: 6px;
+  animation: skeleton-breathe 2.4s var(--ease-out-expo) infinite;
+}
+
+.skeleton-line {
+  height: 0.75rem;
+  border-radius: 999px;
+}
+
+.skeleton-block {
+  border-radius: var(--radius-inner);
+}
+
+/* the sweep, only where there is enough surface to justify it */
+.skeleton-sweep::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.55) 50%,
+    transparent 100%
+  );
+  animation: skeleton-sweep 2.1s var(--ease-out-expo) infinite;
+}
+
+@keyframes skeleton-breathe {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.62;
+  }
+}
+
+@keyframes skeleton-sweep {
+  to {
+    transform: translateX(100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton {
+    animation: none;
+    opacity: 0.8;
+  }
+  .skeleton-sweep::after {
+    display: none;
+  }
+}
+
+/* ============================================================================
+   MOTION
+   ========================================================================== */
+
+/* Reveal only hides content once we know scripting is alive. Without the .js
+   class — scripting off, or the bundle never arrived — everything is simply
+   visible. Content must never depend on JS to be readable. */
+.js .reveal {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 760ms var(--ease-out-expo),
+    transform 760ms var(--ease-out-expo);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.js .reveal[data-shown="true"] {
+  opacity: 1;
+  transform: none;
+}
+
+/* Set when React has not hydrated in time — the page gives up on animating and
+   shows everything rather than sitting blank. */
+.reveal-bail .reveal {
+  opacity: 1 !important;
+  transform: none !important;
+  transition: none !important;
+}
+
+/* Signal travelling a connection line */
+@keyframes signal-travel {
+  0% {
+    offset-distance: 0%;
+    opacity: 0;
+  }
+  12% {
+    opacity: 1;
+  }
+  88% {
+    opacity: 1;
+  }
+  100% {
+    offset-distance: 100%;
+    opacity: 0;
+  }
+}
+
+@keyframes dash-flow {
+  to {
+    stroke-dashoffset: -160;
+  }
+}
+
+@keyframes trace-in {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes caret {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+.caret::after {
+  content: "";
+  display: inline-block;
+  width: 1px;
+  height: 1em;
+  margin-left: 2px;
+  background: currentColor;
+  vertical-align: -0.12em;
+  animation: caret 1.05s steps(1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* Hide scrollbars on horizontal rails without losing the scroll */
+.rail {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.rail::-webkit-scrollbar {
+  display: none;
+}
+
+/* Only fade the edge where the rail can actually overflow. On wide screens the
+   row fits, and a fade there just clips the last item for no reason. */
+@media (max-width: 767px) {
+  .rail-fade {
+    mask-image: linear-gradient(90deg, #000 0%, #000 88%, transparent 100%);
+    -webkit-mask-image: linear-gradient(
+      90deg,
+      #000 0%,
+      #000 88%,
+      transparent 100%
+    );
+  }
+}

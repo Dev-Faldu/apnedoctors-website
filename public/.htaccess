@@ -1,0 +1,55 @@
+# ApneDoctors — Apache config for shared hosting (GoDaddy cPanel).
+# Sits at the document root alongside index.html.
+
+# ---- HTTPS -----------------------------------------------------------------
+RewriteEngine On
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
+
+# ---- canonical host --------------------------------------------------------
+# Serve one hostname so links, caches and the service worker agree.
+RewriteCond %{HTTP_HOST} ^www\.apnedoctors\.in$ [NC]
+RewriteRule ^(.*)$ https://apnedoctors.in/$1 [R=301,L]
+
+# ---- error page ------------------------------------------------------------
+ErrorDocument 404 /404.html
+
+# ---- directory index -------------------------------------------------------
+DirectoryIndex index.html
+Options -Indexes
+
+# ---- caching ---------------------------------------------------------------
+<IfModule mod_expires.c>
+  ExpiresActive On
+
+  # Build output is content-hashed, so it can be cached hard.
+  <FilesMatch "\.(js|css|woff2|woff|ttf|svg|png|jpg|jpeg|webp|avif|ico)$">
+    ExpiresDefault "access plus 1 year"
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+
+  # HTML must revalidate or a deploy never reaches anyone.
+  <FilesMatch "\.html$">
+    ExpiresDefault "access plus 0 seconds"
+    Header set Cache-Control "public, max-age=0, must-revalidate"
+  </FilesMatch>
+</IfModule>
+
+<IfModule mod_headers.c>
+  # The worker itself must never be cached, or an update can never ship.
+  <Files "sw.js">
+    Header set Cache-Control "no-cache, no-store, must-revalidate"
+    Header set Service-Worker-Allowed "/"
+  </Files>
+
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+</IfModule>
+
+# ---- compression -----------------------------------------------------------
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css text/javascript \
+    application/javascript application/json image/svg+xml
+</IfModule>

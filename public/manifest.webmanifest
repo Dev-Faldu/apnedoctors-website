@@ -1,0 +1,20 @@
+{
+  "name": "ApneDoctors",
+  "short_name": "ApneDoctors",
+  "description": "The connected operating layer for healthcare.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#05080e",
+  "theme_color": "#05080e",
+  "lang": "en-IN",
+  "categories": ["medical", "health", "business"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
