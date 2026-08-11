@@ -39,9 +39,11 @@ createServer(async (req, res) => {
 
   try {
     const body = await readFile(file);
-    res.writeHead(200, {
-      "content-type": TYPES[extname(file)] ?? "application/octet-stream",
-    });
+    // the generated OG image has no extension; mirror what the hosts are told
+    const type = file.endsWith("opengraph-image")
+      ? "image/png"
+      : (TYPES[extname(file)] ?? "application/octet-stream");
+    res.writeHead(200, { "content-type": type });
     res.end(body);
   } catch {
     try {

@@ -19,6 +19,13 @@ ErrorDocument 404 /404.html
 DirectoryIndex index.html
 Options -Indexes
 
+# ---- generated OG image ----------------------------------------------------
+# Next writes it without a file extension, so Apache would serve it as
+# application/octet-stream and no social crawler would render the card.
+<Files "opengraph-image">
+  ForceType image/png
+</Files>
+
 # ---- caching ---------------------------------------------------------------
 <IfModule mod_expires.c>
   ExpiresActive On
