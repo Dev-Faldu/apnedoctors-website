@@ -1,9 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "nextjs",
-  "buildCommand": "next build",
-  "outputDirectory": "out",
-  "cleanUrls": false,
   "redirects": [
     {
       "source": "/platform/apnedoc",
@@ -58,7 +55,6 @@
       ]
     },
     {
-      "comment": "Next exports the generated OG image with no file extension, so the type has to be declared or crawlers refuse to render the card.",
       "source": "/opengraph-image",
       "headers": [
         { "key": "Content-Type", "value": "image/png" },

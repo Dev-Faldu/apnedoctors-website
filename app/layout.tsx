@@ -37,6 +37,10 @@ export const metadata: Metadata = {
   applicationName: "ApneDoctors",
   // resolved per page, so every route declares its own canonical
   alternates: { canonical: "./" },
+  /* The share card is a static /og.png rather than a generated
+     `opengraph-image` route: with trailingSlash on, the extensionless route
+     308-redirects and social crawlers drop the card. Regenerate it by
+     rendering the same composition and replacing public/og.png. */
   openGraph: {
     type: "website",
     siteName: "ApneDoctors",
@@ -44,11 +48,15 @@ export const metadata: Metadata = {
     url: "/",
     title: TITLE,
     description: DESCRIPTION,
+    images: [
+      { url: "/og.png", width: 1200, height: 630, alt: TITLE, type: "image/png" },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
+    images: ["/og.png"],
   },
   robots: {
     index: true,
