@@ -1,0 +1,1616 @@
+<title>ApneDoctors — Master Specification</title>
+<style>
+  /* ══════════════════════════════════════════════════════════════════════
+     APNEDOCTORS MASTER SPECIFICATION
+     A committed single-theme document: this is paper. Every colour is
+     painted explicitly so it holds on any host ground, light or dark.
+     ══════════════════════════════════════════════════════════════════ */
+
+  :root {
+    --ink: #0b0b0c;
+    --paper: #fcfcfb;
+    --wash: #f1f1ef;
+    --rule: #d8d8d6;
+    --rule-soft: #e8e8e6;
+    --grey: #6e6e70;
+    --faint: #a6a6a4;
+
+    --sans: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI",
+      Roboto, "Helvetica Neue", Arial, sans-serif;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua",
+      Georgia, "Times New Roman", serif;
+    --mono: ui-monospace, "SF Mono", SFMono-Regular, "Cascadia Mono", Menlo,
+      Consolas, "Liberation Mono", monospace;
+
+    --rail: 108px;
+    --measure: 68ch;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 17px;
+    line-height: 1.62;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection { background: var(--ink); color: var(--paper); }
+  :focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+
+  .wrap { max-width: 1080px; margin-inline: auto; padding-inline: 28px; }
+
+  /* ── type ─────────────────────────────────────────────────────────── */
+  h1, h2, h3, h4 {
+    font-family: var(--sans);
+    font-weight: 600;
+    letter-spacing: -0.032em;
+    line-height: 1.08;
+    text-wrap: balance;
+    margin: 0;
+  }
+
+  .mono {
+    font-family: var(--mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .lbl {
+    font-family: var(--mono);
+    font-size: 10.5px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--grey);
+    font-weight: 500;
+  }
+
+  p { margin: 0 0 1.05em; max-width: var(--measure); }
+  p:last-child { margin-bottom: 0; }
+  strong { font-weight: 600; }
+  em { font-style: italic; }
+
+  /* ── cover ────────────────────────────────────────────────────────── */
+  .cover {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 76px 0 64px;
+  }
+  .cover .lbl { color: #8e8e90; }
+
+  .cover h1 {
+    font-size: clamp(2.9rem, 7.2vw, 5.5rem);
+    letter-spacing: -0.045em;
+    line-height: 0.98;
+    margin: 30px 0 0;
+    color: #fff;
+  }
+  .cover h1 .dim { color: #7d7d80; }
+
+  .cover-lead {
+    font-size: 1.13rem;
+    color: #c9c9c7;
+    max-width: 56ch;
+    margin: 26px 0 0;
+  }
+
+  .trace { display: block; width: 100%; height: 62px; margin-top: 44px; }
+
+  .cover-meta {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 22px 28px;
+    margin-top: 44px;
+    padding-top: 26px;
+    border-top: 1px solid #2c2c2e;
+  }
+  .cover-meta div span { display: block; }
+  .cover-meta .v {
+    font-family: var(--mono);
+    font-size: 13px;
+    color: #eaeae8;
+    margin-top: 9px;
+  }
+
+  /* ── contents ─────────────────────────────────────────────────────── */
+  .toc { padding: 52px 0 8px; }
+  .toc ol { list-style: none; margin: 22px 0 0; padding: 0;
+    columns: 2; column-gap: 52px; }
+  .toc li { break-inside: avoid; margin-bottom: 2px; }
+  .toc a {
+    display: grid;
+    grid-template-columns: 34px 1fr;
+    gap: 12px;
+    padding: 7px 0;
+    border-bottom: 1px solid var(--rule-soft);
+    color: var(--ink);
+    text-decoration: none;
+    font-family: var(--sans);
+    font-size: 14.5px;
+    letter-spacing: -0.012em;
+  }
+  .toc a:hover { color: var(--grey); }
+  .toc a .n { font-family: var(--mono); font-size: 11.5px; color: var(--faint); padding-top: 2px; }
+
+  /* ── clause layout ───────────────────────────────────────────────── */
+  section.part { padding: 54px 0 8px; border-top: 2px solid var(--ink); margin-top: 46px; }
+  section.part > .wrap > .part-head { margin-bottom: 34px; }
+  .part-head h2 { font-size: clamp(1.8rem, 3.4vw, 2.6rem); margin-top: 12px; }
+  .part-head .sub { font-family: var(--sans); color: var(--grey);
+    font-size: 1.02rem; max-width: 60ch; margin-top: 14px; letter-spacing: -0.008em; }
+
+  .clause {
+    display: grid;
+    grid-template-columns: var(--rail) 1fr;
+    gap: 0 34px;
+    padding: 26px 0;
+    border-top: 1px solid var(--rule);
+    break-inside: avoid;
+  }
+  .clause:first-of-type { border-top: 1px solid var(--ink); }
+  .clause > .num { font-family: var(--mono); font-size: 12px; color: var(--faint);
+    letter-spacing: 0.04em; padding-top: 4px; }
+  .clause h3 { font-size: 1.16rem; letter-spacing: -0.02em; margin-bottom: 11px; }
+  .clause h4 { font-family: var(--sans); font-size: 0.94rem; font-weight: 600;
+    margin: 22px 0 9px; letter-spacing: -0.01em; }
+
+  /* ── tables ───────────────────────────────────────────────────────── */
+  .tw { overflow-x: auto; margin: 18px 0 4px; }
+  table { border-collapse: collapse; width: 100%; min-width: 460px;
+    font-family: var(--sans); font-size: 14px; letter-spacing: -0.008em; }
+  th {
+    text-align: left; font-family: var(--mono); font-size: 10px;
+    letter-spacing: 0.14em; text-transform: uppercase; color: var(--grey);
+    font-weight: 500; padding: 0 14px 9px 0; border-bottom: 1px solid var(--ink);
+    vertical-align: bottom;
+  }
+  td { padding: 11px 14px 11px 0; border-bottom: 1px solid var(--rule-soft);
+    vertical-align: top; line-height: 1.45; }
+  td:last-child, th:last-child { padding-right: 0; }
+  td .mono { font-size: 12.5px; }
+  tbody tr:last-child td { border-bottom: 1px solid var(--rule); }
+
+  /* ── lists ────────────────────────────────────────────────────────── */
+  ul.tight, ol.tight { margin: 12px 0 4px; padding-left: 0; list-style: none;
+    max-width: var(--measure); }
+  ul.tight li, ol.tight li {
+    display: grid; grid-template-columns: 22px 1fr; gap: 10px;
+    padding: 6px 0; font-family: var(--sans); font-size: 14.5px;
+    line-height: 1.5; letter-spacing: -0.008em;
+  }
+  ul.tight li::before { content: "—"; color: var(--faint); font-family: var(--mono); font-size: 12px; }
+  ol.tight { counter-reset: s; }
+  ol.tight li::before { counter-increment: s; content: counter(s, decimal-leading-zero);
+    font-family: var(--mono); font-size: 11px; color: var(--faint); padding-top: 3px; }
+
+  /* ── callouts ─────────────────────────────────────────────────────── */
+  .note {
+    border-left: 2px solid var(--ink); padding: 4px 0 4px 18px;
+    margin: 20px 0; max-width: var(--measure);
+  }
+  .note .lbl { display: block; margin-bottom: 7px; }
+  .note p { font-family: var(--sans); font-size: 14.5px; letter-spacing: -0.008em; }
+
+  .panel { background: var(--wash); padding: 22px 24px; margin: 20px 0;
+    border: 1px solid var(--rule); }
+  .panel .lbl { display: block; margin-bottom: 12px; }
+
+  .never { border: 2px solid var(--ink); padding: 24px 26px; margin: 24px 0; }
+
+  /* ── diagram ──────────────────────────────────────────────────────── */
+  .fig { margin: 26px 0 10px; }
+  .fig svg { display: block; width: 100%; height: auto; }
+  .fig figcaption { font-family: var(--mono); font-size: 10.5px;
+    letter-spacing: 0.14em; text-transform: uppercase; color: var(--grey);
+    margin-top: 12px; }
+
+  .flow { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 6px; }
+  .flow span {
+    font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.1em;
+    text-transform: uppercase; padding: 6px 10px; border: 1px solid var(--rule);
+    background: var(--paper);
+  }
+  .flow span.on { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+
+  /* ── footer ───────────────────────────────────────────────────────── */
+  footer.doc { background: var(--ink); color: #b9b9b7; margin-top: 60px;
+    padding: 44px 0; }
+  footer.doc .lbl { color: #7d7d80; }
+  footer.doc p { font-family: var(--sans); font-size: 14px; color: #b9b9b7;
+    max-width: 62ch; }
+
+  /* ── print ────────────────────────────────────────────────────────── */
+  @media print {
+    @page { size: A4; margin: 16mm 15mm 18mm; }
+    body { font-size: 10.2pt; line-height: 1.5; background: #fff; }
+    .wrap { max-width: none; padding-inline: 0; }
+    .cover { background: #000 !important; -webkit-print-color-adjust: exact;
+      print-color-adjust: exact; padding: 40px 26px; }
+    footer.doc { background: #000 !important; -webkit-print-color-adjust: exact;
+      print-color-adjust: exact; padding: 26px; }
+    section.part { break-before: page; padding-top: 24px; margin-top: 0; }
+    .toc { break-after: page; }
+    .clause { break-inside: avoid; padding: 16px 0; }
+    .fig, .panel, .never, table { break-inside: avoid; }
+    a { color: inherit; text-decoration: none; }
+    .noprint { display: none !important; }
+  }
+
+  @media (max-width: 720px) {
+    :root { --rail: 0px; }
+    .clause { grid-template-columns: 1fr; gap: 0; }
+    .clause > .num { padding-top: 0; margin-bottom: 8px; }
+    .toc ol { columns: 1; }
+    body { font-size: 16px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; transition: none !important; }
+  }
+</style>
+
+<!-- ═══════════════════════════════════════════════════════ COVER ═══ -->
+<header class="cover">
+  <div class="wrap">
+    <span class="lbl">ApneDoctors · Master Specification · Confidential</span>
+    <h1>Every point of care,<br /><span class="dim">one operating layer.</span></h1>
+    <p class="cover-lead">
+      The complete definition of ApneDoctors: what it is, who it serves, how a
+      visit travels through it, how a patient's record follows them between
+      hospitals, and what we will never claim.
+    </p>
+
+    <svg class="trace" viewBox="0 0 1200 62" fill="none" aria-hidden="true" preserveAspectRatio="none">
+      <path d="M0,40 l150,0 q22,-13 44,0 l40,0 l14,7 l15,-30 l15,46 l15,-22 l14,2 l58,0 q30,-17 60,0 l210,0 q22,-13 44,0 l40,0 l14,7 l15,-30 l15,46 l15,-22 l14,2 l58,0 q30,-17 60,0 l190,0"
+        stroke="#ffffff" stroke-opacity="0.5" stroke-width="1.6"
+        stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+
+    <div class="cover-meta">
+      <div><span class="lbl">Document</span><span class="v">APNEDOC-SPEC-001</span></div>
+      <div><span class="lbl">Revision</span><span class="v">v1.0</span></div>
+      <div><span class="lbl">Origin</span><span class="v">Rajkot, Gujarat, IN</span></div>
+      <div><span class="lbl">Status</span><span class="v">Working reference</span></div>
+    </div>
+  </div>
+</header>
+
+<!-- ══════════════════════════════════════════════════════ CONTENTS ═══ -->
+<nav class="toc">
+  <div class="wrap">
+    <span class="lbl">Contents</span>
+    <ol>
+      <li><a href="#p00"><span class="n">00</span><span>How to use this document</span></a></li>
+      <li><a href="#p01"><span class="n">01</span><span>What ApneDoctors is</span></a></li>
+      <li><a href="#p02"><span class="n">02</span><span>The problem being solved</span></a></li>
+      <li><a href="#p03"><span class="n">03</span><span>The ecosystem</span></a></li>
+      <li><a href="#p04"><span class="n">04</span><span>The care sequence</span></a></li>
+      <li><a href="#p05"><span class="n">05</span><span>ApneDoctors HQ</span></a></li>
+      <li><a href="#p06"><span class="n">06</span><span>ApneDoctors OS</span></a></li>
+      <li><a href="#p07"><span class="n">07</span><span>ApneDoc — clinical console</span></a></li>
+      <li><a href="#p08"><span class="n">08</span><span>ApneMeds — pharmacy</span></a></li>
+      <li><a href="#p09"><span class="n">09</span><span>The patient app</span></a></li>
+      <li><a href="#p10"><span class="n">10</span><span>QR check-in</span></a></li>
+      <li><a href="#p11"><span class="n">11</span><span>AI pre-screening</span></a></li>
+      <li><a href="#p12"><span class="n">12</span><span>Record portability &amp; consent</span></a></li>
+      <li><a href="#p13"><span class="n">13</span><span>Multi-tenant architecture</span></a></li>
+      <li><a href="#p14"><span class="n">14</span><span>Roles &amp; permissions</span></a></li>
+      <li><a href="#p15"><span class="n">15</span><span>Security &amp; privacy</span></a></li>
+      <li><a href="#p16"><span class="n">16</span><span>Brand &amp; voice</span></a></li>
+      <li><a href="#p17"><span class="n">17</span><span>Design system</span></a></li>
+      <li><a href="#p18"><span class="n">18</span><span>The website</span></a></li>
+      <li><a href="#p19"><span class="n">19</span><span>What we never claim</span></a></li>
+      <li><a href="#p20"><span class="n">20</span><span>Build status &amp; roadmap</span></a></li>
+      <li><a href="#p21"><span class="n">21</span><span>Glossary</span></a></li>
+    </ol>
+  </div>
+</nav>
+
+<!-- ═════════════════════════════════════════════════════════ 00 ═══ -->
+<section class="part" id="p00">
+  <div class="wrap">
+    <div class="part-head">
+      <span class="lbl">Part 00</span>
+      <h2>How to use this document</h2>
+      <p class="sub">This is the source of truth for ApneDoctors. It is written to be
+        read by a person and handed to a machine without modification.</p>
+    </div>
+
+    <div class="clause">
+      <span class="num">00.1</span>
+      <div>
+        <h3>What this is</h3>
+        <p>A single authoritative definition of the ApneDoctors product,
+          architecture, design language and editorial position. Where any other
+          artefact — a deck, a page, a ticket, a conversation — disagrees with
+          this document, this document is correct until it is amended here.</p>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">00.2</span>
+      <div>
+        <h3>Using it as a brief</h3>
+        <p>Hand the whole document to a designer, an engineer or a language
+          model with a single instruction:</p>
+        <div class="panel">
+          <span class="lbl">Instruction</span>
+          <p style="font-family: var(--mono); font-size: 13px; line-height: 1.6; margin: 0;">
+            Treat this specification as the complete and authoritative brief for
+            ApneDoctors. Do not invent facts, metrics, customers, partners or
+            certifications that do not appear here. Where something is not
+            specified, say so and ask, rather than filling the gap. Build to
+            Part 17 for anything visual and Part 19 for anything stated publicly.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">00.3</span>
+      <div>
+        <h3>Confidentiality</h3>
+        <p>Parts 05, 13, 14 and 20 describe internal systems, operating structure
+          and unbuilt work. They are not public. Nothing in this document about
+          equity, governance, founders' arrangements or named hospital
+          deployments may appear on a public surface. See Part 19.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════════════════════════════════════════════════ 01 ═══ -->
+<section class="part" id="p01">
+  <div class="wrap">
+    <div class="part-head">
+      <span class="lbl">Part 01</span>
+      <h2>What ApneDoctors is</h2>
+      <p class="sub">Positioning, in the words we use everywhere else.</p>
+    </div>
+
+    <div class="clause">
+      <span class="num">01.1</span>
+      <div>
+        <h3>The definition</h3>
+        <p><strong>ApneDoctors is healthcare infrastructure.</strong> It is one
+          multi-tenant platform beneath the hospital visit, connecting the
+          patient, the hospital, the clinician and the pharmacy so that they all
+          work from a single record.</p>
+        <p>It is not a doctor-booking marketplace, not a telemedicine app, not a
+          chatbot, and not hospital software with an AI feature bolted on. Those
+          are all components of it; none of them is the thing.</p>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">01.2</span>
+      <div>
+        <h3>The one-line</h3>
+        <p style="font-family: var(--sans); font-size: 1.5rem; letter-spacing: -0.03em; line-height: 1.2; font-weight: 600;">
+          Healthcare, connected.</p>
+        <p style="margin-top: 14px;">Supporting line: <em>the operating layer beneath
+          the visit — one record, carried from the front door to the pharmacy
+          counter.</em></p>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">01.3</span>
+      <div>
+        <h3>Who it serves</h3>
+        <div class="tw">
+          <table>
+            <thead><tr><th>Audience</th><th>Surface</th><th>What they get</th></tr></thead>
+            <tbody>
+              <tr><td>Patients</td><td class="mono">ApneDoctors</td><td>One health identity, check-in without a clipboard, an honest wait time, a record that follows them</td></tr>
+              <tr><td>Doctors</td><td class="mono">ApneDoc</td><td>A queue built from who actually arrived, and a patient who is already understood</td></tr>
+              <tr><td>Hospitals</td><td class="mono">ApneDoctors OS</td><td>A configured environment where the whole floor runs on one record</td></tr>
+              <tr><td>Pharmacies</td><td class="mono">ApneMeds</td><td>Prescriptions that arrive verified, priced and stock-checked</td></tr>
+              <tr><td>ApneDoctors</td><td class="mono">ApneDoctors HQ</td><td>The control plane that provisions and operates the network</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">01.4</span>
+      <div>
+        <h3>Market and origin</h3>
+        <p>India first, Rajkot first. The product is designed around how Indian
+          hospitals actually run — walk-ins outnumbering appointments, mixed
+          paper and digital records, multilingual patients, and a pharmacy
+          counter that is part of the building rather than a separate business.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════════════════════════════════════════════════ 02 ═══ -->
+<section class="part" id="p02">
+  <div class="wrap">
+    <div class="part-head">
+      <span class="lbl">Part 02</span>
+      <h2>The problem being solved</h2>
+      <p class="sub">Stated precisely, because everything downstream is justified by it.</p>
+    </div>
+
+    <div class="clause">
+      <span class="num">02.1</span>
+      <div>
+        <h3>The gaps are between the systems</h3>
+        <p>Almost nothing in a hospital fails inside a department. It fails in the
+          space between two of them, where information is re-entered by a person.
+          Reception retypes what the patient said. The doctor asks again. The
+          counter reads handwriting off a photograph. Finance reconciles at the
+          end of the day.</p>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">02.2</span>
+      <div>
+        <h3>The four failures</h3>
+        <ol class="tight">
+          <li>A patient's history restarts at every front desk, so it is collected again, badly, under time pressure.</li>
+          <li>Nobody can see the floor — queue length, room utilisation and where a patient actually is live in people's heads.</li>
+          <li>Revenue leaks between steps: a dispensed item or a procedure that never reached the bill is a handoff problem, not a billing problem.</li>
+          <li>Generic hospital software assumes a hospital shape. A real hospital has departments, rules and habits the software has never heard of.</li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">02.3</span>
+      <div>
+        <h3>The thesis</h3>
+        <p>A visit is one continuous thing to the patient and six unrelated events
+          to the software behind it. ApneDoctors makes the visit the unit of
+          record, and attaches every step to it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════════════════════════════════════════════════ 03 ═══ -->
+<section class="part" id="p03">
+  <div class="wrap">
+    <div class="part-head">
+      <span class="lbl">Part 03</span>
+      <h2>The ecosystem</h2>
+      <p class="sub">Four layers. One platform. Five surfaces.</p>
+    </div>
+
+    <div class="clause">
+      <span class="num">03.1</span>
+      <div>
+        <h3>The stack</h3>
+        <figure class="fig">
+          <svg viewBox="0 0 720 320" role="img" aria-label="ApneDoctors HQ above the platform, which serves isolated hospital tenants, each exposing role surfaces">
+            <g font-family="ui-monospace, monospace" font-size="10.5" letter-spacing="1.4" fill="#0b0b0c">
+              <rect x="250" y="8" width="220" height="40" fill="#0b0b0c"/>
+              <text x="360" y="33" text-anchor="middle" fill="#fcfcfb">APNEDOCTORS HQ</text>
+              <line x1="360" y1="48" x2="360" y2="76" stroke="#0b0b0c" stroke-width="1"/>
+
+              <rect x="60" y="76" width="600" height="44" fill="none" stroke="#0b0b0c" stroke-width="1"/>
+              <text x="360" y="94" text-anchor="middle">APNEDOCTORS PLATFORM</text>
+              <text x="360" y="110" text-anchor="middle" fill="#6e6e70" font-size="9">TENANCY · RBAC · MODULES · AI · AUDIT</text>
+
+              <line x1="360" y1="120" x2="360" y2="140" stroke="#0b0b0c" stroke-width="1"/>
+              <line x1="160" y1="140" x2="560" y2="140" stroke="#0b0b0c" stroke-width="1"/>
+              <line x1="160" y1="140" x2="160" y2="164" stroke="#0b0b0c" stroke-width="1"/>
+              <line x1="360" y1="140" x2="360" y2="164" stroke="#0b0b0c" stroke-width="1"/>
+              <line x1="560" y1="140" x2="560" y2="164" stroke="#0b0b0c" stroke-width="1"/>
+
+              <g>
+                <rect x="70" y="164" width="180" height="52" fill="none" stroke="#0b0b0c"/>
+                <text x="160" y="186" text-anchor="middle">HOSPITAL A</text>
+                <text x="160" y="203" text-anchor="middle" fill="#6e6e70" font-size="9">ISOLATED TENANT</text>
+                <rect x="270" y="164" width="180" height="52" fill="none" stroke="#0b0b0c"/>
+                <text x="360" y="186" text-anchor="middle">HOSPITAL B</text>
+                <text x="360" y="203" text-anchor="middle" fill="#6e6e70" font-size="9">ISOLATED TENANT</text>
+                <rect x="470" y="164" width="180" height="52" fill="none" stroke="#0b0b0c"/>
+                <text x="560" y="186" text-anchor="middle">HOSPITAL C</text>
+                <text x="560" y="203" text-anchor="middle" fill="#6e6e70" font-size="9">ISOLATED TENANT</text>
+              </g>
+
+              <line x1="160" y1="216" x2="160" y2="240" stroke="#d8d8d6"/>
+              <line x1="360" y1="216" x2="360" y2="240" stroke="#d8d8d6"/>
+              <line x1="560" y1="216" x2="560" y2="240" stroke="#d8d8d6"/>
+
+              <g fill="#6e6e70" font-size="9">
+                <text x="160" y="256" text-anchor="middle">OS · DOC · RX</text>
+                <text x="360" y="256" text-anchor="middle">OS · DOC · RX</text>
+                <text x="560" y="256" text-anchor="middle">OS · DOC · RX</text>
+              </g>
+
+              <line x1="60" y1="286" x2="660" y2="286" stroke="#0b0b0c" stroke-dasharray="3 4"/>
+              <text x="360" y="308" text-anchor="middle" fill="#0b0b0c">PATIENT · HOLDS THE RECORD ACROSS ALL OF THEM</text>
+            </g>
+          </svg>
+          <figcaption>Figure 1 — Shared infrastructure, isolated environments, patient-held record</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">03.2</span>
+      <div>
+        <h3>The critical relationship</h3>
+        <p>Hospitals are isolated from each other. The patient is not isolated
+          from themselves. A hospital's operational data never crosses a tenant
+          boundary; the patient's clinical record travels with the patient, by
+          their consent. Part 12 defines exactly how.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════════════════════════════════════════════════ 04 ═══ -->
+<section class="part" id="p04">
+  <div class="wrap">
+    <div class="part-head">
+      <span class="lbl">Part 04</span>
+      <h2>The care sequence</h2>
+      <p class="sub">Nine handoffs. The organising structure of the product and of every
+        surface that presents it.</p>
+    </div>
+
+    <div class="clause">
+      <span class="num">04.1</span>
+      <div>
+        <h3>The nine nodes</h3>
+        <div class="tw">
+          <table>
+            <thead><tr><th>#</th><th>Node</th><th>Actor</th><th>What happens</th></tr></thead>
+            <tbody>
+              <tr><td class="mono">01</td><td>Identity</td><td>Patient</td><td>A health profile the patient holds — private until shared</td></tr>
+              <tr><td class="mono">02</td><td>Check-in</td><td>Hospital</td><td>One QR scan sets the hospital tenant and opens the visit</td></tr>
+              <tr><td class="mono">03</td><td>Pre-screening</td><td>Platform</td><td>Intake in the patient's words becomes a structured clinical brief</td></tr>
+              <tr><td class="mono">04</td><td>Queue</td><td>Hospital</td><td>A position and an honest wait time, recalculated live</td></tr>
+              <tr><td class="mono">05</td><td>Consultation</td><td>Doctor</td><td>The clinician opens a patient already understood</td></tr>
+              <tr><td class="mono">06</td><td>Prescription</td><td>Doctor</td><td>Signed once, released to patient and counter simultaneously</td></tr>
+              <tr><td class="mono">07</td><td>Dispensing</td><td>Pharmacy</td><td>Verified, stock resolved, every hand-over logged</td></tr>
+              <tr><td class="mono">08</td><td>Billing</td><td>Hospital</td><td>Charges settle against the visit that produced them</td></tr>
+              <tr><td class="mono">09</td><td>Record</td><td>Patient</td><td>The visit is written back to a record the patient keeps</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="note">
+          <span class="lbl">Rule</span>
+          <p>Every product surface must answer three questions: what happens here,
+            what came before it, and what comes after. No feature is ever shown
+            in isolation from the sequence.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════════════════════════════════════════════════ 05 ═══ -->
+<section class="part" id="p05">
+  <div class="wrap">
+    <div class="part-head">
+      <span class="lbl">Part 05 · Internal</span>
+      <h2>ApneDoctors HQ</h2>
+      <p class="sub">The control plane. Ours, not the hospital's. No public sign-in exists.</p>
+    </div>
+
+    <div class="clause">
+      <span class="num">05.1</span>
+      <div>
+        <h3>Purpose</h3>
+        <p>HQ is where a hospital becomes a tenant, and how the network is kept
+          healthy afterwards. It is an operations surface for provisioning,
+          configuration and platform health — deliberately <em>not</em> a window
+          onto clinical records.</p>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">05.2</span>
+      <div>
+        <h3>Surfaces</h3>
+        <ul class="tight">
+          <li><strong>Hospital network</strong> — every tenant, its code, enabled modules and current state</li>
+          <li><strong>Provisioning</strong> — requirements, module selection, environment creation, roles, credentials, go-live</li>
+          <li><strong>Organisations</strong> — hospital groups, administrators, which environments each owns</li>
+          <li><strong>Subscriptions &amp; billing</strong> — what a tenant runs and what that entitles it to</li>
+          <li><strong>Platform health</strong> — availability, incidents, infrastructure state</li>
+          <li><strong>Security</strong> — internal access grants, scoped and time-bound, with recorded reason</li>
+          <li><strong>Audit log</strong> — administrative actions with actor and timestamp</li>
+          <li><strong>Support</strong> — requests raised from a tenant, attached to that tenant</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">05.3</span>
+      <div>
+        <h3>Provisioning sequence</h3>
+        <ol class="tight">
+          <li>Requirements captured — departments, roles, volumes, existing systems, where information is re-entered today</li>
+          <li>Modules selected — only what this hospital will run</li>
+          <li>Tenant created — hospital identity and code, an environment holding only this hospital's data</li>
+          <li>Configuration — departments, rooms, consultation types, pharmacy, billing rules</li>
+          <li>Roles and permissions mapped to real people</li>
+          <li>Credentials issued to the hospital's own administrators</li>
+          <li>Training, by surface: reception on check-in, clinicians on ApneDoc, counter on ApneMeds</li>
+          <li>Pilot on one department or shift, then go-live</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════════════════════════════════════════════════ 06 ═══ -->
+<section class="part" id="p06">
+  <div class="wrap">
+    <div class="part-head">
+      <span class="lbl">Part 06</span>
+      <h2>ApneDoctors OS</h2>
+      <p class="sub">The hospital operating system. The core B2B product.</p>
+    </div>
+
+    <div class="clause">
+      <span class="num">06.1</span>
+      <div>
+        <h3>Position</h3>
+        <p>One environment where the patient who checked in at the door is the same
+          record the doctor opens, the counter dispenses against, and finance
+          bills. Delivered as a provisioned tenant, configured to the building.</p>
+        <p class="lbl" style="margin-top:14px;">Line: “The hospital, running itself.”</p>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">06.2</span>
+      <div>
+        <h3>Modules</h3>
+        <div class="tw">
+          <table>
+            <thead><tr><th>Module</th><th>Covers</th></tr></thead>
+            <tbody>
+              <tr><td>Reception</td><td>Check-in, walk-ins, appointment desk, live floor view</td></tr>
+              <tr><td>Queue</td><td>Position, wait estimates, routing across departments and rooms</td></tr>
+              <tr><td>Doctors</td><td>Rosters, availability, room assignment, consultation history</td></tr>
+              <tr><td>ApneMeds</td><td>In-house pharmacy counter, fed by signed prescriptions</td></tr>
+              <tr><td>Billing</td><td>Charges assembled from the visit — consultation, dispensing, procedures</td></tr>
+              <tr><td>Wards &amp; theatre</td><td>Admissions, bed state, scheduled procedures</td></tr>
+              <tr><td>Analytics</td><td>Flow, utilisation and revenue read from live operations</td></tr>
+              <tr><td>Configuration</td><td>Departments, roles, users, and which modules run at all</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">06.3</span>
+      <div>
+        <h3>The command bridge</h3>
+        <p>The hospital's home surface shows live state, not a compiled report:
+          admitted, in queue, in surgery, slot utilisation, billed today, and a
+          short list of things that need a decision — stock below reorder point,
+          an unstaffed department window, pending staff invitations.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════════════════════════════════════════════════ 07 ═══ -->
+<section class="part" id="p07">
+  <div class="wrap">
+    <div class="part-head">
+      <span class="lbl">Part 07</span>
+      <h2>ApneDoc</h2>
+      <p class="sub">The clinical workstation. Line: “Your patients are ready.”</p>
+    </div>
+
+    <div class="clause">
+      <span class="num">07.1</span>
+      <div>
+        <h3>What the console holds</h3>
+        <ul class="tight">
+          <li><strong>Patient queue</strong> — built from check-in order, not retyped</li>
+          <li><strong>Pre-consultation brief</strong> — chief complaint, duration, severity, self-medication, relevant history</li>
+          <li><strong>Clinical history</strong> — previous visits, diagnoses and prescriptions across hospitals the patient has shared with</li>
+          <li><strong>Allergy flags</strong> — surfaced on the header; suppress the affected drug class while prescribing</li>
+          <li><strong>Consultation</strong> — in person or video, with notes recorded against the visit</li>
+          <li><strong>Prescribing</strong> — signed once, released to patient and counter simultaneously</li>
+          <li><strong>Follow-up</strong> — scheduled from inside the consultation that decided it</li>
+          <li><strong>Availability</strong> — hours, rooms and consultation types; the queue cannot book what is not open</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">07.2</span>
+      <div>
+        <h3>What stays the clinician's</h3>
+        <p>Diagnosis, treatment and prescribing, without exception. The brief is
+          intake. Allergy flags surface, but nothing is prescribed or suppressed
+          without the clinician deciding it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════════════════════════════════════════════════ 08 ═══ -->
+<section class="part" id="p08">
+  <div class="wrap">
+    <div class="part-head">
+      <span class="lbl">Part 08</span>
+      <h2>ApneMeds</h2>
+      <p class="sub">The pharmacy counter. Line: “Prescriptions, fulfilled.”</p>
+    </div>
+
+    <div class="clause">
+      <span class="num">08.1</span>
+      <div>
+        <h3>The pipeline</h3>
+        <div class="flow">
+          <span class="on">Received</span><span class="on">Verified</span><span class="on">Stock</span>
+          <span class="on">Pulling</span><span>Dispensed</span><span>Billed</span>
+        </div>
+        <p style="margin-top:14px;">A signed prescription arrives as a record — never a photograph
+          of a slip. Patient, prescriber and item list are checked against the
+          visit that produced them. Availability resolves before the patient
+          reaches the counter, so a substitution is a decision rather than a
+          surprise. Every hand-over is logged against the prescription line.</p>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">08.2</span>
+      <div>
+        <h3>Who it serves</h3>
+        <p>In-house pharmacies inside a hospital running ApneDoctors OS, and
+          standalone pharmacies connected to a hospital on the network. A counter
+          sees the prescriptions of the tenant it serves, and nothing beyond it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════════════════════════════════════════════════ 09 ═══ -->
+<section class="part" id="p09">
+  <div class="wrap">
+    <div class="part-head">
+      <span class="lbl">Part 09</span>
+      <h2>The patient app</h2>
+      <p class="sub">The consumer surface. Mobile-first, and deliberately the calm part.</p>
+    </div>
+
+    <div class="clause">
+      <span class="num">09.1</span>
+      <div>
+        <h3>Onboarding</h3>
+        <ol class="tight">
+          <li>Enter mobile number — no account creation, no email verification loop</li>
+          <li>Verify with a one-time code, auto-detected from SMS</li>
+          <li>Complete the clinical profile — name, age, gender, blood group, known allergies</li>
+          <li>Scan a hospital on arrival — the moment the profile reaches a hospital, and only that hospital</li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">09.2</span>
+      <div>
+        <h3>Capabilities</h3>
+        <ul class="tight">
+          <li>Health identity — held once, kept by the patient</li>
+          <li>Find a doctor, by speciality, hospital and availability</li>
+          <li>Book ahead, or walk in and scan</li>
+          <li>QR check-in</li>
+          <li>AI pre-screening while waiting</li>
+          <li>Live queue — position, estimate, and what has already happened</li>
+          <li>Consultation, in person or by video</li>
+          <li>Prescriptions, delivered the moment they are signed</li>
+          <li>Health records — consultations, prescriptions, diagnoses, reports, in one timeline</li>
+          <li>Consent — grant, review and revoke access to that record (Part 12)</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">09.3</span>
+      <div>
+        <h3>Language</h3>
+        <p>Multilingual by requirement, not as a feature. English, Hindi, Gujarati
+          at minimum, with the language chosen at first run and changeable later.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════════════════════════════════════════════════ 10 ═══ -->
+<section class="part" id="p10">
+  <div class="wrap">
+    <div class="part-head">
+      <span class="lbl">Part 10</span>
+      <h2>QR check-in</h2>
+      <p class="sub">The bridge between the physical hospital and everything digital that follows.</p>
+    </div>
+
+    <div class="clause">
+      <span class="num">10.1</span>
+      <div>
+        <h3>What the code is</h3>
+        <p>A hospital's own identity on the platform, tied to its tenant and its
+          code — for example <span class="mono">HOSP-RJK-04421</span>. It is not a
+          generic link. It carries no patient information and grants nothing on
+          its own: scanning is the patient's action, from their signed-in app.</p>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">10.2</span>
+      <div>
+        <h3>The sequence</h3>
+        <ol class="tight">
+          <li>The hospital displays its code — reception, waiting area, kiosk, poster</li>
+          <li>The patient scans it from inside the app, on arrival</li>
+          <li>The hospital context is set: the system knows which tenant this visit belongs to</li>
+          <li>The visit opens and the patient's profile reaches that hospital, scoped to this visit</li>
+          <li>A queue position is issued, with department and estimated wait</li>
+          <li>Pre-screening begins while the patient waits</li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">10.3</span>
+      <div>
+        <h3>Reception display</h3>
+        <p>The hospital side shows a live intake list — who arrived, for which
+          department, at what time. Each arrival opens a visit on that tenant.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════════════════════════════════════════════════ 11 ═══ -->
+<section class="part" id="p11">
+  <div class="wrap">
+    <div class="part-head">
+      <span class="lbl">Part 11</span>
+      <h2>AI pre-screening</h2>
+      <p class="sub">Preparation for a clinician. Never a substitute for one.</p>
+    </div>
+
+    <div class="clause">
+      <span class="num">11.1</span>
+      <div>
+        <h3>What it does</h3>
+        <p>While the patient waits, intake runs in plain language — in the words
+          the patient actually uses, in their own language — and becomes a
+          structured brief the clinician reads in seconds.</p>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">11.2</span>
+      <div>
+        <h3>What it gathers</h3>
+        <div class="tw">
+          <table>
+            <thead><tr><th>Field</th><th>Captured as</th></tr></thead>
+            <tbody>
+              <tr><td>Presenting complaint</td><td>The patient's own words, not a dropdown</td></tr>
+              <tr><td>Duration and progression</td><td>How long, and whether improving or worsening</td></tr>
+              <tr><td>Severity</td><td>As described by the patient, recorded as stated</td></tr>
+              <tr><td>Self-medication</td><td>What has been taken, dose, duration</td></tr>
+              <tr><td>Relevant history</td><td>Conditions and past episodes from the profile</td></tr>
+              <tr><td>Allergies</td><td>Carried from health identity; flagged on the clinical header</td></tr>
+              <tr><td>Vitals</td><td>Where available, from the hospital or the patient's record</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">11.3</span>
+      <div>
+        <h3>The boundary — non-negotiable</h3>
+        <div class="never">
+          <span class="lbl">Clinical boundary</span>
+          <ul class="tight" style="margin-top:6px;">
+            <li>It prepares, it does not decide. Diagnosis, treatment and prescribing are the clinician's.</li>
+            <li>It does not triage on its own. Nothing routes a patient away from a clinician or reorders clinical priority without a person.</li>
+            <li>It records, it does not interpret. Severity and history are attributed to the patient as stated.</li>
+            <li>The clinician sees the source. Every line in the brief traces back to the answer that produced it.</li>
+            <li>It is not a diagnostic device and is not offered as one. It gives no medical advice to patients.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════════════════════════════════════════════════ 12 ═══ -->
+<section class="part" id="p12">
+  <div class="wrap">
+    <div class="part-head">
+      <span class="lbl">Part 12 · Core</span>
+      <h2>Record portability &amp; consent</h2>
+      <p class="sub">What happens when a patient treated at Hospital A walks into
+        Hospital B. This is the mechanism that makes ApneDoctors an
+        interoperability layer rather than another silo.</p>
+    </div>
+
+    <div class="clause">
+      <span class="num">12.1</span>
+      <div>
+        <h3>The principle</h3>
+        <p><strong>Hospitals hold visits. Patients hold records.</strong></p>
+        <p>This distinction is the whole design. Hospital A's <em>operational</em>
+          data — its staff actions, its internal notes, its billing internals —
+          stays inside Hospital A's tenant permanently and never crosses a
+          boundary. The <em>clinical outcome</em> of a visit is written back to a
+          record the patient owns. When the patient reaches Hospital B, it is the
+          patient who grants B access to that record.</p>
+        <div class="note">
+          <span class="lbl">Say it correctly</span>
+          <p>This is not a database migration between hospitals. Nothing is copied
+            from A's tenant into B's. The patient's record is the carrier, and
+            consent is the key. Describing it as “migration between hospitals”
+            misstates the architecture and would break the isolation guarantee in
+            Part 13.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">12.2</span>
+      <div>
+        <h3>What lives where</h3>
+        <div class="tw">
+          <table>
+            <thead><tr><th>Held by the patient — portable</th><th>Held by the tenant — never travels</th></tr></thead>
+            <tbody>
+              <tr><td>Identity, demographics, blood group</td><td>Internal staff notes and handover comments</td></tr>
+              <tr><td>Allergies and chronic conditions</td><td>Rostering, scheduling and room assignment</td></tr>
+              <tr><td>Consultation summaries</td><td>Hospital billing internals and margins</td></tr>
+              <tr><td>Diagnoses</td><td>Operational analytics and utilisation</td></tr>
+              <tr><td>Prescriptions and dispensing records</td><td>Staff accounts and permissions</td></tr>
+              <tr><td>Lab reports, imaging and diagnostics</td><td>Any record of any other patient</td></tr>
+              <tr><td>Vitals captured during a visit</td><td>Vendor, procurement and inventory data</td></tr>
+              <tr><td>Discharge summaries, immunisations</td><td>Support tickets and internal correspondence</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">12.3</span>
+      <div>
+        <h3>The consent request</h3>
+        <p>Consent is requested at the moment it is needed — normally when the
+          patient scans in at a new hospital, or when a clinician opens a patient
+          whose history is not yet available to that tenant.</p>
+        <h4>A request must state, in the app, in plain language</h4>
+        <ul class="tight">
+          <li><strong>Who is asking</strong> — the hospital, the department, and the clinician where one is named</li>
+          <li><strong>What is being asked for</strong> — by category, not as an undifferentiated blob</li>
+          <li><strong>Where it comes from</strong> — which previous hospitals hold the records in scope</li>
+          <li><strong>Over what period</strong> — this visit's relevance, last 12 months, or all time</li>
+          <li><strong>For how long</strong> — this visit, 30 days, or until revoked</li>
+          <li><strong>Why</strong> — a stated purpose, written for the patient to read</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">12.4</span>
+      <div>
+        <h3>Granularity</h3>
+        <p>Consent is per category, and the patient may approve some and refuse
+          others. A refusal is not a failure state and must never block care —
+          the clinician simply proceeds without that history, and the app says so.</p>
+        <div class="tw">
+          <table>
+            <thead><tr><th>Axis</th><th>Options</th></tr></thead>
+            <tbody>
+              <tr><td>Category</td><td class="mono">ALLERGIES · CONDITIONS · CONSULTATIONS · DIAGNOSES · PRESCRIPTIONS · LAB · IMAGING · VITALS · DISCHARGE</td></tr>
+              <tr><td>Source</td><td class="mono">ALL HOSPITALS · NAMED HOSPITAL · THIS HOSPITAL ONLY</td></tr>
+              <tr><td>Period</td><td class="mono">ALL TIME · LAST 12 MONTHS · LAST 90 DAYS · CUSTOM RANGE</td></tr>
+              <tr><td>Duration</td><td class="mono">THIS VISIT · 30 DAYS · UNTIL REVOKED</td></tr>
+              <tr><td>Mode</td><td class="mono">VIEW ONLY · VIEW AND ATTACH TO THIS VISIT</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">12.5</span>
+      <div>
+        <h3>The flow, end to end</h3>
+        <figure class="fig">
+          <svg viewBox="0 0 720 200" role="img" aria-label="Consent flow from scan to clinician access with revocation">
+            <g font-family="ui-monospace, monospace" font-size="9.5" letter-spacing="1.2" fill="#0b0b0c">
+              <rect x="0" y="30" width="128" height="40" fill="none" stroke="#0b0b0c"/>
+              <text x="64" y="48" text-anchor="middle">SCAN AT B</text>
+              <text x="64" y="62" text-anchor="middle" fill="#6e6e70" font-size="8">VISIT OPENS</text>
+
+              <line x1="128" y1="50" x2="164" y2="50" stroke="#0b0b0c"/>
+              <polygon points="164,50 158,47 158,53" fill="#0b0b0c"/>
+
+              <rect x="164" y="30" width="150" height="40" fill="#0b0b0c"/>
+              <text x="239" y="48" text-anchor="middle" fill="#fcfcfb">CONSENT REQUEST</text>
+              <text x="239" y="62" text-anchor="middle" fill="#a6a6a4" font-size="8">SCOPE · PERIOD · DURATION</text>
+
+              <line x1="314" y1="50" x2="350" y2="50" stroke="#0b0b0c"/>
+              <polygon points="350,50 344,47 344,53" fill="#0b0b0c"/>
+
+              <rect x="350" y="30" width="128" height="40" fill="none" stroke="#0b0b0c"/>
+              <text x="414" y="48" text-anchor="middle">PATIENT DECIDES</text>
+              <text x="414" y="62" text-anchor="middle" fill="#6e6e70" font-size="8">PER CATEGORY</text>
+
+              <line x1="478" y1="50" x2="514" y2="50" stroke="#0b0b0c"/>
+              <polygon points="514,50 508,47 508,53" fill="#0b0b0c"/>
+
+              <rect x="514" y="30" width="150" height="40" fill="none" stroke="#0b0b0c"/>
+              <text x="589" y="48" text-anchor="middle">ATTACHED TO VISIT</text>
+              <text x="589" y="62" text-anchor="middle" fill="#6e6e70" font-size="8">CLINICIAN SEES IT</text>
+
+              <line x1="589" y1="70" x2="589" y2="104" stroke="#0b0b0c" stroke-dasharray="3 3"/>
+              <line x1="64" y1="104" x2="589" y2="104" stroke="#0b0b0c" stroke-dasharray="3 3"/>
+              <line x1="64" y1="104" x2="64" y2="132" stroke="#0b0b0c" stroke-dasharray="3 3"/>
+              <polygon points="64,132 61,126 67,126" fill="#0b0b0c"/>
+
+              <rect x="0" y="132" width="220" height="40" fill="none" stroke="#0b0b0c" stroke-dasharray="3 3"/>
+              <text x="110" y="150" text-anchor="middle">REVOKE, ANY TIME</text>
+              <text x="110" y="164" text-anchor="middle" fill="#6e6e70" font-size="8">ACCESS ENDS IMMEDIATELY</text>
+
+              <rect x="380" y="132" width="284" height="40" fill="none" stroke="#d8d8d6"/>
+              <text x="522" y="150" text-anchor="middle" fill="#6e6e70">ACCESS LOG · WHO READ WHAT, WHEN</text>
+              <text x="522" y="164" text-anchor="middle" fill="#a6a6a4" font-size="8">VISIBLE TO THE PATIENT</text>
+            </g>
+          </svg>
+          <figcaption>Figure 2 — Consent lifecycle</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">12.6</span>
+      <div>
+        <h3>Revocation</h3>
+        <p>The patient may revoke any grant at any time from the app, without
+          giving a reason and without contacting the hospital. On revocation,
+          access ends immediately and the records are detached from the receiving
+          tenant's view.</p>
+        <p>Records already <em>created</em> at Hospital B during the visit —
+          B's own consultation notes, B's own prescription — belong to that visit
+          and remain. Revocation withdraws access to imported history; it does not
+          erase the treating hospital's own record of what it did. This must be
+          stated plainly in the revocation screen so nobody is surprised by it.</p>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">12.7</span>
+      <div>
+        <h3>The access log</h3>
+        <p>Every read of a shared record is recorded: which hospital, which role,
+          which clinician where named, which category, and when. The log is
+          visible to the patient in the app, in plain language, and is not
+          deletable by a hospital.</p>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">12.8</span>
+      <div>
+        <h3>Emergency access</h3>
+        <p>An unconscious patient cannot grant consent. A defined break-glass path
+          exists and is deliberately expensive to use:</p>
+        <ol class="tight">
+          <li>Requires two authorised clinical staff of the treating tenant to authorise together</li>
+          <li>Requires a stated clinical reason, recorded in full</li>
+          <li>Grants a narrow scope — allergies, conditions, current medication — not the full record</li>
+          <li>Time-boxed to the emergency episode, and expires automatically</li>
+          <li>Notifies the patient the moment they are reachable</li>
+          <li>Appears in the access log, marked as emergency access, permanently</li>
+        </ol>
+        <div class="note">
+          <span class="lbl">Design rule</span>
+          <p>Break-glass must be possible, obvious in the log, and uncomfortable
+            enough that it is never used as a shortcut around asking.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">12.9</span>
+      <div>
+        <h3>Standards alignment</h3>
+        <p>The model follows the consent-manager pattern used in India's health
+          data ecosystem — a health information provider, a health information
+          user, and the patient's consent standing between them, scoped and
+          revocable. Where the patient has a health ID, the record links to it.</p>
+        <div class="never">
+          <span class="lbl">Claim discipline</span>
+          <p style="font-family: var(--sans); font-size: 14.5px;">We may say the
+            architecture is <em>designed to align with</em> this pattern. We may
+            not claim certification, empanelment, integration or compliance with
+            any national programme until it has actually been granted, in writing.
+            See Part 19.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">12.10</span>
+      <div>
+        <h3>The public sentence</h3>
+        <p style="font-family: var(--sans); font-size: 1.2rem; letter-spacing: -0.02em; line-height: 1.35;">
+          “Your record follows you. A hospital sees it because you decided it
+          should — and you can change your mind.”</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════════════════════════════════════════════════ 13 ═══ -->
+<section class="part" id="p13">
+  <div class="wrap">
+    <div class="part-head">
+      <span class="lbl">Part 13</span>
+      <h2>Multi-tenant architecture</h2>
+      <p class="sub">Shared infrastructure. Isolated environments. Configurable per hospital.</p>
+    </div>
+
+    <div class="clause">
+      <span class="num">13.1</span>
+      <div>
+        <h3>Guarantees</h3>
+        <div class="tw">
+          <table>
+            <thead><tr><th>Guarantee</th><th>Meaning</th></tr></thead>
+            <tbody>
+              <tr><td>Tenant isolation</td><td>A hospital's operational data is scoped to that hospital. Access is granted inside a tenant and does not reach across one.</td></tr>
+              <tr><td>Role-based access</td><td>A role exists within a tenant and carries no meaning outside it.</td></tr>
+              <tr><td>Configurable modules</td><td>Two hospitals on the same platform can run entirely different environments.</td></tr>
+              <tr><td>Patient-held identity</td><td>Health identity belongs to the patient, not to a tenant.</td></tr>
+              <tr><td>Auditability</td><td>Actions recorded with actor and timestamp, inside the tenant they happened in.</td></tr>
+              <tr><td>One record per visit</td><td>Check-in, brief, consultation, prescription, dispensing and billing attach to the same visit.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">13.2</span>
+      <div>
+        <h3>Tenant identity</h3>
+        <p>Each hospital receives a hospital code of the form
+          <span class="mono">HOSP-&lt;CITY&gt;-&lt;SERIAL&gt;</span>, for example
+          <span class="mono">HOSP-RJK-04421</span>. The code identifies the tenant
+          for check-in, support, provisioning and audit.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════════════════════════════════════════════════ 14 ═══ -->
+<section class="part" id="p14">
+  <div class="wrap">
+    <div class="part-head">
+      <span class="lbl">Part 14</span>
+      <h2>Roles &amp; permissions</h2>
+      <p class="sub">Granted per tenant. Never across tenants.</p>
+    </div>
+
+    <div class="clause">
+      <span class="num">14.1</span>
+      <div>
+        <h3>The matrix</h3>
+        <div class="tw">
+          <table>
+            <thead><tr><th>Role</th><th>Surface</th><th>Can</th><th>Cannot</th></tr></thead>
+            <tbody>
+              <tr><td>Owner</td><td>OS</td><td>Everything in the tenant, including users and configuration</td><td>Reach another tenant</td></tr>
+              <tr><td>Admin</td><td>OS</td><td>Operations, staff, modules, reporting</td><td>Change ownership or billing terms</td></tr>
+              <tr><td>Reception</td><td>OS</td><td>Check-in, queue, appointments, arrivals</td><td>Open clinical records or prescribe</td></tr>
+              <tr><td>Doctor</td><td>ApneDoc</td><td>Own queue, briefs, history shared with the tenant, notes, prescribing</td><td>See patients outside their queue or department scope</td></tr>
+              <tr><td>Pharmacy</td><td>ApneMeds</td><td>Prescription queue, stock, dispensing, counter billing</td><td>See consultation notes or unrelated records</td></tr>
+              <tr><td>Billing</td><td>OS</td><td>Charges, invoices, reconciliation</td><td>Read clinical detail beyond what a charge requires</td></tr>
+              <tr><td>Patient</td><td>App</td><td>Own record, own consent grants, own access log</td><td>See anything belonging to a hospital or another patient</td></tr>
+              <tr><td>ApneDoctors staff</td><td>HQ</td><td>Provisioning, configuration, platform health, support</td><td>Browse clinical records; access is scoped, logged and reasoned</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════════════════════════════════════════════════ 15 ═══ -->
+<section class="part" id="p15">
+  <div class="wrap">
+    <div class="part-head">
+      <span class="lbl">Part 15</span>
+      <h2>Security &amp; privacy</h2>
+      <p class="sub">Stated plainly, and claiming nothing we have not been awarded.</p>
+    </div>
+
+    <div class="clause">
+      <span class="num">15.1</span>
+      <div>
+        <h3>Principles</h3>
+        <ul class="tight">
+          <li><strong>Tenant isolation</strong> — scoped access, no cross-tenant reach</li>
+          <li><strong>Role-based access</strong> — each role sees the surface its work requires</li>
+          <li><strong>Auditability</strong> — actor and timestamp on administrative and clinical actions</li>
+          <li><strong>Encryption</strong> — standard transport security; credentials and clinical data handled as sensitive by default</li>
+          <li><strong>Least privilege</strong> — internal access scoped, logged, granted for a stated reason, not held permanently</li>
+          <li><strong>Separation of HQ</strong> — an operations surface, not a window onto clinical records</li>
+          <li><strong>Consent</strong> — the patient's record moves by their decision, scoped and revocable (Part 12)</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">15.2</span>
+      <div>
+        <h3>The commercial position</h3>
+        <p>ApneDoctors does not sell, broker or monetise patient health data. The
+          business is the platform hospitals run on. This is a permanent position,
+          not a current one.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════════════════════════════════════════════════ 16 ═══ -->
+<section class="part" id="p16">
+  <div class="wrap">
+    <div class="part-head">
+      <span class="lbl">Part 16</span>
+      <h2>Brand &amp; voice</h2>
+      <p class="sub">How ApneDoctors sounds, and the lines it owns.</p>
+    </div>
+
+    <div class="clause">
+      <span class="num">16.1</span>
+      <div>
+        <h3>The voice</h3>
+        <p>Confident, precise, calm, clinical, human. It states what a thing does
+          and what it does not. It never oversells, never uses a superlative it
+          cannot support, and never sounds like a generic AI startup or a
+          discount booking marketplace.</p>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">16.2</span>
+      <div>
+        <h3>The lines</h3>
+        <div class="tw">
+          <table>
+            <thead><tr><th>Surface</th><th>Line</th></tr></thead>
+            <tbody>
+              <tr><td>Company</td><td>Healthcare, connected.</td></tr>
+              <tr><td>ApneDoctors HQ</td><td>The control plane.</td></tr>
+              <tr><td>ApneDoctors OS</td><td>The hospital, running itself.</td></tr>
+              <tr><td>ApneDoc</td><td>Your patients are ready.</td></tr>
+              <tr><td>ApneMeds</td><td>Prescriptions, fulfilled.</td></tr>
+              <tr><td>QR check-in</td><td>Walk in. Scan once.</td></tr>
+              <tr><td>AI pre-screening</td><td>Before the doctor, the context is ready.</td></tr>
+              <tr><td>Consent</td><td>Your record follows you.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">16.3</span>
+      <div>
+        <h3>The headline pattern</h3>
+        <p>Every headline is two-tone and ends in a full stop: the first line in
+          full-strength ink, the second dropped to a muted slate.
+          <em>“Healthcare, / connected.”</em> This is the strongest single brand
+          signal and is used on every surface, product and marketing alike.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════════════════════════════════════════════════ 17 ═══ -->
+<section class="part" id="p17">
+  <div class="wrap">
+    <div class="part-head">
+      <span class="lbl">Part 17</span>
+      <h2>Design system</h2>
+      <p class="sub">The full token set. Anything visual is built from this.</p>
+    </div>
+
+    <div class="clause">
+      <span class="num">17.1</span>
+      <div>
+        <h3>Colour</h3>
+        <div class="tw">
+          <table>
+            <thead><tr><th>Token</th><th>Value</th><th>Use</th></tr></thead>
+            <tbody>
+              <tr><td class="mono">--color-ink</td><td class="mono">#0a1220</td><td>Headlines, primary text</td></tr>
+              <tr><td class="mono">--color-slate</td><td class="mono">#98a3b4</td><td>The dropped second line of every headline</td></tr>
+              <tr><td class="mono">--color-muted</td><td class="mono">#5d6b7e</td><td>Body and secondary copy</td></tr>
+              <tr><td class="mono">--color-faint</td><td class="mono">#b7c0cb</td><td>Tertiary, captions, disabled</td></tr>
+              <tr><td class="mono">--color-paper</td><td class="mono">#ffffff</td><td>Card surface</td></tr>
+              <tr><td class="mono">--color-warm</td><td class="mono">#f7f6f3</td><td>Warm panel — sign-in surfaces</td></tr>
+              <tr><td class="mono">--color-wash</td><td class="mono">#edf1f2</td><td>Cool page ground</td></tr>
+              <tr><td class="mono">--color-rule</td><td class="mono">#e2e7ea</td><td>Hairline</td></tr>
+              <tr><td class="mono">--color-vital</td><td class="mono">#0e7a63</td><td>The only brand accent. Deep clinical teal</td></tr>
+              <tr><td class="mono">--color-live</td><td class="mono">#17b0c8</td><td>Cyan. Live and realtime state only</td></tr>
+              <tr><td class="mono">--color-alert</td><td class="mono">#b45309</td><td>Amber. Needs a decision only</td></tr>
+              <tr><td class="mono">--color-deep</td><td class="mono">#070c14</td><td>The one dark surface per page</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">17.2</span>
+      <div>
+        <h3>Type</h3>
+        <ul class="tight">
+          <li><strong>Display and UI</strong> — Onest. Weight 500 for all headings. Tracking about −0.035em; −0.048em at hero scale.</li>
+          <li><strong>Data and labels</strong> — IBM Plex Mono. Uppercase, 0.14em tracking, ~11px. Used for eyebrows, node labels, hospital codes, timestamps, status lines and demo-data disclaimers.</li>
+          <li><strong>Body</strong> — Onest, 17px, line-height 1.6.</li>
+          <li>Mono is structural, never decorative. Body copy is never mono.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">17.3</span>
+      <div>
+        <h3>Geometry and motion</h3>
+        <ul class="tight">
+          <li>Radii — 8px chips, 14px inner, 22px cards, 32px slabs, 999px pills</li>
+          <li>Container 1240px, wide 1480px, gutter 24px, section rhythm 128px desktop</li>
+          <li>Easing <span class="mono">cubic-bezier(.16,1,.3,1)</span>; scroll reveal 760ms</li>
+          <li>Motion is restrained. No bouncing, no gimmicks, always respecting reduced motion</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">17.4</span>
+      <div>
+        <h3>Rules that are not negotiable</h3>
+        <ul class="tight">
+          <li>One dark inversion per page, maximum. It must mean something.</li>
+          <li>Cyan means live. Amber means a decision is needed. Teal is the only accent.</li>
+          <li>Every demo figure is labelled as demo data, on the surface it appears on.</li>
+          <li>Content must never depend on JavaScript to be readable.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════════════════════════════════════════════════ 18 ═══ -->
+<section class="part" id="p18">
+  <div class="wrap">
+    <div class="part-head">
+      <span class="lbl">Part 18</span>
+      <h2>The website</h2>
+      <p class="sub">Live at apnedoctors.in. Static, prerendered, 30 routes.</p>
+    </div>
+
+    <div class="clause">
+      <span class="num">18.1</span>
+      <div>
+        <h3>Information architecture</h3>
+        <div class="tw">
+          <table>
+            <thead><tr><th>Group</th><th>Routes</th></tr></thead>
+            <tbody>
+              <tr><td>Root</td><td class="mono">/</td></tr>
+              <tr><td>Platform</td><td class="mono">/platform · /os · /doctor-console · /apnemeds · /patient-app · /hq · /ai · /architecture</td></tr>
+              <tr><td>Audiences</td><td class="mono">/hospitals · /hospitals/onboarding · /doctors · /doctors/join · /patients · /patients/qr-check-in · /pharmacy</td></tr>
+              <tr><td>Company</td><td class="mono">/company/about · /team · /security · /careers · /contact</td></tr>
+              <tr><td>Access</td><td class="mono">/access · /patient · /doctor · /hospital · /pharmacy</td></tr>
+              <tr><td>Legal &amp; states</td><td class="mono">/legal/privacy · /legal/terms · /offline · 404</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">18.2</span>
+      <div>
+        <h3>Technical</h3>
+        <ul class="tight">
+          <li>Next.js App Router, static export, no server runtime</li>
+          <li>Deployed on Vercel; apex serves, www redirects to it</li>
+          <li>Service worker offline shell; scroll reveal fails open if the bundle never arrives</li>
+          <li>CI gate: typecheck, build, internal link check, encoding check, page metadata check</li>
+          <li>CSP, HSTS, Permissions-Policy; no third-party scripts, tags or fonts</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">18.3</span>
+      <div>
+        <h3>Open items</h3>
+        <ul class="tight">
+          <li>Sign-in forms have no authentication endpoint and say so plainly</li>
+          <li>Enquiry forms compose a mail draft; there is no form backend</li>
+          <li>Privacy and terms are plain-language notices, not counsel-drafted documents</li>
+          <li>Team portraits pending</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════════════════════════════════════════════════ 19 ═══ -->
+<section class="part" id="p19">
+  <div class="wrap">
+    <div class="part-head">
+      <span class="lbl">Part 19 · Binding</span>
+      <h2>What we never claim</h2>
+      <p class="sub">In healthcare this is the difference between credible and fraudulent.
+        These rules bind every page, deck, post and conversation.</p>
+    </div>
+
+    <div class="clause">
+      <span class="num">19.1</span>
+      <div>
+        <h3>Never publish</h3>
+        <div class="never">
+          <ul class="tight" style="margin-top:0;">
+            <li>Certifications, empanelment or compliance we have not been awarded in writing — including HIPAA, SOC, ISO, DPDP and any national programme</li>
+            <li>Hospital names, logos or deployments we have not signed and been given permission to name</li>
+            <li>Testimonials, reviews or endorsements nobody gave us</li>
+            <li>Patient counts, hospital counts, doctor counts, revenue or uptime presented as ours</li>
+            <li>Any claim that our AI diagnoses, treats, triages independently or gives medical advice</li>
+            <li>Equity, governance, cap table, founders' agreement terms, or any personal identifiers</li>
+            <li>Implementation timelines stated as a promise</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">19.2</span>
+      <div>
+        <h3>How demo data is handled</h3>
+        <p>Product interfaces shown publicly may contain illustrative values —
+          847 hospitals, 12.4K doctors, ₹8.4Cr, 99.9% uptime, patient names,
+          hospital codes. Every such surface must carry a visible mono label
+          identifying it as demo data, and the site footer states it globally.
+          A QR code shown publicly is a graphic and must say it is not scannable.</p>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">19.3</span>
+      <div>
+        <h3>The honest answer</h3>
+        <p>When someone asks whether we hold a certification we do not, the answer
+          is “not yet”, followed by where we actually stand. This is more
+          persuasive to a hospital procurement team than a badge, and it is the
+          only answer that survives due diligence.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════════════════════════════════════════════════ 20 ═══ -->
+<section class="part" id="p20">
+  <div class="wrap">
+    <div class="part-head">
+      <span class="lbl">Part 20 · Internal</span>
+      <h2>Build status &amp; roadmap</h2>
+      <p class="sub">What exists, what is designed, what is not started. Honest, because
+        a roadmap that overstates is worse than none.</p>
+    </div>
+
+    <div class="clause">
+      <span class="num">20.1</span>
+      <div>
+        <h3>Status</h3>
+        <div class="tw">
+          <table>
+            <thead><tr><th>Area</th><th>State</th></tr></thead>
+            <tbody>
+              <tr><td>Public website</td><td class="mono">LIVE — apnedoctors.in</td></tr>
+              <tr><td>Design system</td><td class="mono">DEFINED — Part 17</td></tr>
+              <tr><td>Product UI concepts</td><td class="mono">DESIGNED — HQ, OS, ApneDoc, ApneMeds, app, QR</td></tr>
+              <tr><td>Record portability &amp; consent</td><td class="mono">SPECIFIED — Part 12, not built</td></tr>
+              <tr><td>Authentication</td><td class="mono">NOT CONNECTED</td></tr>
+              <tr><td>Form backend</td><td class="mono">NOT BUILT — mail drafts only</td></tr>
+              <tr><td>Legal documents</td><td class="mono">PLAIN-LANGUAGE NOTICES ONLY</td></tr>
+              <tr><td>Incorporation</td><td class="mono">PENDING</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="clause">
+      <span class="num">20.2</span>
+      <div>
+        <h3>Sequencing</h3>
+        <ol class="tight">
+          <li>Authentication and the tenant model — nothing else is real without them</li>
+          <li>One hospital live end to end: check-in, queue, consultation, prescription, dispensing, billing</li>
+          <li>The patient record, then consent and portability on top of it</li>
+          <li>Pre-screening, once there are real consultations to prepare for</li>
+          <li>HQ provisioning tooling, once there is more than one tenant to provision</li>
+        </ol>
+        <div class="note">
+          <span class="lbl">Order matters</span>
+          <p>Consent is meaningless before there is a record to consent to, and a
+            record is meaningless before a visit produces one. Part 12 is the
+            most valuable idea here and the third thing to build, not the first.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════════════════════════════════════════════════ 21 ═══ -->
+<section class="part" id="p21">
+  <div class="wrap">
+    <div class="part-head">
+      <span class="lbl">Part 21</span>
+      <h2>Glossary</h2>
+    </div>
+
+    <div class="clause">
+      <span class="num">21.1</span>
+      <div>
+        <div class="tw">
+          <table>
+            <thead><tr><th>Term</th><th>Means</th></tr></thead>
+            <tbody>
+              <tr><td>Tenant</td><td>One hospital's isolated environment on the platform</td></tr>
+              <tr><td>Hospital code</td><td>A tenant's identifier, e.g. HOSP-RJK-04421</td></tr>
+              <tr><td>Visit</td><td>The unit of record. Everything from check-in to billing attaches to it</td></tr>
+              <tr><td>Clinical brief</td><td>Structured intake produced by pre-screening, read by the clinician</td></tr>
+              <tr><td>Consent grant</td><td>A patient's scoped, time-bound, revocable permission for a hospital to read part of their record</td></tr>
+              <tr><td>Break-glass</td><td>Emergency access without consent, narrow, logged and notified</td></tr>
+              <tr><td>Access log</td><td>The patient-visible record of who read what, and when</td></tr>
+              <tr><td>Reserved matter</td><td>Internal governance term. Never appears publicly</td></tr>
+              <tr><td>Demo data</td><td>Illustrative interface values, always labelled as such</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="doc">
+  <div class="wrap">
+    <span class="lbl">End of specification</span>
+    <p style="margin-top:16px;">
+      ApneDoctors · Rajkot, Gujarat, India · <span class="mono">APNEDOC-SPEC-001 v1.0</span>
+    </p>
+    <p style="margin-top:14px; color:#8e8e90; font-size:13px;">
+      Confidential. Parts 05, 13, 14 and 20 describe internal systems and are not
+      public. Interface values referenced in this document are illustrative demo
+      data, not company metrics. ApneDoctors AI prepares clinical context; it does
+      not diagnose or treat.
+    </p>
+  </div>
+</footer>
