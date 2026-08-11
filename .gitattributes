@@ -1,0 +1,10 @@
+# Normalise line endings so a Windows checkout and a Linux CI runner build the
+# same bytes. .htaccess in particular must not reach Apache with CRLF.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.webp binary
+*.ico binary
+*.woff2 binary
+*.zip binary
