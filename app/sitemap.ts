@@ -28,6 +28,7 @@ const routes: { path: string; priority: number; changeFrequency: MetadataRoute.S
   { path: "/patients/qr-check-in/", priority: 0.8, changeFrequency: "monthly" },
 
   { path: "/company/about/", priority: 0.6, changeFrequency: "monthly" },
+  { path: "/company/team/", priority: 0.6, changeFrequency: "monthly" },
   { path: "/company/security/", priority: 0.7, changeFrequency: "monthly" },
   { path: "/company/careers/", priority: 0.5, changeFrequency: "weekly" },
   { path: "/company/contact/", priority: 0.8, changeFrequency: "monthly" },

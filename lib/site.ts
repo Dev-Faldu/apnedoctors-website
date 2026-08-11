@@ -184,6 +184,7 @@ export const nav: NavGroup[] = [
         title: "ApneDoctors",
         links: [
           { label: "About", href: "/company/about" },
+          { label: "Team", href: "/company/team" },
           { label: "Security", href: "/company/security" },
           { label: "Careers", href: "/company/careers" },
           { label: "Contact", href: "/company/contact" },
@@ -274,6 +275,7 @@ export const footerColumns = [
     title: "Company",
     links: [
       { label: "About", href: "/company/about" },
+      { label: "Team", href: "/company/team" },
       { label: "Security", href: "/company/security" },
       { label: "Careers", href: "/company/careers" },
       { label: "Contact sales", href: "/company/contact" },
