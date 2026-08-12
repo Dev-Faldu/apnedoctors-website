@@ -2,25 +2,44 @@
 
 import { useEffect, useRef, useState } from "react";
 
-/* A slow monochrome marquee of the companies we build and ship alongside.
+/* A slow marquee of the companies we build and ship alongside.
 
-   Logos are greyscale at rest and come up to full strength on hover, so the
-   row reads as texture until you look at it. The track pauses on hover and on
-   keyboard focus, and collapses to a static wrapped row under reduced motion —
-   a strip that scrolls forever is exactly the thing that should stop when
-   somebody has asked for less movement. */
+   The supplied files are all 1536×1024 with transparent grounds, but the mark
+   inside occupies a different fraction of each one — 37% of the height for the
+   horizontal lockups, 65% for the stacked one, 93% for the circular one. Sizing
+   them all to a single box height therefore makes them read as wildly unequal.
 
-type Partner = { name: string; logo: string; href?: string };
+   So each logo declares the size its *mark* should render at, plus the fraction
+   of the file that mark occupies. The image is scaled up by that fraction and
+   clipped to a tight box, which crops the surrounding emptiness in both axes
+   without touching the source files.
+
+   No blend mode: the grounds are already transparent, and multiply would erase
+   the white script inside the Sutra Gala disc. */
+
+type Partner = {
+  name: string;
+  logo: string;
+  /** height the visible mark should render at, in px */
+  mark: number;
+  /** mark height ÷ file height */
+  fracH: number;
+  /** mark width ÷ mark height */
+  aspect: number;
+};
 
 const partners: Partner[] = [
-  { name: "Elystra AI", logo: "/partners/elystra-ai.png" },
-  { name: "Sutra Gala", logo: "/partners/sutra-gala.png" },
-  { name: "Learn Fluent", logo: "/partners/learn-fluent.png" },
-  { name: "Speedwell Hospital", logo: "/partners/speedwell-hospital.png" },
+  { name: "Elystra AI", logo: "/partners/elystra-ai.png", mark: 36, fracH: 0.368, aspect: 3.51 },
+  { name: "Sutra Gala", logo: "/partners/sutra-gala.png", mark: 54, fracH: 0.93, aspect: 1.0 },
+  { name: "Learn Fluent", logo: "/partners/learn-fluent.png", mark: 36, fracH: 0.371, aspect: 3.52 },
+  { name: "Speedwell Hospital", logo: "/partners/speedwell-hospital.png", mark: 50, fracH: 0.645, aspect: 1.54 },
 ];
 
-/* Repeated so the track is wider than any viewport and the loop is seamless. */
-const REPEATS = 4;
+/* Uniform clip box — tall enough for the largest mark, so the row never jumps. */
+const BOX_H = 64;
+
+/* Enough repeats that the track outruns any viewport and the loop is seamless. */
+const REPEATS = 3;
 
 function Logo({ p }: { p: Partner }) {
   const [failed, setFailed] = useState(false);
@@ -36,7 +55,7 @@ function Logo({ p }: { p: Partner }) {
   if (failed) {
     return (
       <span
-        className="whitespace-nowrap text-[1.0625rem] tracking-[-0.03em]"
+        className="whitespace-nowrap text-[1.25rem] tracking-[-0.03em]"
         style={{ color: "var(--color-ink)", fontWeight: 500 }}
       >
         {p.name}
@@ -45,15 +64,21 @@ function Logo({ p }: { p: Partner }) {
   }
 
   return (
-    <img
-      ref={ref}
-      src={p.logo}
-      alt={p.name}
-      loading="lazy"
-      decoding="async"
-      onError={() => setFailed(true)}
-      className="h-7 w-auto max-w-[168px] object-contain"
-    />
+    <span
+      className="flex items-center justify-center overflow-hidden"
+      style={{ width: p.mark * p.aspect, height: BOX_H }}
+    >
+      <img
+        ref={ref}
+        src={p.logo}
+        alt={p.name}
+        loading="lazy"
+        decoding="async"
+        onError={() => setFailed(true)}
+        className="max-w-none shrink-0"
+        style={{ height: p.mark / p.fracH, width: "auto" }}
+      />
+    </span>
   );
 }
 
@@ -62,11 +87,14 @@ function Track({ hidden = false }: { hidden?: boolean }) {
     <ul
       className="flex shrink-0 items-center"
       aria-hidden={hidden || undefined}
-      style={{ gap: "clamp(48px, 7vw, 96px)", paddingRight: "clamp(48px, 7vw, 96px)" }}
+      style={{
+        gap: "clamp(48px, 6vw, 88px)",
+        paddingRight: "clamp(48px, 6vw, 88px)",
+      }}
     >
       {Array.from({ length: REPEATS }).flatMap((_, r) =>
         partners.map((p) => (
-          <li key={`${r}-${p.name}`} className="shrink-0 partner">
+          <li key={`${r}-${p.name}`} className="partner flex shrink-0 items-center">
             <Logo p={p} />
           </li>
         )),
@@ -78,7 +106,7 @@ function Track({ hidden = false }: { hidden?: boolean }) {
 export function Partners() {
   return (
     <section
-      className="overflow-hidden py-14 lg:py-16"
+      className="py-16 lg:py-20"
       style={{ background: "var(--color-warm)" }}
       aria-label="Partners and collaborators"
     >
@@ -86,12 +114,14 @@ export function Partners() {
         <p className="t-small text-center" style={{ color: "var(--color-muted)" }}>
           Building and shipping alongside
         </p>
-      </div>
 
-      <div className="marquee mt-9">
-        <div className="marquee-inner">
-          <Track />
-          <Track hidden />
+        {/* held inside the container so the row sits with the rest of the page
+            rather than running the full width of the screen */}
+        <div className="marquee mt-10">
+          <div className="marquee-inner">
+            <Track />
+            <Track hidden />
+          </div>
         </div>
       </div>
 
@@ -99,13 +129,13 @@ export function Partners() {
         .marquee {
           display: flex;
           overflow: hidden;
-          mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent);
-          -webkit-mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent);
+          mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+          -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
         }
         .marquee-inner {
           display: flex;
           width: max-content;
-          animation: partner-slide 46s linear infinite;
+          animation: partner-slide 38s linear infinite;
         }
         .marquee:hover .marquee-inner,
         .marquee:focus-within .marquee-inner { animation-play-state: paused; }
@@ -113,12 +143,10 @@ export function Partners() {
         @keyframes partner-slide { to { transform: translateX(-50%); } }
 
         .partner {
-          filter: grayscale(1);
-          opacity: 0.5;
-          transition: opacity 420ms var(--ease-out-expo),
-            filter 420ms var(--ease-out-expo);
+          opacity: 0.82;
+          transition: opacity 420ms var(--ease-out-expo);
         }
-        .partner:hover { opacity: 1; filter: grayscale(0); }
+        .partner:hover { opacity: 1; }
 
         @media (prefers-reduced-motion: reduce) {
           .marquee { mask-image: none; -webkit-mask-image: none; overflow: visible; }
@@ -128,10 +156,11 @@ export function Partners() {
             flex-wrap: wrap;
             justify-content: center;
             padding-right: 0;
+            row-gap: 20px;
           }
           /* one set is enough when nothing is moving */
           .marquee-inner > ul > li:nth-child(n + 5) { display: none; }
-          .partner { opacity: 0.75; }
+          .partner { opacity: 0.9; }
         }
       `}</style>
     </section>
