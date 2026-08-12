@@ -1,4 +1,5 @@
 import { Hero } from "@/components/home/Hero";
+import { Partners } from "@/components/home/Partners";
 import { CareFlow } from "@/components/home/CareFlow";
 import { Roles } from "@/components/home/Roles";
 import { QRCheckIn } from "@/components/home/QRCheckIn";
@@ -18,6 +19,7 @@ export default function HomePage() {
   return (
     <>
       <Hero />
+      <Partners />
       <CareFlow />
       <Roles />
       <QRCheckIn />
