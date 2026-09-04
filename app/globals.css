@@ -434,6 +434,44 @@
   gap: 0.5rem;
 }
 
+/* The hero's tenant fields. The whole hero concept depends on a visitor
+   realising these are editable, so they carry a visible rule, a caret, and a
+   small EDIT tag that brightens on focus. */
+.tenant-field {
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.22);
+  padding-bottom: 5px;
+  caret-color: #17b0c8;
+  transition: border-color 240ms var(--ease-out-expo);
+}
+
+.tenant-field:hover {
+  border-bottom-color: rgba(255, 255, 255, 0.42);
+}
+
+.tenant-field:focus {
+  border-bottom-style: solid;
+  border-bottom-color: #17b0c8;
+}
+
+.tenant-field::placeholder {
+  color: #4c5b6d;
+}
+
+.tenant-pencil {
+  font-family: var(--font-mono);
+  font-size: 0.5rem;
+  letter-spacing: 0.14em;
+  padding: 2px 5px;
+  border-radius: 4px;
+  background: rgba(23, 176, 200, 0.14);
+  color: #4fc9dd;
+  transition: opacity 240ms var(--ease-out-expo);
+}
+
+label:hover .tenant-pencil {
+  opacity: 1;
+}
+
 /* Footer links: quiet by default, full white on hover. Small and dense —
    a directory, not a menu. */
 .footer-link {

@@ -1,4 +1,5 @@
-import { Hero } from "@/components/home/Hero";
+import { TenantHero } from "@/components/home/TenantHero";
+import { Proof } from "@/components/home/Proof";
 import { Partners } from "@/components/home/Partners";
 import { CareFlow } from "@/components/home/CareFlow";
 import { Roles } from "@/components/home/Roles";
@@ -18,7 +19,8 @@ import { Closing } from "@/components/home/Closing";
 export default function HomePage() {
   return (
     <>
-      <Hero />
+      <TenantHero />
+      <Proof />
       <Partners />
       <CareFlow />
       <Roles />
