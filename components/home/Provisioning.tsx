@@ -1,21 +1,27 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { Link } from "@/components/Link";
 
 /* ---------------------------------------------------------------------------
-   THE OPENING — a hospital becoming a tenant.
+   PROVISIONING — what actually happens when a hospital signs.
 
-   Everything below the input is what is actually true at hour zero of Phase 1:
-   tenant created, QR generated, admin login issued. Departments and doctors
-   arrive at hours 1–4, and the timeline says so.
+   This began life as the page hero and has been demoted to a mid-page chapter:
+   "You don't buy software" is a closing argument, and it only lands on someone
+   who already knows what ApneDoctors is.
+
+   Everything shown is true at hour zero of Phase 1: tenant created, QR
+   generated, admin login issued. Departments and doctors arrive at hours 1–4,
+   and the rail says so.
 
    Deliberately absent: any workspace URL (the subdomain is not built), any
-   populated ward, and any signup button — provisioning is white-glove, so this
-   previews the workspace rather than claiming to create one.
+   populated ward, any signup button, and any section-level CTA — the page
+   already opens and closes with one.
+
+   The section ground is light so the page keeps a single dark inversion (the
+   hero). The manifest stays dark as an object on that ground.
 
    Server-rendered with defaults, so with no JavaScript the whole proposition
-   still reads. Typing only personalises it.
+   still reads and the manifest renders with a neutral placeholder hospital.
    ------------------------------------------------------------------------- */
 
 /* Rajkot → RJK, Ahmedabad → AHM, Surat → SRT. Consonant skeleton, capped at 3. */
@@ -108,7 +114,8 @@ function QRGlyph({ seed }: { seed: string }) {
   );
 }
 
-/* The real four phases. Not a countdown — a timeline that already finished. */
+/* The real four phases, and their only appearance on the page. Not a
+   countdown — a timeline that has already finished. */
 const PHASES = [
   { t: "T+0", k: "Tenant provisioned" },
   { t: "T+4", k: "Configured" },
@@ -116,7 +123,7 @@ const PHASES = [
   { t: "LIVE", k: "First patient" },
 ];
 
-export function TenantHero() {
+export function Provisioning() {
   const [name, setName] = useState("City Hospital");
   const [city, setCity] = useState("Rajkot");
 
@@ -124,71 +131,47 @@ export function TenantHero() {
   const code = `HOSP-${cityCode(city || "Rajkot")}-${serial(display + city)}`;
 
   return (
-    <section
-      data-nav-dark
-      className="relative overflow-hidden pb-16 pt-32 lg:pb-24 lg:pt-40"
-      style={{ background: "#05080e" }}
-    >
-      <div className="pointer-events-none absolute inset-0" aria-hidden="true">
-        <div
-          className="absolute inset-0"
-          style={{
-            background:
-              "radial-gradient(110% 70% at 50% 0%, rgba(34,58,86,0.6) 0%, rgba(5,8,14,0) 62%)",
-          }}
-        />
-        <div className="grid-field-deep absolute inset-0 opacity-40" />
-      </div>
-
-      <div className="container-ad relative">
+    <section className="section" aria-label="Provisioning">
+      <div className="container-ad">
         <div className="grid gap-14 lg:grid-cols-12 lg:gap-16">
-          {/* ---- the proposition ---- */}
-          <div className="lg:col-span-6">
-            <p className="eyebrow label mb-7" style={{ color: "#67788c" }}>
+          {/* ---- the argument ---- */}
+          <div className="lg:col-span-5">
+            <p className="eyebrow label mb-6">
               <span className="dot dot-vital" aria-hidden="true" />
-              AI-NATIVE HOSPITAL OS · INDIA
+              WHAT HAPPENS WHEN A HOSPITAL SIGNS
             </p>
 
-            <h1 className="t-h1" style={{ color: "#fff" }}>
+            <h2 className="t-h2">
               You don&rsquo;t buy software.
               <br />
-              <span style={{ color: "#5f6f83" }}>You get your hospital.</span>
-            </h1>
+              <span className="t-drop">You get your hospital.</span>
+            </h2>
 
-            <p className="t-lead mt-7 max-w-[46ch]" style={{ color: "#93a2b4" }}>
+            <p className="t-lead mt-6 max-w-[44ch]">
               Your own isolated workspace, your doctors, your QR code, your
               data. Configured by our team and running your floor within 24
               hours — no servers, no implementation fee, no man-day charges.
             </p>
 
-            <div className="mt-9 flex flex-wrap items-center gap-3">
-              <Link href="/company/contact" className="btn btn-invert">
-                Talk to us
-              </Link>
-              <Link href="/platform" className="btn btn-invert-ghost">
-                What you get
-                <span aria-hidden="true" style={{ color: "#5f6f83" }}>
-                  →
-                </span>
-              </Link>
-            </div>
-
             <p
-              className="mono mt-8 text-[11px] tracking-[0.14em]"
-              style={{ color: "#4c5b6d" }}
+              className="mono mt-8 border-t pt-6 text-[11px] leading-relaxed tracking-[0.14em]"
+              style={{
+                color: "var(--color-faint)",
+                borderColor: "var(--color-rule)",
+              }}
             >
               LIVE IN 24 HOURS · NO IMPLEMENTATION FEE · BROWSER ONLY
             </p>
           </div>
 
           {/* ---- the workspace ---- */}
-          <div className="lg:col-span-6">
+          <div className="lg:col-span-7">
             <div
               className="overflow-hidden rounded-[var(--radius-slab)]"
               style={{
                 background: "var(--color-deep-2)",
                 border: "1px solid rgba(255,255,255,0.09)",
-                boxShadow: "0 40px 80px -40px rgba(0,0,0,0.9)",
+                boxShadow: "0 30px 60px -30px rgba(10,18,32,0.45)",
               }}
             >
               <div
@@ -225,7 +208,9 @@ export function TenantHero() {
                       style={{ color: "#4c5b6d" }}
                     >
                       {f.label}
-                      <span className="tenant-pencil" aria-hidden="true">EDIT</span>
+                      <span className="tenant-pencil" aria-hidden="true">
+                        EDIT
+                      </span>
                     </label>
                     <input
                       id={f.id}
