@@ -1,0 +1,35 @@
+export type FieldType = "text" | "rich" | "url";
+
+export type Snapshot = {
+  content: Record<string, unknown>;
+  collections: Record<string, unknown[]>;
+  settings: Record<string, unknown>;
+};
+
+export type RouteMeta = {
+  title: string;
+  description: string;
+  ogImage?: string;
+  noindex?: boolean;
+};
+
+export type ManifestField = {
+  key: string;
+  default: string;
+  type: FieldType;
+  route: string;
+  file: string;
+  line: number;
+};
+export type ManifestSection = { key: string; route: string; file: string; line: number };
+export type ManifestCollection = { name: string; route: string; file: string; line: number };
+export type ManifestRoute = { route: string; file: string; title: string; description: string };
+export type Manifest = {
+  generatedAt: string;
+  fields: ManifestField[];
+  sections: ManifestSection[];
+  collections: ManifestCollection[];
+  routes: ManifestRoute[];
+};
+
+export const EMPTY_SNAPSHOT: Snapshot = { content: {}, collections: {}, settings: {} };
