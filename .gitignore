@@ -33,3 +33,6 @@ Thumbs.db
 
 .vercel
 .env*
+
+# fetched at build time from Supabase
+/.content
