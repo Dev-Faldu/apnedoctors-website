@@ -2690,6 +2690,3886 @@
       "line": 217
     },
     {
+      "key": "access.hero.eyebrow",
+      "default": "ACCESS",
+      "type": "text",
+      "route": "/access",
+      "file": "app/access/page.tsx",
+      "line": 21
+    },
+    {
+      "key": "access.hero.title",
+      "default": "Everyone enters",
+      "type": "text",
+      "route": "/access",
+      "file": "app/access/page.tsx",
+      "line": 22
+    },
+    {
+      "key": "access.hero.drop",
+      "default": "through their own door.",
+      "type": "text",
+      "route": "/access",
+      "file": "app/access/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "access.hero.lead",
+      "default": "ApneDoctors is one platform with five surfaces. Which one you land in depends on the role you hold, and each has its own way of proving it.",
+      "type": "rich",
+      "route": "/access",
+      "file": "app/access/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "access.hq.eyebrow",
+      "default": "ONE MORE SURFACE",
+      "type": "text",
+      "route": "/access",
+      "file": "app/access/page.tsx",
+      "line": 75
+    },
+    {
+      "key": "access.hq.title",
+      "default": "ApneDoctors HQ",
+      "type": "text",
+      "route": "/access",
+      "file": "app/access/page.tsx",
+      "line": 76
+    },
+    {
+      "key": "access.hq.drop",
+      "default": "is not on this page.",
+      "type": "text",
+      "route": "/access",
+      "file": "app/access/page.tsx",
+      "line": 77
+    },
+    {
+      "key": "access.hq.lead",
+      "default": "HQ is our internal control plane. It has no public sign-in and is reached by authorised ApneDoctors staff only — that separation is deliberate, and it is described openly rather than hidden.",
+      "type": "rich",
+      "route": "/access",
+      "file": "app/access/page.tsx",
+      "line": 79
+    },
+    {
+      "key": "access.hq.link",
+      "default": "What HQ does",
+      "type": "text",
+      "route": "/access",
+      "file": "app/access/page.tsx",
+      "line": 87
+    },
+    {
+      "key": "access.hq.note_1",
+      "default": "Do not have access yet? A doctor, hospital or pharmacy account is created during onboarding, not by self sign-up. Talk to us and we will start there.",
+      "type": "rich",
+      "route": "/access",
+      "file": "app/access/page.tsx",
+      "line": 95
+    },
+    {
+      "key": "access.hq.note_2",
+      "default": "Sign-in on this website is not connected to an authentication service yet. The forms show the intended flow and will tell you plainly rather than accepting credentials that go nowhere.",
+      "type": "rich",
+      "route": "/access",
+      "file": "app/access/page.tsx",
+      "line": 102
+    },
+    {
+      "key": "access.doctor.product",
+      "default": "Apne",
+      "type": "text",
+      "route": "/access/doctor",
+      "file": "app/access/doctor/page.tsx",
+      "line": 17
+    },
+    {
+      "key": "access.doctor.product_accent",
+      "default": "Doc",
+      "type": "text",
+      "route": "/access/doctor",
+      "file": "app/access/doctor/page.tsx",
+      "line": 18
+    },
+    {
+      "key": "access.doctor.context",
+      "default": "DOCTOR ACCESS · CONSOLE",
+      "type": "text",
+      "route": "/access/doctor",
+      "file": "app/access/doctor/page.tsx",
+      "line": 19
+    },
+    {
+      "key": "access.doctor.title",
+      "default": "Your patients",
+      "type": "text",
+      "route": "/access/doctor",
+      "file": "app/access/doctor/page.tsx",
+      "line": 20
+    },
+    {
+      "key": "access.doctor.drop",
+      "default": "are ready.",
+      "type": "text",
+      "route": "/access/doctor",
+      "file": "app/access/doctor/page.tsx",
+      "line": 21
+    },
+    {
+      "key": "access.doctor.lead",
+      "default": "Sign in to your clinical workstation. Your queue is already built and the briefs are already written.",
+      "type": "rich",
+      "route": "/access/doctor",
+      "file": "app/access/doctor/page.tsx",
+      "line": 22
+    },
+    {
+      "key": "access.doctor.form.phone.label",
+      "default": "REGISTERED MOBILE",
+      "type": "text",
+      "route": "/access/doctor",
+      "file": "app/access/doctor/page.tsx",
+      "line": 29
+    },
+    {
+      "key": "access.doctor.form.phone.placeholder",
+      "default": "+91 00000 00000",
+      "type": "text",
+      "route": "/access/doctor",
+      "file": "app/access/doctor/page.tsx",
+      "line": 32
+    },
+    {
+      "key": "access.doctor.form.phone.badge",
+      "default": "+91 IN",
+      "type": "text",
+      "route": "/access/doctor",
+      "file": "app/access/doctor/page.tsx",
+      "line": 34
+    },
+    {
+      "key": "access.doctor.form.otp.label",
+      "default": "ONE-TIME CODE",
+      "type": "text",
+      "route": "/access/doctor",
+      "file": "app/access/doctor/page.tsx",
+      "line": 37
+    },
+    {
+      "key": "access.doctor.form.otp.placeholder",
+      "default": "6 digits",
+      "type": "text",
+      "route": "/access/doctor",
+      "file": "app/access/doctor/page.tsx",
+      "line": 39
+    },
+    {
+      "key": "access.doctor.form.registration.label",
+      "default": "MEDICAL REGISTRATION NUMBER",
+      "type": "text",
+      "route": "/access/doctor",
+      "file": "app/access/doctor/page.tsx",
+      "line": 43
+    },
+    {
+      "key": "access.doctor.form.registration.placeholder",
+      "default": "State council registration",
+      "type": "text",
+      "route": "/access/doctor",
+      "file": "app/access/doctor/page.tsx",
+      "line": 45
+    },
+    {
+      "key": "access.doctor.form.registration.hint",
+      "default": "VERIFIED WHEN YOUR HOSPITAL GRANTS THE CLINICIAN ROLE",
+      "type": "text",
+      "route": "/access/doctor",
+      "file": "app/access/doctor/page.tsx",
+      "line": 46
+    },
+    {
+      "key": "access.doctor.submit",
+      "default": "Enter console",
+      "type": "text",
+      "route": "/access/doctor",
+      "file": "app/access/doctor/page.tsx",
+      "line": 49
+    },
+    {
+      "key": "access.doctor.alternate",
+      "default": "Not on ApneDoctors yet?",
+      "type": "text",
+      "route": "/access/doctor",
+      "file": "app/access/doctor/page.tsx",
+      "line": 50
+    },
+    {
+      "key": "access.doctor.foot_note",
+      "default": "A CLINICIAN ACCOUNT EXISTS INSIDE A HOSPITAL TENANT. YOUR ADMINISTRATOR GRANTS IT.",
+      "type": "text",
+      "route": "/access/doctor",
+      "file": "app/access/doctor/page.tsx",
+      "line": 51
+    },
+    {
+      "key": "access.doctor.panel.1.value",
+      "default": "3",
+      "type": "text",
+      "route": "/access/doctor",
+      "file": "app/access/doctor/page.tsx",
+      "line": 54
+    },
+    {
+      "key": "access.doctor.panel.1.label",
+      "default": "IN QUEUE",
+      "type": "text",
+      "route": "/access/doctor",
+      "file": "app/access/doctor/page.tsx",
+      "line": 54
+    },
+    {
+      "key": "access.doctor.panel.2.value",
+      "default": "5",
+      "type": "text",
+      "route": "/access/doctor",
+      "file": "app/access/doctor/page.tsx",
+      "line": 55
+    },
+    {
+      "key": "access.doctor.panel.2.label",
+      "default": "BRIEFS READY",
+      "type": "text",
+      "route": "/access/doctor",
+      "file": "app/access/doctor/page.tsx",
+      "line": 55
+    },
+    {
+      "key": "access.doctor.panel.3.value",
+      "default": "03",
+      "type": "text",
+      "route": "/access/doctor",
+      "file": "app/access/doctor/page.tsx",
+      "line": 56
+    },
+    {
+      "key": "access.doctor.panel.3.label",
+      "default": "ROOM",
+      "type": "text",
+      "route": "/access/doctor",
+      "file": "app/access/doctor/page.tsx",
+      "line": 56
+    },
+    {
+      "key": "access.hospital.product",
+      "default": "ApneDoctors",
+      "type": "text",
+      "route": "/access/hospital",
+      "file": "app/access/hospital/page.tsx",
+      "line": 17
+    },
+    {
+      "key": "access.hospital.product_accent",
+      "default": " OS",
+      "type": "text",
+      "route": "/access/hospital",
+      "file": "app/access/hospital/page.tsx",
+      "line": 18
+    },
+    {
+      "key": "access.hospital.context",
+      "default": "HOSPITAL COMMAND · SECURE",
+      "type": "text",
+      "route": "/access/hospital",
+      "file": "app/access/hospital/page.tsx",
+      "line": 19
+    },
+    {
+      "key": "access.hospital.title",
+      "default": "Enter your",
+      "type": "text",
+      "route": "/access/hospital",
+      "file": "app/access/hospital/page.tsx",
+      "line": 20
+    },
+    {
+      "key": "access.hospital.drop",
+      "default": "command bridge.",
+      "type": "text",
+      "route": "/access/hospital",
+      "file": "app/access/hospital/page.tsx",
+      "line": 21
+    },
+    {
+      "key": "access.hospital.lead",
+      "default": "Sign in to your hospital's environment. Your floor, your staff and your operations — isolated to your tenant.",
+      "type": "rich",
+      "route": "/access/hospital",
+      "file": "app/access/hospital/page.tsx",
+      "line": 22
+    },
+    {
+      "key": "access.hospital.form.hospital.label",
+      "default": "HOSPITAL IDENTIFIER",
+      "type": "text",
+      "route": "/access/hospital",
+      "file": "app/access/hospital/page.tsx",
+      "line": 29
+    },
+    {
+      "key": "access.hospital.form.hospital.placeholder",
+      "default": "HOSP-XXX-00000",
+      "type": "text",
+      "route": "/access/hospital",
+      "file": "app/access/hospital/page.tsx",
+      "line": 31
+    },
+    {
+      "key": "access.hospital.form.hospital.badge",
+      "default": "TENANT",
+      "type": "text",
+      "route": "/access/hospital",
+      "file": "app/access/hospital/page.tsx",
+      "line": 32
+    },
+    {
+      "key": "access.hospital.form.hospital.hint",
+      "default": "ISSUED WHEN YOUR ENVIRONMENT WAS PROVISIONED",
+      "type": "text",
+      "route": "/access/hospital",
+      "file": "app/access/hospital/page.tsx",
+      "line": 33
+    },
+    {
+      "key": "access.hospital.form.email.label",
+      "default": "ADMINISTRATOR EMAIL",
+      "type": "text",
+      "route": "/access/hospital",
+      "file": "app/access/hospital/page.tsx",
+      "line": 36
+    },
+    {
+      "key": "access.hospital.form.email.placeholder",
+      "default": "admin@hospital.in",
+      "type": "text",
+      "route": "/access/hospital",
+      "file": "app/access/hospital/page.tsx",
+      "line": 39
+    },
+    {
+      "key": "access.hospital.form.key.label",
+      "default": "ACCESS KEY",
+      "type": "text",
+      "route": "/access/hospital",
+      "file": "app/access/hospital/page.tsx",
+      "line": 43
+    },
+    {
+      "key": "access.hospital.form.key.placeholder",
+      "default": "••••••••••••",
+      "type": "text",
+      "route": "/access/hospital",
+      "file": "app/access/hospital/page.tsx",
+      "line": 46
+    },
+    {
+      "key": "access.hospital.submit",
+      "default": "Enter command bridge",
+      "type": "text",
+      "route": "/access/hospital",
+      "file": "app/access/hospital/page.tsx",
+      "line": 50
+    },
+    {
+      "key": "access.hospital.alternate",
+      "default": "Hospital not provisioned yet?",
+      "type": "text",
+      "route": "/access/hospital",
+      "file": "app/access/hospital/page.tsx",
+      "line": 51
+    },
+    {
+      "key": "access.hospital.foot_note",
+      "default": "ACCESS IS SCOPED TO YOUR TENANT. NO HOSPITAL CAN REACH ANOTHER HOSPITAL'S ENVIRONMENT.",
+      "type": "text",
+      "route": "/access/hospital",
+      "file": "app/access/hospital/page.tsx",
+      "line": 52
+    },
+    {
+      "key": "access.hospital.panel.1.value",
+      "default": "127",
+      "type": "text",
+      "route": "/access/hospital",
+      "file": "app/access/hospital/page.tsx",
+      "line": 55
+    },
+    {
+      "key": "access.hospital.panel.1.label",
+      "default": "ADMITTED",
+      "type": "text",
+      "route": "/access/hospital",
+      "file": "app/access/hospital/page.tsx",
+      "line": 55
+    },
+    {
+      "key": "access.hospital.panel.2.value",
+      "default": "23",
+      "type": "text",
+      "route": "/access/hospital",
+      "file": "app/access/hospital/page.tsx",
+      "line": 56
+    },
+    {
+      "key": "access.hospital.panel.2.label",
+      "default": "IN QUEUE",
+      "type": "text",
+      "route": "/access/hospital",
+      "file": "app/access/hospital/page.tsx",
+      "line": 56
+    },
+    {
+      "key": "access.hospital.panel.3.value",
+      "default": "8",
+      "type": "text",
+      "route": "/access/hospital",
+      "file": "app/access/hospital/page.tsx",
+      "line": 57
+    },
+    {
+      "key": "access.hospital.panel.3.label",
+      "default": "IN SURGERY",
+      "type": "text",
+      "route": "/access/hospital",
+      "file": "app/access/hospital/page.tsx",
+      "line": 57
+    },
+    {
+      "key": "access.patient.product",
+      "default": "Apne",
+      "type": "text",
+      "route": "/access/patient",
+      "file": "app/access/patient/page.tsx",
+      "line": 17
+    },
+    {
+      "key": "access.patient.product_accent",
+      "default": "Doctors",
+      "type": "text",
+      "route": "/access/patient",
+      "file": "app/access/patient/page.tsx",
+      "line": 18
+    },
+    {
+      "key": "access.patient.context",
+      "default": "PATIENT ACCESS · MOBILE",
+      "type": "text",
+      "route": "/access/patient",
+      "file": "app/access/patient/page.tsx",
+      "line": 19
+    },
+    {
+      "key": "access.patient.title",
+      "default": "Welcome back.",
+      "type": "text",
+      "route": "/access/patient",
+      "file": "app/access/patient/page.tsx",
+      "line": 20
+    },
+    {
+      "key": "access.patient.drop",
+      "default": "Your record is here.",
+      "type": "text",
+      "route": "/access/patient",
+      "file": "app/access/patient/page.tsx",
+      "line": 21
+    },
+    {
+      "key": "access.patient.lead",
+      "default": "Sign in with the number your health identity is registered to. One code, no password to remember.",
+      "type": "rich",
+      "route": "/access/patient",
+      "file": "app/access/patient/page.tsx",
+      "line": 22
+    },
+    {
+      "key": "access.patient.form.phone.label",
+      "default": "MOBILE NUMBER",
+      "type": "text",
+      "route": "/access/patient",
+      "file": "app/access/patient/page.tsx",
+      "line": 29
+    },
+    {
+      "key": "access.patient.form.phone.placeholder",
+      "default": "+91 00000 00000",
+      "type": "text",
+      "route": "/access/patient",
+      "file": "app/access/patient/page.tsx",
+      "line": 32
+    },
+    {
+      "key": "access.patient.form.phone.badge",
+      "default": "+91 IN",
+      "type": "text",
+      "route": "/access/patient",
+      "file": "app/access/patient/page.tsx",
+      "line": 34
+    },
+    {
+      "key": "access.patient.form.otp.label",
+      "default": "ONE-TIME CODE",
+      "type": "text",
+      "route": "/access/patient",
+      "file": "app/access/patient/page.tsx",
+      "line": 37
+    },
+    {
+      "key": "access.patient.form.otp.placeholder",
+      "default": "6 digits",
+      "type": "text",
+      "route": "/access/patient",
+      "file": "app/access/patient/page.tsx",
+      "line": 39
+    },
+    {
+      "key": "access.patient.form.otp.hint",
+      "default": "SENT BY SMS · AUTO-DETECTED ON ANDROID",
+      "type": "text",
+      "route": "/access/patient",
+      "file": "app/access/patient/page.tsx",
+      "line": 41
+    },
+    {
+      "key": "access.patient.submit",
+      "default": "Verify and continue",
+      "type": "text",
+      "route": "/access/patient",
+      "file": "app/access/patient/page.tsx",
+      "line": 44
+    },
+    {
+      "key": "access.patient.alternate",
+      "default": "Trouble signing in?",
+      "type": "text",
+      "route": "/access/patient",
+      "file": "app/access/patient/page.tsx",
+      "line": 45
+    },
+    {
+      "key": "access.patient.foot_note",
+      "default": "YOUR PROFILE IS SHARED WITH A HOSPITAL ONLY WHEN YOU SCAN ITS CODE.",
+      "type": "text",
+      "route": "/access/patient",
+      "file": "app/access/patient/page.tsx",
+      "line": 46
+    },
+    {
+      "key": "access.patient.panel.1.value",
+      "default": "1",
+      "type": "text",
+      "route": "/access/patient",
+      "file": "app/access/patient/page.tsx",
+      "line": 49
+    },
+    {
+      "key": "access.patient.panel.1.label",
+      "default": "IDENTITY",
+      "type": "text",
+      "route": "/access/patient",
+      "file": "app/access/patient/page.tsx",
+      "line": 49
+    },
+    {
+      "key": "access.patient.panel.2.value",
+      "default": "∞",
+      "type": "text",
+      "route": "/access/patient",
+      "file": "app/access/patient/page.tsx",
+      "line": 50
+    },
+    {
+      "key": "access.patient.panel.2.label",
+      "default": "HOSPITALS",
+      "type": "text",
+      "route": "/access/patient",
+      "file": "app/access/patient/page.tsx",
+      "line": 50
+    },
+    {
+      "key": "access.patient.panel.3.value",
+      "default": "0",
+      "type": "text",
+      "route": "/access/patient",
+      "file": "app/access/patient/page.tsx",
+      "line": 51
+    },
+    {
+      "key": "access.patient.panel.3.label",
+      "default": "FORMS",
+      "type": "text",
+      "route": "/access/patient",
+      "file": "app/access/patient/page.tsx",
+      "line": 51
+    },
+    {
+      "key": "access.pharmacy.product",
+      "default": "Apne",
+      "type": "text",
+      "route": "/access/pharmacy",
+      "file": "app/access/pharmacy/page.tsx",
+      "line": 17
+    },
+    {
+      "key": "access.pharmacy.product_accent",
+      "default": "Meds",
+      "type": "text",
+      "route": "/access/pharmacy",
+      "file": "app/access/pharmacy/page.tsx",
+      "line": 18
+    },
+    {
+      "key": "access.pharmacy.context",
+      "default": "PHARMACIST ACCESS · TERMINAL",
+      "type": "text",
+      "route": "/access/pharmacy",
+      "file": "app/access/pharmacy/page.tsx",
+      "line": 19
+    },
+    {
+      "key": "access.pharmacy.title",
+      "default": "Open",
+      "type": "text",
+      "route": "/access/pharmacy",
+      "file": "app/access/pharmacy/page.tsx",
+      "line": 20
+    },
+    {
+      "key": "access.pharmacy.drop",
+      "default": "the counter.",
+      "type": "text",
+      "route": "/access/pharmacy",
+      "file": "app/access/pharmacy/page.tsx",
+      "line": 21
+    },
+    {
+      "key": "access.pharmacy.lead",
+      "default": "Sign in to your pharmacy workstation. The prescription queue is live and already verified against the visits that produced it.",
+      "type": "rich",
+      "route": "/access/pharmacy",
+      "file": "app/access/pharmacy/page.tsx",
+      "line": 22
+    },
+    {
+      "key": "access.pharmacy.form.licence.label",
+      "default": "PHARMACY LICENCE NUMBER",
+      "type": "text",
+      "route": "/access/pharmacy",
+      "file": "app/access/pharmacy/page.tsx",
+      "line": 29
+    },
+    {
+      "key": "access.pharmacy.form.licence.placeholder",
+      "default": "State licence number",
+      "type": "text",
+      "route": "/access/pharmacy",
+      "file": "app/access/pharmacy/page.tsx",
+      "line": 31
+    },
+    {
+      "key": "access.pharmacy.form.licence.badge",
+      "default": "LICENCE",
+      "type": "text",
+      "route": "/access/pharmacy",
+      "file": "app/access/pharmacy/page.tsx",
+      "line": 32
+    },
+    {
+      "key": "access.pharmacy.form.email.label",
+      "default": "PHARMACIST EMAIL",
+      "type": "text",
+      "route": "/access/pharmacy",
+      "file": "app/access/pharmacy/page.tsx",
+      "line": 35
+    },
+    {
+      "key": "access.pharmacy.form.email.placeholder",
+      "default": "you@pharmacy.in",
+      "type": "text",
+      "route": "/access/pharmacy",
+      "file": "app/access/pharmacy/page.tsx",
+      "line": 38
+    },
+    {
+      "key": "access.pharmacy.form.key.label",
+      "default": "ACCESS KEY",
+      "type": "text",
+      "route": "/access/pharmacy",
+      "file": "app/access/pharmacy/page.tsx",
+      "line": 42
+    },
+    {
+      "key": "access.pharmacy.form.key.placeholder",
+      "default": "••••••••••••",
+      "type": "text",
+      "route": "/access/pharmacy",
+      "file": "app/access/pharmacy/page.tsx",
+      "line": 45
+    },
+    {
+      "key": "access.pharmacy.form.terminal.label",
+      "default": "COUNTER / TERMINAL",
+      "type": "text",
+      "route": "/access/pharmacy",
+      "file": "app/access/pharmacy/page.tsx",
+      "line": 49
+    },
+    {
+      "key": "access.pharmacy.form.terminal.placeholder",
+      "default": "COUNTER-A · TERMINAL-01",
+      "type": "text",
+      "route": "/access/pharmacy",
+      "file": "app/access/pharmacy/page.tsx",
+      "line": 51
+    },
+    {
+      "key": "access.pharmacy.form.terminal.hint",
+      "default": "NAMED SO EVERY DISPENSING RECORD HAS A POSITION ATTACHED",
+      "type": "text",
+      "route": "/access/pharmacy",
+      "file": "app/access/pharmacy/page.tsx",
+      "line": 52
+    },
+    {
+      "key": "access.pharmacy.submit",
+      "default": "Open counter",
+      "type": "text",
+      "route": "/access/pharmacy",
+      "file": "app/access/pharmacy/page.tsx",
+      "line": 55
+    },
+    {
+      "key": "access.pharmacy.alternate",
+      "default": "Counter not connected yet?",
+      "type": "text",
+      "route": "/access/pharmacy",
+      "file": "app/access/pharmacy/page.tsx",
+      "line": 56
+    },
+    {
+      "key": "access.pharmacy.foot_note",
+      "default": "YOU SEE PRESCRIPTIONS FOR THE TENANT YOUR COUNTER SERVES, AND NOTHING BEYOND IT.",
+      "type": "text",
+      "route": "/access/pharmacy",
+      "file": "app/access/pharmacy/page.tsx",
+      "line": 57
+    },
+    {
+      "key": "access.pharmacy.panel.1.value",
+      "default": "12",
+      "type": "text",
+      "route": "/access/pharmacy",
+      "file": "app/access/pharmacy/page.tsx",
+      "line": 60
+    },
+    {
+      "key": "access.pharmacy.panel.1.label",
+      "default": "TO PULL",
+      "type": "text",
+      "route": "/access/pharmacy",
+      "file": "app/access/pharmacy/page.tsx",
+      "line": 60
+    },
+    {
+      "key": "access.pharmacy.panel.2.value",
+      "default": "94",
+      "type": "text",
+      "route": "/access/pharmacy",
+      "file": "app/access/pharmacy/page.tsx",
+      "line": 61
+    },
+    {
+      "key": "access.pharmacy.panel.2.label",
+      "default": "DISPENSED",
+      "type": "text",
+      "route": "/access/pharmacy",
+      "file": "app/access/pharmacy/page.tsx",
+      "line": 61
+    },
+    {
+      "key": "access.pharmacy.panel.3.value",
+      "default": "3",
+      "type": "text",
+      "route": "/access/pharmacy",
+      "file": "app/access/pharmacy/page.tsx",
+      "line": 62
+    },
+    {
+      "key": "access.pharmacy.panel.3.label",
+      "default": "SUBSTITUTES",
+      "type": "text",
+      "route": "/access/pharmacy",
+      "file": "app/access/pharmacy/page.tsx",
+      "line": 62
+    },
+    {
+      "key": "doctors.consultation.steps.1.k",
+      "default": "Your queue is already correct",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "doctors.consultation.steps.1.v",
+      "default": "It is built from who scanned in at the door, in the order they arrived, with the department they came for.",
+      "type": "rich",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "doctors.consultation.steps.2.k",
+      "default": "The patient arrives understood",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "doctors.consultation.steps.2.v",
+      "default": "Complaint, duration, severity, what they have already taken and their known allergies are on the screen before they sit.",
+      "type": "rich",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "doctors.consultation.steps.3.k",
+      "default": "History is one click, not one call",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "doctors.consultation.steps.3.v",
+      "default": "Previous visits, diagnoses and prescriptions from the hospitals the patient has shared with.",
+      "type": "rich",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "doctors.consultation.steps.4.k",
+      "default": "The prescription goes where it needs to",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 26
+    },
+    {
+      "key": "doctors.consultation.steps.4.v",
+      "default": "Signing releases it to the patient and the pharmacy counter at the same moment.",
+      "type": "rich",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 26
+    },
+    {
+      "key": "doctors.consultation.steps.5.k",
+      "default": "The visit closes itself",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 27
+    },
+    {
+      "key": "doctors.consultation.steps.5.v",
+      "default": "Notes, prescription and follow-up attach to the visit; billing assembles from what actually happened.",
+      "type": "rich",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 27
+    },
+    {
+      "key": "doctors.yours.items.1.code",
+      "default": "YOURS",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 31
+    },
+    {
+      "key": "doctors.yours.items.1.k",
+      "default": "Availability",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 31
+    },
+    {
+      "key": "doctors.yours.items.1.v",
+      "default": "Your hours, rooms and consultation types. The queue cannot book what you have not opened.",
+      "type": "rich",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 31
+    },
+    {
+      "key": "doctors.yours.items.2.code",
+      "default": "YOURS",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 32
+    },
+    {
+      "key": "doctors.yours.items.2.k",
+      "default": "Clinical judgement",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 32
+    },
+    {
+      "key": "doctors.yours.items.2.v",
+      "default": "The brief is intake. Diagnosis, treatment and prescribing are yours, without exception.",
+      "type": "rich",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 32
+    },
+    {
+      "key": "doctors.yours.items.3.code",
+      "default": "YOURS",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 33
+    },
+    {
+      "key": "doctors.yours.items.3.k",
+      "default": "Consultation notes",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 33
+    },
+    {
+      "key": "doctors.yours.items.3.v",
+      "default": "Written in your words, attached to the visit, visible to you on the next one.",
+      "type": "rich",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 33
+    },
+    {
+      "key": "doctors.yours.items.4.code",
+      "default": "YOURS",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 34
+    },
+    {
+      "key": "doctors.yours.items.4.k",
+      "default": "Prescribing",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 34
+    },
+    {
+      "key": "doctors.yours.items.4.v",
+      "default": "Allergy flags surface, but nothing is prescribed or suppressed without you deciding it.",
+      "type": "rich",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 34
+    },
+    {
+      "key": "doctors.yours.items.5.code",
+      "default": "YOURS",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 35
+    },
+    {
+      "key": "doctors.yours.items.5.k",
+      "default": "Follow-up",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 35
+    },
+    {
+      "key": "doctors.yours.items.5.v",
+      "default": "Scheduled from inside the consultation that decided it was needed.",
+      "type": "rich",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 35
+    },
+    {
+      "key": "doctors.yours.items.6.code",
+      "default": "YOURS",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 36
+    },
+    {
+      "key": "doctors.yours.items.6.k",
+      "default": "Your record of practice",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 36
+    },
+    {
+      "key": "doctors.yours.items.6.v",
+      "default": "Consultation history across the hospital you practise in, held in your own console.",
+      "type": "rich",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 36
+    },
+    {
+      "key": "doctors.joining.specs.1.k",
+      "default": "Where you practise",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 40
+    },
+    {
+      "key": "doctors.joining.specs.1.v",
+      "default": "ApneDoc runs inside a hospital's environment. If your hospital is on ApneDoctors, your administrator adds you.",
+      "type": "rich",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 40
+    },
+    {
+      "key": "doctors.joining.specs.2.k",
+      "default": "If your hospital is not on it",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 41
+    },
+    {
+      "key": "doctors.joining.specs.2.v",
+      "default": "Tell us where you practise. Onboarding a hospital starts with a conversation, and we will have it.",
+      "type": "rich",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 41
+    },
+    {
+      "key": "doctors.joining.specs.3.k",
+      "default": "Verification",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 42
+    },
+    {
+      "key": "doctors.joining.specs.3.v",
+      "default": "Registration details are verified as part of being granted a clinician role inside a hospital's tenant.",
+      "type": "rich",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 42
+    },
+    {
+      "key": "doctors.joining.specs.4.k",
+      "default": "What you sign in with",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 43
+    },
+    {
+      "key": "doctors.joining.specs.4.v",
+      "default": "Your registered mobile with a one-time code, or your email with an access key issued by your hospital.",
+      "type": "rich",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 43
+    },
+    {
+      "key": "doctors.hero.eyebrow",
+      "default": "FOR DOCTORS",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 49
+    },
+    {
+      "key": "doctors.hero.title",
+      "default": "The consultation starts",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 50
+    },
+    {
+      "key": "doctors.hero.drop",
+      "default": "before the call does.",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 51
+    },
+    {
+      "key": "doctors.hero.lead",
+      "default": "ApneDoc is the clinical workstation inside ApneDoctors. Your queue reflects who actually walked in, your patient arrives with their intake already structured, and what you prescribe reaches the counter without passing through anyone's handwriting.",
+      "type": "rich",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 52
+    },
+    {
+      "key": "doctors.hero.cta_primary",
+      "default": "Join ApneDoctors",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 58
+    },
+    {
+      "key": "doctors.hero.cta_secondary",
+      "default": "Doctor sign in",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 59
+    },
+    {
+      "key": "doctors.consultation.eyebrow",
+      "default": "A CONSULTATION, END TO END",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 74
+    },
+    {
+      "key": "doctors.consultation.title",
+      "default": "Five things that",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 75
+    },
+    {
+      "key": "doctors.consultation.drop",
+      "default": "are already done.",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 76
+    },
+    {
+      "key": "doctors.consultation.lead",
+      "default": "None of this is clinical work. It is the administration that currently eats the first minutes of every consultation.",
+      "type": "rich",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 78
+    },
+    {
+      "key": "doctors.yours.eyebrow",
+      "default": "WHAT STAYS YOURS",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 98
+    },
+    {
+      "key": "doctors.yours.title",
+      "default": "The system prepares.",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 99
+    },
+    {
+      "key": "doctors.yours.drop",
+      "default": "You decide.",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 100
+    },
+    {
+      "key": "doctors.joining.eyebrow",
+      "default": "JOINING",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 114
+    },
+    {
+      "key": "doctors.joining.title",
+      "default": "How you",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 115
+    },
+    {
+      "key": "doctors.joining.drop",
+      "default": "get access.",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 116
+    },
+    {
+      "key": "doctors.cta.eyebrow",
+      "default": "FOR DOCTORS",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 128
+    },
+    {
+      "key": "doctors.cta.title",
+      "default": "Start practising with",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 129
+    },
+    {
+      "key": "doctors.cta.drop",
+      "default": "the full picture.",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 130
+    },
+    {
+      "key": "doctors.cta.lead",
+      "default": "Tell us where you practise and we will connect you, or bring your hospital onto ApneDoctors with you.",
+      "type": "rich",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 131
+    },
+    {
+      "key": "doctors.cta.cta_primary",
+      "default": "Join ApneDoctors",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 137
+    },
+    {
+      "key": "doctors.cta.cta_secondary",
+      "default": "Doctor sign in",
+      "type": "text",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 138
+    },
+    {
+      "key": "doctors.join.how.steps.1.k",
+      "default": "You tell us where you practise",
+      "type": "text",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 15
+    },
+    {
+      "key": "doctors.join.how.steps.1.v",
+      "default": "The hospital or clinic, your speciality and your registration details.",
+      "type": "rich",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 15
+    },
+    {
+      "key": "doctors.join.how.steps.2.k",
+      "default": "We check whether it is already on ApneDoctors",
+      "type": "text",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 16
+    },
+    {
+      "key": "doctors.join.how.steps.2.v",
+      "default": "If it is, your hospital administrator grants you a clinician role inside their environment.",
+      "type": "rich",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 16
+    },
+    {
+      "key": "doctors.join.how.steps.3.k",
+      "default": "If it is not, we start there",
+      "type": "text",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 17
+    },
+    {
+      "key": "doctors.join.how.steps.3.v",
+      "default": "A clinician cannot run on ApneDoc without a hospital tenant behind them, so onboarding the hospital comes first.",
+      "type": "rich",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 17
+    },
+    {
+      "key": "doctors.join.how.steps.4.k",
+      "default": "You are verified and issued access",
+      "type": "text",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 18
+    },
+    {
+      "key": "doctors.join.how.steps.4.v",
+      "default": "Registration is verified as part of granting the role, and you sign in with your registered mobile or an access key.",
+      "type": "rich",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 18
+    },
+    {
+      "key": "doctors.join.hero.eyebrow",
+      "default": "DOCTORS · JOIN",
+      "type": "text",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "doctors.join.hero.title",
+      "default": "Practise with",
+      "type": "text",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "doctors.join.hero.drop",
+      "default": "the context ready.",
+      "type": "text",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 26
+    },
+    {
+      "key": "doctors.join.hero.lead",
+      "default": "ApneDoc runs inside a hospital's environment, so joining starts with where you practise. Tell us, and we will take it from there.",
+      "type": "rich",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 27
+    },
+    {
+      "key": "doctors.join.how.eyebrow",
+      "default": "HOW IT GOES",
+      "type": "text",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 39
+    },
+    {
+      "key": "doctors.join.how.title",
+      "default": "Four steps,",
+      "type": "text",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 40
+    },
+    {
+      "key": "doctors.join.how.drop",
+      "default": "no forms in a queue.",
+      "type": "text",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 41
+    },
+    {
+      "key": "doctors.join.how.note",
+      "default": "We do not run an open sign-up for clinicians. A doctor account exists inside a hospital tenant, with a verified registration behind it — that is deliberate.",
+      "type": "rich",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 45
+    },
+    {
+      "key": "doctors.join.form.eyebrow",
+      "default": "TELL US ABOUT YOU",
+      "type": "text",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 65
+    },
+    {
+      "key": "doctors.join.form.title",
+      "default": "Where do you",
+      "type": "text",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 66
+    },
+    {
+      "key": "doctors.join.form.drop",
+      "default": "practise?",
+      "type": "text",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 67
+    },
+    {
+      "key": "doctors.join.form.subject",
+      "default": "Doctor — request to join ApneDoctors",
+      "type": "text",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 73
+    },
+    {
+      "key": "doctors.join.form.submit",
+      "default": "Send this to ApneDoctors",
+      "type": "text",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 74
+    },
+    {
+      "key": "doctors.join.form.note",
+      "default": "THIS OPENS A MAIL DRAFT ADDRESSED TO OUR CLINICIAN TEAM. NOTHING IS STORED BY THIS WEBSITE.",
+      "type": "rich",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 75
+    },
+    {
+      "key": "doctors.join.form.name.label",
+      "default": "Full name",
+      "type": "text",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 81
+    },
+    {
+      "key": "doctors.join.form.name.placeholder",
+      "default": "Dr. …",
+      "type": "text",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 81
+    },
+    {
+      "key": "doctors.join.form.speciality.label",
+      "default": "Speciality",
+      "type": "text",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 82
+    },
+    {
+      "key": "doctors.join.form.speciality.placeholder",
+      "default": "Cardiology",
+      "type": "text",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 82
+    },
+    {
+      "key": "doctors.join.form.hospital.label",
+      "default": "Hospital or clinic",
+      "type": "text",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 83
+    },
+    {
+      "key": "doctors.join.form.hospital.placeholder",
+      "default": "Where you currently practise",
+      "type": "text",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 83
+    },
+    {
+      "key": "doctors.join.form.city.label",
+      "default": "City",
+      "type": "text",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 84
+    },
+    {
+      "key": "doctors.join.form.city.placeholder",
+      "default": "Rajkot",
+      "type": "text",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 84
+    },
+    {
+      "key": "doctors.join.form.registration.label",
+      "default": "Medical registration number",
+      "type": "text",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 85
+    },
+    {
+      "key": "doctors.join.form.registration.placeholder",
+      "default": "State council registration",
+      "type": "text",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 85
+    },
+    {
+      "key": "doctors.join.form.phone.label",
+      "default": "Mobile number",
+      "type": "text",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 86
+    },
+    {
+      "key": "doctors.join.form.phone.placeholder",
+      "default": "+91",
+      "type": "text",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 86
+    },
+    {
+      "key": "doctors.join.form.email.label",
+      "default": "Email",
+      "type": "text",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 87
+    },
+    {
+      "key": "doctors.join.form.email.placeholder",
+      "default": "you@hospital.in",
+      "type": "text",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 87
+    },
+    {
+      "key": "doctors.join.form.status.label",
+      "default": "Is your hospital already on ApneDoctors?",
+      "type": "text",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 90
+    },
+    {
+      "key": "doctors.join.form.status.placeholder",
+      "default": "Select one",
+      "type": "text",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 92
+    },
+    {
+      "key": "doctors.join.form.status.options.1",
+      "default": "Yes, it is",
+      "type": "text",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 94
+    },
+    {
+      "key": "doctors.join.form.status.options.2",
+      "default": "No, it is not",
+      "type": "text",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 95
+    },
+    {
+      "key": "doctors.join.form.status.options.3",
+      "default": "I am not sure",
+      "type": "text",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 96
+    },
+    {
+      "key": "doctors.join.form.message.label",
+      "default": "Anything we should know",
+      "type": "text",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 101
+    },
+    {
+      "key": "doctors.join.form.message.placeholder",
+      "default": "Consultation types, hours, or anything specific to how you practise.",
+      "type": "text",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 101
+    },
+    {
+      "key": "hospitals.why.steps.1.k",
+      "default": "The front desk is the integration layer",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "hospitals.why.steps.1.v",
+      "default": "Reception retypes what the patient already said, the doctor asks again, the counter reads it off paper, and finance reconciles it at the end of the day.",
+      "type": "rich",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "hospitals.why.steps.2.k",
+      "default": "Nobody can see the floor",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "hospitals.why.steps.2.v",
+      "default": "Queue length, room utilisation and where a patient actually is live in people's heads, not in a system anyone can look at.",
+      "type": "rich",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "hospitals.why.steps.3.k",
+      "default": "Revenue leaks between steps",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 26
+    },
+    {
+      "key": "hospitals.why.steps.3.v",
+      "default": "A dispensed item or a procedure that never reached the bill is not a billing problem — it is a handoff problem.",
+      "type": "rich",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 26
+    },
+    {
+      "key": "hospitals.why.steps.4.k",
+      "default": "Software does not match the building",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 27
+    },
+    {
+      "key": "hospitals.why.steps.4.v",
+      "default": "Generic hospital software assumes a hospital shape. Yours has departments, rules and habits it has never heard of.",
+      "type": "rich",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 27
+    },
+    {
+      "key": "hospitals.changes.items.1.code",
+      "default": "OUTCOME",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 31
+    },
+    {
+      "key": "hospitals.changes.items.1.k",
+      "default": "One patient record per visit",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 31
+    },
+    {
+      "key": "hospitals.changes.items.1.v",
+      "default": "Check-in, brief, consultation, prescription, dispensing and billing attach to the same visit.",
+      "type": "rich",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 31
+    },
+    {
+      "key": "hospitals.changes.items.2.code",
+      "default": "OUTCOME",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 32
+    },
+    {
+      "key": "hospitals.changes.items.2.k",
+      "default": "A floor you can see",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 32
+    },
+    {
+      "key": "hospitals.changes.items.2.v",
+      "default": "Admissions, queue, theatre and revenue as live state rather than a report someone compiles.",
+      "type": "rich",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 32
+    },
+    {
+      "key": "hospitals.changes.items.3.code",
+      "default": "OUTCOME",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 33
+    },
+    {
+      "key": "hospitals.changes.items.3.k",
+      "default": "Staff that stop retyping",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 33
+    },
+    {
+      "key": "hospitals.changes.items.3.v",
+      "default": "Reception, clinicians and the counter each work from what the previous step already recorded.",
+      "type": "rich",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 33
+    },
+    {
+      "key": "hospitals.changes.items.4.code",
+      "default": "OUTCOME",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 34
+    },
+    {
+      "key": "hospitals.changes.items.4.k",
+      "default": "Configured to your departments",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 34
+    },
+    {
+      "key": "hospitals.changes.items.4.v",
+      "default": "Modules, roles and workflows are set per hospital during provisioning, not assumed.",
+      "type": "rich",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 34
+    },
+    {
+      "key": "hospitals.changes.items.5.code",
+      "default": "OUTCOME",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 35
+    },
+    {
+      "key": "hospitals.changes.items.5.k",
+      "default": "Your own environment",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 35
+    },
+    {
+      "key": "hospitals.changes.items.5.v",
+      "default": "Your hospital identity, users and data, isolated from every other hospital on the platform.",
+      "type": "rich",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 35
+    },
+    {
+      "key": "hospitals.changes.items.6.code",
+      "default": "OUTCOME",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 36
+    },
+    {
+      "key": "hospitals.changes.items.6.k",
+      "default": "Billing that closes itself",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 36
+    },
+    {
+      "key": "hospitals.changes.items.6.v",
+      "default": "Charges assemble from the work that happened rather than from a form filled in afterwards.",
+      "type": "rich",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 36
+    },
+    {
+      "key": "hospitals.implementation.steps.1.k",
+      "default": "We walk your floor",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 40
+    },
+    {
+      "key": "hospitals.implementation.steps.1.v",
+      "default": "Departments, roles, volumes, the systems you already run and where the handoffs currently break.",
+      "type": "rich",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 40
+    },
+    {
+      "key": "hospitals.implementation.steps.2.k",
+      "default": "We scope the environment",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 41
+    },
+    {
+      "key": "hospitals.implementation.steps.2.v",
+      "default": "Which modules you run, who holds which role, and what your first go-live actually covers.",
+      "type": "rich",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 41
+    },
+    {
+      "key": "hospitals.implementation.steps.3.k",
+      "default": "We provision your tenant",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 42
+    },
+    {
+      "key": "hospitals.implementation.steps.3.v",
+      "default": "Hospital identity, hospital code, users and permissions — an environment that holds only your data.",
+      "type": "rich",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 42
+    },
+    {
+      "key": "hospitals.implementation.steps.4.k",
+      "default": "We train the people who use it",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 43
+    },
+    {
+      "key": "hospitals.implementation.steps.4.v",
+      "default": "Reception, clinicians, counter and administration, each on the surface they will actually work in.",
+      "type": "rich",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 43
+    },
+    {
+      "key": "hospitals.implementation.steps.5.k",
+      "default": "You go live",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 44
+    },
+    {
+      "key": "hospitals.implementation.steps.5.v",
+      "default": "The QR code goes up at reception and the first scan opens the first visit.",
+      "type": "rich",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 44
+    },
+    {
+      "key": "hospitals.arrangement.specs.1.k",
+      "default": "Who it suits",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 48
+    },
+    {
+      "key": "hospitals.arrangement.specs.1.v",
+      "default": "Single-speciality clinics through multi-speciality hospitals, and hospital groups running more than one site.",
+      "type": "rich",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 48
+    },
+    {
+      "key": "hospitals.arrangement.specs.2.k",
+      "default": "What you get",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 49
+    },
+    {
+      "key": "hospitals.arrangement.specs.2.v",
+      "default": "A provisioned tenant, the modules your operations need, your users and roles, and the reception check-in surface.",
+      "type": "rich",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 49
+    },
+    {
+      "key": "hospitals.arrangement.specs.3.k",
+      "default": "What we operate",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 50
+    },
+    {
+      "key": "hospitals.arrangement.specs.3.v",
+      "default": "The platform underneath — availability, updates and the infrastructure every tenant runs on.",
+      "type": "rich",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 50
+    },
+    {
+      "key": "hospitals.arrangement.specs.4.k",
+      "default": "What you operate",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 51
+    },
+    {
+      "key": "hospitals.arrangement.specs.4.v",
+      "default": "Your environment: your staff, your configuration, your departments and your data.",
+      "type": "rich",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 51
+    },
+    {
+      "key": "hospitals.arrangement.specs.5.k",
+      "default": "Commercials",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 52
+    },
+    {
+      "key": "hospitals.arrangement.specs.5.v",
+      "default": "Scoped to the size of the deployment and the modules enabled. We will quote against your actual scope, not a page of tiers.",
+      "type": "rich",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 52
+    },
+    {
+      "key": "hospitals.hero.eyebrow",
+      "default": "FOR HOSPITALS",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 58
+    },
+    {
+      "key": "hospitals.hero.title",
+      "default": "Your hospital,",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 59
+    },
+    {
+      "key": "hospitals.hero.drop",
+      "default": "running as one system.",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 60
+    },
+    {
+      "key": "hospitals.hero.lead",
+      "default": "ApneDoctors OS is a configured environment for your building — reception, clinicians, pharmacy, billing and administration working from one record instead of five systems and a person in between.",
+      "type": "rich",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 61
+    },
+    {
+      "key": "hospitals.hero.cta_primary",
+      "default": "Talk to ApneDoctors",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 67
+    },
+    {
+      "key": "hospitals.hero.cta_secondary",
+      "default": "How onboarding works",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 68
+    },
+    {
+      "key": "hospitals.why.eyebrow",
+      "default": "WHY THIS EXISTS",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 77
+    },
+    {
+      "key": "hospitals.why.title",
+      "default": "The gaps are",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 79
+    },
+    {
+      "key": "hospitals.why.drop",
+      "default": "between the systems.",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 80
+    },
+    {
+      "key": "hospitals.why.lead",
+      "default": "Most hospitals do not have a software problem inside any one department. They have a handoff problem between all of them.",
+      "type": "rich",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 82
+    },
+    {
+      "key": "hospitals.changes.eyebrow",
+      "default": "WHAT CHANGES",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 106
+    },
+    {
+      "key": "hospitals.changes.title",
+      "default": "What a floor looks like",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 107
+    },
+    {
+      "key": "hospitals.changes.drop",
+      "default": "on one system.",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 108
+    },
+    {
+      "key": "hospitals.implementation.eyebrow",
+      "default": "IMPLEMENTATION",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 130
+    },
+    {
+      "key": "hospitals.implementation.title",
+      "default": "How a hospital",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 131
+    },
+    {
+      "key": "hospitals.implementation.drop",
+      "default": "goes live.",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 132
+    },
+    {
+      "key": "hospitals.implementation.lead",
+      "default": "Nothing here is self-serve. An environment is configured against how your building actually runs, then handed to your administrators.",
+      "type": "rich",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 134
+    },
+    {
+      "key": "hospitals.arrangement.eyebrow",
+      "default": "THE ARRANGEMENT",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 153
+    },
+    {
+      "key": "hospitals.arrangement.title",
+      "default": "Who runs",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 154
+    },
+    {
+      "key": "hospitals.arrangement.drop",
+      "default": "what.",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 155
+    },
+    {
+      "key": "hospitals.cta.eyebrow",
+      "default": "BRING YOUR HOSPITAL ONTO APNEDOCTORS",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 167
+    },
+    {
+      "key": "hospitals.cta.title",
+      "default": "Tell us how your floor runs.",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 168
+    },
+    {
+      "key": "hospitals.cta.drop",
+      "default": "We will configure around it.",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 169
+    },
+    {
+      "key": "hospitals.cta.lead",
+      "default": "The first conversation is about your departments and your workflows — not a demo of features you will never enable.",
+      "type": "rich",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 170
+    },
+    {
+      "key": "hospitals.cta.cta_primary",
+      "default": "Talk to ApneDoctors",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 176
+    },
+    {
+      "key": "hospitals.cta.cta_secondary",
+      "default": "Hospital sign in",
+      "type": "text",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 177
+    },
+    {
+      "key": "hospitals.onboarding.sequence.steps.1.k",
+      "default": "Discovery",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 22
+    },
+    {
+      "key": "hospitals.onboarding.sequence.steps.1.v",
+      "default": "We map your departments, roles, patient volumes, the systems you already run and the points where information is currently re-entered.",
+      "type": "rich",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 22
+    },
+    {
+      "key": "hospitals.onboarding.sequence.steps.2.k",
+      "default": "Scope",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "hospitals.onboarding.sequence.steps.2.v",
+      "default": "Which modules you run at launch, which come later, who holds which role, and what the first go-live actually covers.",
+      "type": "rich",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "hospitals.onboarding.sequence.steps.3.k",
+      "default": "Provisioning",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "hospitals.onboarding.sequence.steps.3.v",
+      "default": "Your hospital identity and code are created, and an environment is stood up that holds only your hospital's data.",
+      "type": "rich",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "hospitals.onboarding.sequence.steps.4.k",
+      "default": "Configuration",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "hospitals.onboarding.sequence.steps.4.v",
+      "default": "Departments, rooms, consultation types, pharmacy setup and billing rules are set against how your floor works.",
+      "type": "rich",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "hospitals.onboarding.sequence.steps.5.k",
+      "default": "Users and roles",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 26
+    },
+    {
+      "key": "hospitals.onboarding.sequence.steps.5.v",
+      "default": "Administrators, reception, clinicians, pharmacy and billing staff are created and granted the surface their work needs.",
+      "type": "rich",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 26
+    },
+    {
+      "key": "hospitals.onboarding.sequence.steps.6.k",
+      "default": "Training",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 27
+    },
+    {
+      "key": "hospitals.onboarding.sequence.steps.6.v",
+      "default": "Each group is trained on the surface they will actually use — reception on check-in, clinicians on ApneDoc, the counter on ApneMeds.",
+      "type": "rich",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 27
+    },
+    {
+      "key": "hospitals.onboarding.sequence.steps.7.k",
+      "default": "Pilot",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 28
+    },
+    {
+      "key": "hospitals.onboarding.sequence.steps.7.v",
+      "default": "A department or a shift runs live while the rest of the hospital continues as-is, so problems surface at small scale.",
+      "type": "rich",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 28
+    },
+    {
+      "key": "hospitals.onboarding.sequence.steps.8.k",
+      "default": "Go-live",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 29
+    },
+    {
+      "key": "hospitals.onboarding.sequence.steps.8.v",
+      "default": "The QR code goes up at reception, the remaining departments switch over, and support stays close through the first weeks.",
+      "type": "rich",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 29
+    },
+    {
+      "key": "hospitals.onboarding.needed.specs.1.k",
+      "default": "From your side",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 33
+    },
+    {
+      "key": "hospitals.onboarding.needed.specs.1.v",
+      "default": "An operational owner who can make decisions about workflow, an administrator who will hold the owner role, and access to the people who work each station.",
+      "type": "rich",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 33
+    },
+    {
+      "key": "hospitals.onboarding.needed.specs.2.k",
+      "default": "Hospital details",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 34
+    },
+    {
+      "key": "hospitals.onboarding.needed.specs.2.v",
+      "default": "Legal entity, departments, rooms and consultation types, clinician list with registration details, and pharmacy licence if you run a counter.",
+      "type": "rich",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 34
+    },
+    {
+      "key": "hospitals.onboarding.needed.specs.3.k",
+      "default": "Existing systems",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 35
+    },
+    {
+      "key": "hospitals.onboarding.needed.specs.3.v",
+      "default": "What you run today for records, billing and pharmacy, and what has to keep working alongside ApneDoctors.",
+      "type": "rich",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 35
+    },
+    {
+      "key": "hospitals.onboarding.needed.specs.4.k",
+      "default": "Devices",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 36
+    },
+    {
+      "key": "hospitals.onboarding.needed.specs.4.v",
+      "default": "Workstations for reception, clinicians and the counter, and at least one display or print position for the check-in code.",
+      "type": "rich",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 36
+    },
+    {
+      "key": "hospitals.onboarding.needed.specs.5.k",
+      "default": "Data",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 37
+    },
+    {
+      "key": "hospitals.onboarding.needed.specs.5.v",
+      "default": "If historical records are being brought across, the format and volume — decided during scope, never assumed.",
+      "type": "rich",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 37
+    },
+    {
+      "key": "hospitals.onboarding.questions.items.1.code",
+      "default": "Q",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 41
+    },
+    {
+      "key": "hospitals.onboarding.questions.items.1.k",
+      "default": "How long does it take?",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 41
+    },
+    {
+      "key": "hospitals.onboarding.questions.items.1.v",
+      "default": "It depends on the number of departments and whether historical data comes across. Discovery and scope are the parts worth not rushing.",
+      "type": "rich",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 41
+    },
+    {
+      "key": "hospitals.onboarding.questions.items.2.code",
+      "default": "Q",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 42
+    },
+    {
+      "key": "hospitals.onboarding.questions.items.2.k",
+      "default": "Do we have to switch everything at once?",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 42
+    },
+    {
+      "key": "hospitals.onboarding.questions.items.2.v",
+      "default": "No. A pilot department or a single shift is the normal path, so the first problems appear at small scale.",
+      "type": "rich",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 42
+    },
+    {
+      "key": "hospitals.onboarding.questions.items.3.code",
+      "default": "Q",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 43
+    },
+    {
+      "key": "hospitals.onboarding.questions.items.3.k",
+      "default": "Who holds the administrator role?",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 43
+    },
+    {
+      "key": "hospitals.onboarding.questions.items.3.v",
+      "default": "Someone at your hospital. We provision the environment and issue credentials; you own the users inside it from then on.",
+      "type": "rich",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 43
+    },
+    {
+      "key": "hospitals.onboarding.questions.items.4.code",
+      "default": "Q",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 44
+    },
+    {
+      "key": "hospitals.onboarding.questions.items.4.k",
+      "default": "What happens after go-live?",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 44
+    },
+    {
+      "key": "hospitals.onboarding.questions.items.4.v",
+      "default": "Support requests raised from your environment reach us attached to your tenant, so nobody has to explain which hospital they are calling from.",
+      "type": "rich",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 44
+    },
+    {
+      "key": "hospitals.onboarding.hero.eyebrow",
+      "default": "HOSPITALS · ONBOARDING",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 50
+    },
+    {
+      "key": "hospitals.onboarding.hero.title",
+      "default": "Configured around you,",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 51
+    },
+    {
+      "key": "hospitals.onboarding.hero.drop",
+      "default": "then handed over.",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 52
+    },
+    {
+      "key": "hospitals.onboarding.hero.lead",
+      "default": "A hospital is not signed up, it is provisioned. This is the sequence from the first conversation to the first patient scanning in at your reception.",
+      "type": "rich",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 53
+    },
+    {
+      "key": "hospitals.onboarding.hero.cta_primary",
+      "default": "Start the conversation",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 59
+    },
+    {
+      "key": "hospitals.onboarding.hero.cta_secondary",
+      "default": "What hospitals get",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 60
+    },
+    {
+      "key": "hospitals.onboarding.sequence.eyebrow",
+      "default": "THE SEQUENCE",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 69
+    },
+    {
+      "key": "hospitals.onboarding.sequence.title",
+      "default": "Eight phases,",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 70
+    },
+    {
+      "key": "hospitals.onboarding.sequence.drop",
+      "default": "in order.",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 71
+    },
+    {
+      "key": "hospitals.onboarding.needed.eyebrow",
+      "default": "WHAT WE NEED",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 86
+    },
+    {
+      "key": "hospitals.onboarding.needed.title",
+      "default": "What to have",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 87
+    },
+    {
+      "key": "hospitals.onboarding.needed.drop",
+      "default": "ready.",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 88
+    },
+    {
+      "key": "hospitals.onboarding.needed.lead",
+      "default": "None of this is required before the first conversation. It is what the work eventually needs.",
+      "type": "rich",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 90
+    },
+    {
+      "key": "hospitals.onboarding.questions.eyebrow",
+      "default": "ASKED EVERY TIME",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 108
+    },
+    {
+      "key": "hospitals.onboarding.questions.title",
+      "default": "The practical",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 109
+    },
+    {
+      "key": "hospitals.onboarding.questions.drop",
+      "default": "questions.",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 110
+    },
+    {
+      "key": "hospitals.onboarding.questions.note",
+      "default": "We do not publish implementation timelines as a promise. The honest answer depends on your departments, your data and how much runs in parallel — and we would rather tell you that than quote a number we cannot hold.",
+      "type": "rich",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 118
+    },
+    {
+      "key": "hospitals.onboarding.cta.eyebrow",
+      "default": "NEXT STEP",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 130
+    },
+    {
+      "key": "hospitals.onboarding.cta.title",
+      "default": "Start with discovery.",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 131
+    },
+    {
+      "key": "hospitals.onboarding.cta.drop",
+      "default": "Everything follows from it.",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 132
+    },
+    {
+      "key": "hospitals.onboarding.cta.lead",
+      "default": "One conversation about how your hospital actually runs, before anyone talks about software.",
+      "type": "rich",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 133
+    },
+    {
+      "key": "hospitals.onboarding.cta.cta_primary",
+      "default": "Talk to ApneDoctors",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 139
+    },
+    {
+      "key": "hospitals.onboarding.cta.cta_secondary",
+      "default": "The architecture",
+      "type": "text",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 140
+    },
+    {
+      "key": "patients.how.steps.1.k",
+      "default": "Sign in with your number",
+      "type": "text",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "patients.how.steps.1.v",
+      "default": "A mobile number and a one-time code. No account to create, no password to remember.",
+      "type": "rich",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "patients.how.steps.2.k",
+      "default": "Complete your profile once",
+      "type": "text",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "patients.how.steps.2.v",
+      "default": "Name, age, blood group, allergies and history. It stays private until you choose to share it.",
+      "type": "rich",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "patients.how.steps.3.k",
+      "default": "Scan when you arrive",
+      "type": "text",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 26
+    },
+    {
+      "key": "patients.how.steps.3.v",
+      "default": "The hospital's code opens your visit there, and only there.",
+      "type": "rich",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 26
+    },
+    {
+      "key": "patients.how.steps.4.k",
+      "default": "Answer while you wait",
+      "type": "text",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 27
+    },
+    {
+      "key": "patients.how.steps.4.v",
+      "default": "Pre-screening asks in plain language; your doctor gets a clear summary before you sit down.",
+      "type": "rich",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 27
+    },
+    {
+      "key": "patients.how.steps.5.k",
+      "default": "Watch the queue",
+      "type": "text",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 28
+    },
+    {
+      "key": "patients.how.steps.5.v",
+      "default": "How many are ahead of you, how long it should be, and what has already happened.",
+      "type": "rich",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 28
+    },
+    {
+      "key": "patients.how.steps.6.k",
+      "default": "See the doctor",
+      "type": "text",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 29
+    },
+    {
+      "key": "patients.how.steps.6.v",
+      "default": "In person or by video, with your context already on their screen.",
+      "type": "rich",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 29
+    },
+    {
+      "key": "patients.how.steps.7.k",
+      "default": "Collect your prescription",
+      "type": "text",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 30
+    },
+    {
+      "key": "patients.how.steps.7.v",
+      "default": "It reaches you and the pharmacy counter at the same moment the doctor signs it.",
+      "type": "rich",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 30
+    },
+    {
+      "key": "patients.how.steps.8.k",
+      "default": "Keep the record",
+      "type": "text",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 31
+    },
+    {
+      "key": "patients.how.steps.8.v",
+      "default": "The visit is written back to a health record that stays yours across hospitals.",
+      "type": "rich",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 31
+    },
+    {
+      "key": "patients.record.items.1.code",
+      "default": "YOURS",
+      "type": "text",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 35
+    },
+    {
+      "key": "patients.record.items.1.k",
+      "default": "Your profile",
+      "type": "text",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 35
+    },
+    {
+      "key": "patients.record.items.1.v",
+      "default": "Held by you, not stored inside one hospital's system as their copy of you.",
+      "type": "rich",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 35
+    },
+    {
+      "key": "patients.record.items.2.code",
+      "default": "YOURS",
+      "type": "text",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 36
+    },
+    {
+      "key": "patients.record.items.2.k",
+      "default": "Your choice to share",
+      "type": "text",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 36
+    },
+    {
+      "key": "patients.record.items.2.v",
+      "default": "A hospital receives what a visit requires when you scan its code. Another hospital means another scan.",
+      "type": "rich",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 36
+    },
+    {
+      "key": "patients.record.items.3.code",
+      "default": "YOURS",
+      "type": "text",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 37
+    },
+    {
+      "key": "patients.record.items.3.k",
+      "default": "Your record",
+      "type": "text",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 37
+    },
+    {
+      "key": "patients.record.items.3.v",
+      "default": "Consultations, prescriptions and diagnoses in one timeline, across the hospitals you have visited.",
+      "type": "rich",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 37
+    },
+    {
+      "key": "patients.record.items.4.code",
+      "default": "YOURS",
+      "type": "text",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 38
+    },
+    {
+      "key": "patients.record.items.4.k",
+      "default": "Your history, once",
+      "type": "text",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 38
+    },
+    {
+      "key": "patients.record.items.4.v",
+      "default": "Allergies and conditions are recorded once and travel with you instead of being asked again at every desk.",
+      "type": "rich",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 38
+    },
+    {
+      "key": "patients.hero.eyebrow",
+      "default": "FOR PATIENTS",
+      "type": "text",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 44
+    },
+    {
+      "key": "patients.hero.title",
+      "default": "Healthcare that",
+      "type": "text",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 45
+    },
+    {
+      "key": "patients.hero.drop",
+      "default": "already knows you.",
+      "type": "text",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 46
+    },
+    {
+      "key": "patients.hero.lead",
+      "default": "You should not have to write your blood group on a clipboard at every hospital, and you should not have to guess how long the wait is. One identity, one scan, and a record that comes with you.",
+      "type": "rich",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 47
+    },
+    {
+      "key": "patients.hero.cta_primary",
+      "default": "Patient sign in",
+      "type": "text",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 53
+    },
+    {
+      "key": "patients.hero.cta_secondary",
+      "default": "How check-in works",
+      "type": "text",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 54
+    },
+    {
+      "key": "patients.how.eyebrow",
+      "default": "HOW IT WORKS",
+      "type": "text",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 63
+    },
+    {
+      "key": "patients.how.title",
+      "default": "Eight steps,",
+      "type": "text",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 64
+    },
+    {
+      "key": "patients.how.drop",
+      "default": "most of them invisible.",
+      "type": "text",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 65
+    },
+    {
+      "key": "patients.record.eyebrow",
+      "default": "YOUR HEALTH RECORD",
+      "type": "text",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 88
+    },
+    {
+      "key": "patients.record.title",
+      "default": "Your health data",
+      "type": "text",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 89
+    },
+    {
+      "key": "patients.record.drop",
+      "default": "is yours.",
+      "type": "text",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 90
+    },
+    {
+      "key": "patients.record.lead",
+      "default": "ApneDoctors connects care without turning your health identity into a commodity. The profile belongs to you; a hospital receives what a visit requires, when you scan in.",
+      "type": "rich",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 92
+    },
+    {
+      "key": "patients.record.note",
+      "default": "Scanning a hospital’s code is what shares your profile with that hospital. Nothing is shared before it, and visiting a different hospital means scanning there too.",
+      "type": "rich",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 104
+    },
+    {
+      "key": "patients.cta.eyebrow",
+      "default": "FOR PATIENTS",
+      "type": "text",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 116
+    },
+    {
+      "key": "patients.cta.title",
+      "default": "Start your",
+      "type": "text",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 117
+    },
+    {
+      "key": "patients.cta.drop",
+      "default": "healthcare journey.",
+      "type": "text",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 118
+    },
+    {
+      "key": "patients.cta.lead",
+      "default": "Sign in with your mobile number. The profile takes a minute, once.",
+      "type": "rich",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 119
+    },
+    {
+      "key": "patients.cta.cta_primary",
+      "default": "Patient sign in",
+      "type": "text",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 125
+    },
+    {
+      "key": "patients.cta.cta_secondary",
+      "default": "Privacy",
+      "type": "text",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 126
+    },
+    {
+      "key": "patients.qr_check_in.scan.steps.1.k",
+      "default": "The hospital displays its code",
+      "type": "text",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "patients.qr_check_in.scan.steps.1.v",
+      "default": "At reception, in the waiting area, on a kiosk or on a poster. The code identifies that hospital and nothing else.",
+      "type": "rich",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "patients.qr_check_in.scan.steps.2.k",
+      "default": "The patient scans it",
+      "type": "text",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "patients.qr_check_in.scan.steps.2.v",
+      "default": "From inside the ApneDoctors app, on arrival. There is no form at the desk and no number to remember.",
+      "type": "rich",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "patients.qr_check_in.scan.steps.3.k",
+      "default": "The hospital context is set",
+      "type": "text",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "patients.qr_check_in.scan.steps.3.v",
+      "default": "The system now knows which tenant this visit belongs to — and the hospital knows a patient has arrived.",
+      "type": "rich",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "patients.qr_check_in.scan.steps.4.k",
+      "default": "The visit opens",
+      "type": "text",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 26
+    },
+    {
+      "key": "patients.qr_check_in.scan.steps.4.v",
+      "default": "The patient's profile reaches that hospital, scoped to this visit, because the patient chose to scan.",
+      "type": "rich",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 26
+    },
+    {
+      "key": "patients.qr_check_in.scan.steps.5.k",
+      "default": "The queue position is issued",
+      "type": "text",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 27
+    },
+    {
+      "key": "patients.qr_check_in.scan.steps.5.v",
+      "default": "Department, position and an estimated wait, visible on the patient's phone from that moment.",
+      "type": "rich",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 27
+    },
+    {
+      "key": "patients.qr_check_in.scan.steps.6.k",
+      "default": "Pre-screening begins",
+      "type": "text",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 28
+    },
+    {
+      "key": "patients.qr_check_in.scan.steps.6.v",
+      "default": "Intake runs while the patient waits, so the clinician opens a prepared patient rather than a blank one.",
+      "type": "rich",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 28
+    },
+    {
+      "key": "patients.qr_check_in.detail.specs.1.k",
+      "default": "What the code is",
+      "type": "text",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 32
+    },
+    {
+      "key": "patients.qr_check_in.detail.specs.1.v",
+      "default": "A hospital's own identity on the platform, tied to its tenant and its code — for example HOSP-RJK-04421. It is not a generic link.",
+      "type": "rich",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 32
+    },
+    {
+      "key": "patients.qr_check_in.detail.specs.2.k",
+      "default": "Where it lives",
+      "type": "text",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 33
+    },
+    {
+      "key": "patients.qr_check_in.detail.specs.2.v",
+      "default": "Reception displays, waiting areas, consultation floors, kiosks and printed material. A hospital can run more than one display position.",
+      "type": "rich",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 33
+    },
+    {
+      "key": "patients.qr_check_in.detail.specs.3.k",
+      "default": "What it does not do",
+      "type": "text",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 34
+    },
+    {
+      "key": "patients.qr_check_in.detail.specs.3.v",
+      "default": "It carries no patient information and grants nothing on its own. Scanning is the patient's action, from their signed-in app.",
+      "type": "rich",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 34
+    },
+    {
+      "key": "patients.qr_check_in.detail.specs.4.k",
+      "default": "What the hospital sees",
+      "type": "text",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 35
+    },
+    {
+      "key": "patients.qr_check_in.detail.specs.4.v",
+      "default": "A live intake list: who has arrived, for which department, at what time — each arrival opening a visit on that tenant.",
+      "type": "rich",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 35
+    },
+    {
+      "key": "patients.qr_check_in.detail.specs.5.k",
+      "default": "Visiting a second hospital",
+      "type": "text",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 36
+    },
+    {
+      "key": "patients.qr_check_in.detail.specs.5.v",
+      "default": "A different hospital means a different code. Sharing is per hospital, by the patient scanning there.",
+      "type": "rich",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 36
+    },
+    {
+      "key": "patients.qr_check_in.hero.eyebrow",
+      "default": "NODE 02 · CHECK-IN",
+      "type": "text",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 42
+    },
+    {
+      "key": "patients.qr_check_in.hero.title",
+      "default": "Walk in.",
+      "type": "text",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 43
+    },
+    {
+      "key": "patients.qr_check_in.hero.drop",
+      "default": "Scan once.",
+      "type": "text",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 44
+    },
+    {
+      "key": "patients.qr_check_in.hero.lead",
+      "default": "The QR code is the bridge between the physical hospital and everything digital that follows. It answers two questions at the same instant: which hospital is this visit, and which patient just walked through the door.",
+      "type": "rich",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 45
+    },
+    {
+      "key": "patients.qr_check_in.hero.cta_primary",
+      "default": "Patient sign in",
+      "type": "text",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 51
+    },
+    {
+      "key": "patients.qr_check_in.hero.cta_secondary",
+      "default": "For hospitals",
+      "type": "text",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 52
+    },
+    {
+      "key": "patients.qr_check_in.scan.eyebrow",
+      "default": "THE SCAN",
+      "type": "text",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 63
+    },
+    {
+      "key": "patients.qr_check_in.scan.title",
+      "default": "Six things,",
+      "type": "text",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 64
+    },
+    {
+      "key": "patients.qr_check_in.scan.drop",
+      "default": "one gesture.",
+      "type": "text",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 65
+    },
+    {
+      "key": "patients.qr_check_in.detail.eyebrow",
+      "default": "THE DETAIL",
+      "type": "text",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 80
+    },
+    {
+      "key": "patients.qr_check_in.detail.title",
+      "default": "What the code",
+      "type": "text",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 81
+    },
+    {
+      "key": "patients.qr_check_in.detail.drop",
+      "default": "actually is.",
+      "type": "text",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 82
+    },
+    {
+      "key": "patients.qr_check_in.detail.note",
+      "default": "The code shown anywhere on this website is an illustration, not a working hospital code. Scanning it will not check you in anywhere.",
+      "type": "rich",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 89
+    },
+    {
+      "key": "patients.qr_check_in.inflow.before",
+      "default": "IDENTITY",
+      "type": "text",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 104
+    },
+    {
+      "key": "patients.qr_check_in.inflow.here",
+      "default": "CHECK-IN",
+      "type": "text",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 105
+    },
+    {
+      "key": "patients.qr_check_in.inflow.after",
+      "default": "PRE-SCREENING",
+      "type": "text",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 106
+    },
+    {
+      "key": "patients.qr_check_in.cta.eyebrow",
+      "default": "FOR HOSPITALS",
+      "type": "text",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 113
+    },
+    {
+      "key": "patients.qr_check_in.cta.title",
+      "default": "Put your code",
+      "type": "text",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 114
+    },
+    {
+      "key": "patients.qr_check_in.cta.drop",
+      "default": "at your front desk.",
+      "type": "text",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 115
+    },
+    {
+      "key": "patients.qr_check_in.cta.lead",
+      "default": "Every hospital provisioned on ApneDoctors gets its own code and reception display as part of going live.",
+      "type": "rich",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 116
+    },
+    {
+      "key": "patients.qr_check_in.cta.cta_primary",
+      "default": "Talk to ApneDoctors",
+      "type": "text",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 122
+    },
+    {
+      "key": "patients.qr_check_in.cta.cta_secondary",
+      "default": "How onboarding works",
+      "type": "text",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 123
+    },
+    {
+      "key": "pharmacy.why.steps.1.k",
+      "default": "Prescriptions arrive as images",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 22
+    },
+    {
+      "key": "pharmacy.why.steps.1.v",
+      "default": "A photograph of a slip is not a record. Somebody reads it, somebody types it, and a mistake is one bad character away.",
+      "type": "rich",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 22
+    },
+    {
+      "key": "pharmacy.why.steps.2.k",
+      "default": "Stock is discovered at the counter",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "pharmacy.why.steps.2.v",
+      "default": "The patient is standing there when the shelf turns out to be empty, and the substitution conversation starts from zero.",
+      "type": "rich",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "pharmacy.why.steps.3.k",
+      "default": "Dispensing is not written back",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "pharmacy.why.steps.3.v",
+      "default": "What was actually handed over rarely reaches the patient's record or the hospital's bill in the same shape.",
+      "type": "rich",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "pharmacy.why.steps.4.k",
+      "default": "Billing happens twice",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "pharmacy.why.steps.4.v",
+      "default": "The pharmacy bills, the hospital bills, and reconciliation is somebody's evening.",
+      "type": "rich",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "pharmacy.counter.items.1.code",
+      "default": "COUNTER",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 29
+    },
+    {
+      "key": "pharmacy.counter.items.1.k",
+      "default": "Verified intake",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 29
+    },
+    {
+      "key": "pharmacy.counter.items.1.v",
+      "default": "Prescriptions arrive as records signed in ApneDoc, tied to the patient and the visit.",
+      "type": "rich",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 29
+    },
+    {
+      "key": "pharmacy.counter.items.2.code",
+      "default": "COUNTER",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 30
+    },
+    {
+      "key": "pharmacy.counter.items.2.k",
+      "default": "Stock resolution",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 30
+    },
+    {
+      "key": "pharmacy.counter.items.2.v",
+      "default": "Availability is checked before the patient reaches you, so substitutions are planned rather than improvised.",
+      "type": "rich",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 30
+    },
+    {
+      "key": "pharmacy.counter.items.3.code",
+      "default": "COUNTER",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 31
+    },
+    {
+      "key": "pharmacy.counter.items.3.k",
+      "default": "Dispensing log",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 31
+    },
+    {
+      "key": "pharmacy.counter.items.3.v",
+      "default": "Every hand-over recorded against the prescription line, with who dispensed and when.",
+      "type": "rich",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 31
+    },
+    {
+      "key": "pharmacy.counter.items.4.code",
+      "default": "COUNTER",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 32
+    },
+    {
+      "key": "pharmacy.counter.items.4.k",
+      "default": "Billing",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 32
+    },
+    {
+      "key": "pharmacy.counter.items.4.v",
+      "default": "Charges settle into the visit the doctor opened, not a separate pharmacy invoice.",
+      "type": "rich",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 32
+    },
+    {
+      "key": "pharmacy.counter.items.5.code",
+      "default": "COUNTER",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 33
+    },
+    {
+      "key": "pharmacy.counter.items.5.k",
+      "default": "Queue view",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 33
+    },
+    {
+      "key": "pharmacy.counter.items.5.v",
+      "default": "Ready, pulling, and waiting on stock — in arrival order, on one screen.",
+      "type": "rich",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 33
+    },
+    {
+      "key": "pharmacy.counter.items.6.code",
+      "default": "COUNTER",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 34
+    },
+    {
+      "key": "pharmacy.counter.items.6.k",
+      "default": "Record write-back",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 34
+    },
+    {
+      "key": "pharmacy.counter.items.6.v",
+      "default": "Dispensed items become part of the patient's health record automatically.",
+      "type": "rich",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 34
+    },
+    {
+      "key": "pharmacy.connecting.specs.1.k",
+      "default": "In-house pharmacies",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 38
+    },
+    {
+      "key": "pharmacy.connecting.specs.1.v",
+      "default": "If your hospital runs ApneDoctors OS, ApneMeds is a module inside that environment and needs no separate arrangement.",
+      "type": "rich",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 38
+    },
+    {
+      "key": "pharmacy.connecting.specs.2.k",
+      "default": "Connected pharmacies",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 39
+    },
+    {
+      "key": "pharmacy.connecting.specs.2.v",
+      "default": "A standalone pharmacy serving a hospital on the network is connected to that hospital's tenant, and sees only its prescriptions.",
+      "type": "rich",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 39
+    },
+    {
+      "key": "pharmacy.connecting.specs.3.k",
+      "default": "What you sign in with",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 40
+    },
+    {
+      "key": "pharmacy.connecting.specs.3.v",
+      "default": "Your pharmacy licence number and an access key, on a named counter terminal.",
+      "type": "rich",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 40
+    },
+    {
+      "key": "pharmacy.connecting.specs.4.k",
+      "default": "What you need",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 41
+    },
+    {
+      "key": "pharmacy.connecting.specs.4.v",
+      "default": "A workstation at the counter, your licence details, and the hospital you serve already on ApneDoctors.",
+      "type": "rich",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 41
+    },
+    {
+      "key": "pharmacy.hero.eyebrow",
+      "default": "FOR PHARMACIES",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 47
+    },
+    {
+      "key": "pharmacy.hero.title",
+      "default": "From prescription",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 48
+    },
+    {
+      "key": "pharmacy.hero.drop",
+      "default": "to fulfilment.",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 49
+    },
+    {
+      "key": "pharmacy.hero.lead",
+      "default": "ApneMeds is the counter inside ApneDoctors. Prescriptions arrive already verified against the patient they belong to and already checked against your shelf — and handing them over closes the bill and the record at the same time.",
+      "type": "rich",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 50
+    },
+    {
+      "key": "pharmacy.hero.cta_primary",
+      "default": "Connect your pharmacy",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 56
+    },
+    {
+      "key": "pharmacy.hero.cta_secondary",
+      "default": "Pharmacy sign in",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 57
+    },
+    {
+      "key": "pharmacy.why.eyebrow",
+      "default": "WHY THIS EXISTS",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 66
+    },
+    {
+      "key": "pharmacy.why.title",
+      "default": "The counter is where",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 68
+    },
+    {
+      "key": "pharmacy.why.drop",
+      "default": "the handoff breaks.",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 69
+    },
+    {
+      "key": "pharmacy.why.lead",
+      "default": "A pharmacy is the last step of a visit and usually the least connected one.",
+      "type": "rich",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 71
+    },
+    {
+      "key": "pharmacy.counter.eyebrow",
+      "default": "AT THE COUNTER",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 95
+    },
+    {
+      "key": "pharmacy.counter.title",
+      "default": "What the terminal",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 96
+    },
+    {
+      "key": "pharmacy.counter.drop",
+      "default": "handles.",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 97
+    },
+    {
+      "key": "pharmacy.connecting.eyebrow",
+      "default": "CONNECTING",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 111
+    },
+    {
+      "key": "pharmacy.connecting.title",
+      "default": "How a pharmacy",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 112
+    },
+    {
+      "key": "pharmacy.connecting.drop",
+      "default": "joins.",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 113
+    },
+    {
+      "key": "pharmacy.cta.eyebrow",
+      "default": "FOR PHARMACIES",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 125
+    },
+    {
+      "key": "pharmacy.cta.title",
+      "default": "Connect your",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 126
+    },
+    {
+      "key": "pharmacy.cta.drop",
+      "default": "counter.",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 127
+    },
+    {
+      "key": "pharmacy.cta.lead",
+      "default": "Tell us where you dispense and which hospital you serve, and we will take it from there.",
+      "type": "rich",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 128
+    },
+    {
+      "key": "pharmacy.cta.cta_primary",
+      "default": "Talk to ApneDoctors",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 134
+    },
+    {
+      "key": "pharmacy.cta.cta_secondary",
+      "default": "See ApneMeds",
+      "type": "text",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 135
+    },
+    {
       "key": "platform.surfaces.items.app.code",
       "default": "APP",
       "type": "text",
@@ -6508,6 +10388,234 @@
       "line": 57
     },
     {
+      "key": "access.routes",
+      "route": "/access",
+      "file": "app/access/page.tsx",
+      "line": 31
+    },
+    {
+      "key": "access.hq",
+      "route": "/access",
+      "file": "app/access/page.tsx",
+      "line": 70
+    },
+    {
+      "key": "doctors.queue",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 63
+    },
+    {
+      "key": "doctors.consultation",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 69
+    },
+    {
+      "key": "doctors.prescreen",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 92
+    },
+    {
+      "key": "doctors.yours",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 94
+    },
+    {
+      "key": "doctors.joining",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 109
+    },
+    {
+      "key": "doctors.cta",
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "line": 126
+    },
+    {
+      "key": "doctors.join.how",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 34
+    },
+    {
+      "key": "doctors.join.form",
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "line": 60
+    },
+    {
+      "key": "hospitals.why",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 72
+    },
+    {
+      "key": "hospitals.command_bridge",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 96
+    },
+    {
+      "key": "hospitals.changes",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 102
+    },
+    {
+      "key": "hospitals.patient_flow",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 117
+    },
+    {
+      "key": "hospitals.architecture",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 123
+    },
+    {
+      "key": "hospitals.implementation",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 125
+    },
+    {
+      "key": "hospitals.arrangement",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 148
+    },
+    {
+      "key": "hospitals.cta",
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "line": 165
+    },
+    {
+      "key": "hospitals.onboarding.sequence",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 64
+    },
+    {
+      "key": "hospitals.onboarding.needed",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 81
+    },
+    {
+      "key": "hospitals.onboarding.questions",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 104
+    },
+    {
+      "key": "hospitals.onboarding.cta",
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "line": 128
+    },
+    {
+      "key": "patients.how",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 58
+    },
+    {
+      "key": "patients.check_in",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 75
+    },
+    {
+      "key": "patients.prescreen",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 76
+    },
+    {
+      "key": "patients.queue",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 78
+    },
+    {
+      "key": "patients.record",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 84
+    },
+    {
+      "key": "patients.cta",
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "line": 114
+    },
+    {
+      "key": "patients.qr_check_in.demo",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 56
+    },
+    {
+      "key": "patients.qr_check_in.scan",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 58
+    },
+    {
+      "key": "patients.qr_check_in.detail",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 75
+    },
+    {
+      "key": "patients.qr_check_in.inflow",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 101
+    },
+    {
+      "key": "patients.qr_check_in.cta",
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "line": 111
+    },
+    {
+      "key": "pharmacy.why",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 61
+    },
+    {
+      "key": "pharmacy.inventory",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 85
+    },
+    {
+      "key": "pharmacy.counter",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 91
+    },
+    {
+      "key": "pharmacy.connecting",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 106
+    },
+    {
+      "key": "pharmacy.cta",
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "line": 123
+    },
+    {
       "key": "platform.surfaces",
       "route": "/platform",
       "file": "app/platform/page.tsx",
@@ -6750,6 +10858,12 @@
   ],
   "collections": [
     {
+      "name": "accessRoutes",
+      "route": "/access",
+      "file": "app/access/page.tsx",
+      "line": 16
+    },
+    {
       "name": "careSequence",
       "route": "/platform",
       "file": "app/platform/page.tsx",
@@ -6805,6 +10919,78 @@
     }
   ],
   "routes": [
+    {
+      "route": "/access",
+      "file": "app/access/page.tsx",
+      "title": "Access",
+      "description": "Sign in to ApneDoctors as a patient, doctor, hospital or pharmacy — each role enters through its own surface."
+    },
+    {
+      "route": "/access/doctor",
+      "file": "app/access/doctor/page.tsx",
+      "title": "Doctor sign in",
+      "description": "ApneDoctors is healthcare infrastructure: one multi-tenant platform connecting patients, doctors, hospitals and pharmacies through a single operating layer."
+    },
+    {
+      "route": "/access/hospital",
+      "file": "app/access/hospital/page.tsx",
+      "title": "Hospital sign in",
+      "description": "ApneDoctors is healthcare infrastructure: one multi-tenant platform connecting patients, doctors, hospitals and pharmacies through a single operating layer."
+    },
+    {
+      "route": "/access/patient",
+      "file": "app/access/patient/page.tsx",
+      "title": "Patient sign in",
+      "description": "ApneDoctors is healthcare infrastructure: one multi-tenant platform connecting patients, doctors, hospitals and pharmacies through a single operating layer."
+    },
+    {
+      "route": "/access/pharmacy",
+      "file": "app/access/pharmacy/page.tsx",
+      "title": "Pharmacy sign in",
+      "description": "ApneDoctors is healthcare infrastructure: one multi-tenant platform connecting patients, doctors, hospitals and pharmacies through a single operating layer."
+    },
+    {
+      "route": "/doctors",
+      "file": "app/doctors/page.tsx",
+      "title": "For doctors",
+      "description": "ApneDoc gives clinicians a prepared patient: queue built from check-in, a structured brief, full history, and prescribing that reaches the counter."
+    },
+    {
+      "route": "/doctors/join",
+      "file": "app/doctors/join/page.tsx",
+      "title": "Join ApneDoctors",
+      "description": "Practise on ApneDoc. Tell us where you practise and we will connect you, or bring your hospital onto ApneDoctors."
+    },
+    {
+      "route": "/hospitals",
+      "file": "app/hospitals/page.tsx",
+      "title": "For hospitals",
+      "description": "Provision your hospital as its own tenant on ApneDoctors OS — patient flow, doctors, pharmacy, billing and operations in one configured environment."
+    },
+    {
+      "route": "/hospitals/onboarding",
+      "file": "app/hospitals/onboarding/page.tsx",
+      "title": "Onboarding",
+      "description": "How a hospital is provisioned on ApneDoctors: requirements, module selection, tenant creation, roles, credentials and go-live."
+    },
+    {
+      "route": "/patients",
+      "file": "app/patients/page.tsx",
+      "title": "For patients",
+      "description": "One health identity, hospital check-in by QR, honest waiting times, and a record that follows you between hospitals."
+    },
+    {
+      "route": "/patients/qr-check-in",
+      "file": "app/patients/qr-check-in/page.tsx",
+      "title": "QR check-in",
+      "description": "Every hospital on ApneDoctors has its own code. One scan establishes the hospital, opens the visit and puts the patient in the queue."
+    },
+    {
+      "route": "/pharmacy",
+      "file": "app/pharmacy/page.tsx",
+      "title": "For pharmacies",
+      "description": "ApneMeds connects the counter to the prescription. Verified intake, resolved stock, logged dispensing and billing that closes the visit."
+    },
     {
       "route": "/platform",
       "file": "app/platform/page.tsx",

@@ -1,49 +1,60 @@
 import type { Metadata } from "next";
 import { AccessLayout } from "@/components/page/AccessLayout";
 import { Stat } from "@/components/mock/Frames";
+import { c, meta } from "@/lib/content";
 
-export const metadata: Metadata = { title: "Hospital sign in" };
+/* The sign-in routes never carried their own description: the fallback below
+   repeats the root layout's default so the rendered <head> stays the same. */
+export const metadata: Metadata = meta("/access/hospital", {
+  title: "Hospital sign in",
+  description:
+    "ApneDoctors is healthcare infrastructure: one multi-tenant platform connecting patients, doctors, hospitals and pharmacies through a single operating layer.",
+});
 
 export default function HospitalAccessPage() {
   return (
     <AccessLayout
-      product="ApneDoctors"
-      productAccent=" OS"
-      context="HOSPITAL COMMAND · SECURE"
-      title="Enter your"
-      drop="command bridge."
-      lead="Sign in to your hospital's environment. Your floor, your staff and your operations — isolated to your tenant."
+      product={c("access.hospital.product", "ApneDoctors")}
+      productAccent={c("access.hospital.product_accent", " OS")}
+      context={c("access.hospital.context", "HOSPITAL COMMAND · SECURE")}
+      title={c("access.hospital.title", "Enter your")}
+      drop={c("access.hospital.drop", "command bridge.")}
+      lead={c(
+        "access.hospital.lead",
+        "Sign in to your hospital's environment. Your floor, your staff and your operations — isolated to your tenant.",
+        { type: "rich" },
+      )}
       fields={[
         {
-          label: "HOSPITAL IDENTIFIER",
+          label: c("access.hospital.form.hospital.label", "HOSPITAL IDENTIFIER"),
           name: "hospital",
-          placeholder: "HOSP-XXX-00000",
-          badge: { text: "TENANT", tone: "neutral" },
-          hint: "ISSUED WHEN YOUR ENVIRONMENT WAS PROVISIONED",
+          placeholder: c("access.hospital.form.hospital.placeholder", "HOSP-XXX-00000"),
+          badge: { text: c("access.hospital.form.hospital.badge", "TENANT"), tone: "neutral" },
+          hint: c("access.hospital.form.hospital.hint", "ISSUED WHEN YOUR ENVIRONMENT WAS PROVISIONED"),
         },
         {
-          label: "ADMINISTRATOR EMAIL",
+          label: c("access.hospital.form.email.label", "ADMINISTRATOR EMAIL"),
           name: "email",
           type: "email",
-          placeholder: "admin@hospital.in",
+          placeholder: c("access.hospital.form.email.placeholder", "admin@hospital.in"),
           autoComplete: "email",
         },
         {
-          label: "ACCESS KEY",
+          label: c("access.hospital.form.key.label", "ACCESS KEY"),
           name: "key",
           type: "password",
-          placeholder: "••••••••••••",
+          placeholder: c("access.hospital.form.key.placeholder", "••••••••••••"),
           autoComplete: "current-password",
         },
       ]}
-      submitLabel="Enter command bridge"
-      alternate={{ label: "Hospital not provisioned yet?", href: "/hospitals/onboarding" }}
-      footNote="ACCESS IS SCOPED TO YOUR TENANT. NO HOSPITAL CAN REACH ANOTHER HOSPITAL'S ENVIRONMENT."
+      submitLabel={c("access.hospital.submit", "Enter command bridge")}
+      alternate={{ label: c("access.hospital.alternate", "Hospital not provisioned yet?"), href: "/hospitals/onboarding" }}
+      footNote={c("access.hospital.foot_note", "ACCESS IS SCOPED TO YOUR TENANT. NO HOSPITAL CAN REACH ANOTHER HOSPITAL'S ENVIRONMENT.")}
       panel={
         <div className="grid grid-cols-3 gap-2.5">
-          <Stat value="127" label="ADMITTED" />
-          <Stat value="23" label="IN QUEUE" tone="live" />
-          <Stat value="8" label="IN SURGERY" />
+          <Stat value={c("access.hospital.panel.1.value", "127")} label={c("access.hospital.panel.1.label", "ADMITTED")} />
+          <Stat value={c("access.hospital.panel.2.value", "23")} label={c("access.hospital.panel.2.label", "IN QUEUE")} tone="live" />
+          <Stat value={c("access.hospital.panel.3.value", "8")} label={c("access.hospital.panel.3.label", "IN SURGERY")} />
         </div>
       }
     />
