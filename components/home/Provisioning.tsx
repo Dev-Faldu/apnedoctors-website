@@ -114,21 +114,34 @@ function QRGlyph({ seed }: { seed: string }) {
   );
 }
 
-/* The real four phases, and their only appearance on the page. Not a
-   countdown — a timeline that has already finished. */
-const PHASES = [
-  { t: "T+0", k: "Tenant provisioned" },
-  { t: "T+4", k: "Configured" },
-  { t: "T+8", k: "Staff trained" },
-  { t: "LIVE", k: "First patient" },
-];
+export type ProvisioningCopy = {
+  eyebrow: string;
+  title: string;
+  titleDrop: string;
+  lead: string;
+  line: string;
+  workspaceLabel: string;
+  ready: string;
+  hospitalLabel: string;
+  cityLabel: string;
+  edit: string;
+  /* the placeholder hospital the manifest renders with before anyone types */
+  hospitalName: string;
+  city: string;
+  illustration: string;
+  /* The real four phases, and their only appearance on the page. Not a
+     countdown — a timeline that has already finished. */
+  phases: { t: string; k: string }[];
+  chips: string[];
+  rows: { hospital: string; tenant: string; admin: string; adminValue: string; isolation: string; isolationValue: string };
+};
 
-export function Provisioning() {
-  const [name, setName] = useState("City Hospital");
-  const [city, setCity] = useState("Rajkot");
+export function Provisioning({ copy }: { copy: ProvisioningCopy }) {
+  const [name, setName] = useState(copy.hospitalName);
+  const [city, setCity] = useState(copy.city);
 
-  const display = name.trim() || "City Hospital";
-  const code = `HOSP-${cityCode(city || "Rajkot")}-${serial(display + city)}`;
+  const display = name.trim() || copy.hospitalName;
+  const code = `HOSP-${cityCode(city || copy.city)}-${serial(display + city)}`;
 
   return (
     <section className="section" aria-label="Provisioning">
@@ -138,19 +151,17 @@ export function Provisioning() {
           <div className="lg:col-span-5">
             <p className="eyebrow label mb-6">
               <span className="dot dot-vital" aria-hidden="true" />
-              WHAT HAPPENS WHEN A HOSPITAL SIGNS
+              {copy.eyebrow}
             </p>
 
             <h2 className="t-h2">
-              You don&rsquo;t buy software.
+              {copy.title}
               <br />
-              <span className="t-drop">You get your hospital.</span>
+              <span className="t-drop">{copy.titleDrop}</span>
             </h2>
 
             <p className="t-lead mt-6 max-w-[44ch]">
-              Your own isolated workspace, your doctors, your QR code, your
-              data. Configured by our team and running your floor within 24
-              hours — no servers, no implementation fee, no man-day charges.
+              {copy.lead}
             </p>
 
             <p
@@ -160,7 +171,7 @@ export function Provisioning() {
                 borderColor: "var(--color-rule)",
               }}
             >
-              LIVE IN 24 HOURS · NO IMPLEMENTATION FEE · BROWSER ONLY
+              {copy.line}
             </p>
           </div>
 
@@ -179,13 +190,13 @@ export function Provisioning() {
                 style={{ borderColor: "rgba(255,255,255,0.08)" }}
               >
                 <p className="label" style={{ color: "#67788c" }}>
-                  YOUR WORKSPACE · T+0
+                  {copy.workspaceLabel}
                 </p>
                 <span
                   className="badge"
                   style={{ background: "rgba(14,122,99,0.18)", color: "#4fbfa2" }}
                 >
-                  Ready
+                  {copy.ready}
                 </span>
               </div>
 
@@ -194,8 +205,8 @@ export function Provisioning() {
                 style={{ background: "rgba(255,255,255,0.08)" }}
               >
                 {[
-                  { id: "hosp", label: "HOSPITAL NAME", v: name, set: setName, ph: "City Hospital" },
-                  { id: "city", label: "CITY", v: city, set: setCity, ph: "Rajkot" },
+                  { id: "hosp", label: copy.hospitalLabel, v: name, set: setName, ph: copy.hospitalName },
+                  { id: "city", label: copy.cityLabel, v: city, set: setCity, ph: copy.city },
                 ].map((f) => (
                   <div
                     key={f.id}
@@ -209,7 +220,7 @@ export function Provisioning() {
                     >
                       {f.label}
                       <span className="tenant-pencil" aria-hidden="true">
-                        EDIT
+                        {copy.edit}
                       </span>
                     </label>
                     <input
@@ -241,10 +252,10 @@ export function Provisioning() {
 
                   <dl className="min-w-0 flex-1 space-y-3.5">
                     {[
-                      ["HOSPITAL", display],
-                      ["TENANT", code],
-                      ["ADMIN LOGIN", "issued"],
-                      ["ISOLATION", "row-level, India-resident"],
+                      [copy.rows.hospital, display],
+                      [copy.rows.tenant, code],
+                      [copy.rows.admin, copy.rows.adminValue],
+                      [copy.rows.isolation, copy.rows.isolationValue],
                     ].map(([k, v]) => (
                       <div
                         key={k}
@@ -266,11 +277,11 @@ export function Provisioning() {
                   className="mono mt-4 text-[10px] tracking-[0.14em]"
                   style={{ color: "#3f4c5c" }}
                 >
-                  ILLUSTRATION · NOT A LIVE CODE
+                  {copy.illustration}
                 </p>
 
                 <div className="mt-6 grid grid-cols-2 gap-2 sm:grid-cols-4">
-                  {["ApneOS", "ApneDoc", "ApneMeds", "Patient App"].map((s) => (
+                  {copy.chips.map((s) => (
                     <div
                       key={s}
                       className="rounded-[10px] px-3 py-2.5 text-center"
@@ -295,8 +306,8 @@ export function Provisioning() {
                 style={{ borderColor: "rgba(255,255,255,0.08)" }}
               >
                 <ol className="flex items-stretch justify-between gap-2">
-                  {PHASES.map((p, i) => {
-                    const last = i === PHASES.length - 1;
+                  {copy.phases.map((p, i) => {
+                    const last = i === copy.phases.length - 1;
                     return (
                       <li key={p.t} className="min-w-0 flex-1">
                         <span

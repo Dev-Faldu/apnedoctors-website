@@ -2,38 +2,41 @@ import { Link } from "@/components/Link";
 import { Reveal } from "@/components/Reveal";
 import { SectionHead } from "@/components/SectionHead";
 import { ScreenFrame } from "@/components/mock/Frames";
-
-const queue = [
-  { n: "A. Mehta", meta: "34 · M · Fever + sore throat", state: "now" },
-  { n: "K. Sharma", meta: "51 · F · Diabetes review", state: "next" },
-  { n: "R. Iyer", meta: "62 · M · Post-op follow-up", state: "waiting" },
-];
-
-const rx = [
-  { d: "Azithromycin 500mg", s: "1 tablet · once daily · 3 days" },
-  { d: "Paracetamol 650mg", s: "1 tablet · as needed · max 3/day" },
-  { d: "Warm saline gargle", s: "Twice daily · 5 days" },
-];
+import { c } from "@/lib/content";
 
 export function DoctorConsole() {
+  const queue = [
+    { n: c("home.doctor.demo.patient_1", "A. Mehta"), meta: c("home.doctor.demo.patient_1_meta", "34 · M · Fever + sore throat"), state: "now" },
+    { n: c("home.doctor.demo.patient_2", "K. Sharma"), meta: c("home.doctor.demo.patient_2_meta", "51 · F · Diabetes review"), state: "next" },
+    { n: c("home.doctor.demo.patient_3", "R. Iyer"), meta: c("home.doctor.demo.patient_3_meta", "62 · M · Post-op follow-up"), state: "waiting" },
+  ];
+
+  const rx = [
+    { d: c("home.doctor.demo.rx_1", "Azithromycin 500mg"), s: c("home.doctor.demo.rx_1_dose", "1 tablet · once daily · 3 days") },
+    { d: c("home.doctor.demo.rx_2", "Paracetamol 650mg"), s: c("home.doctor.demo.rx_2_dose", "1 tablet · as needed · max 3/day") },
+    { d: c("home.doctor.demo.rx_3", "Warm saline gargle"), s: c("home.doctor.demo.rx_3_dose", "Twice daily · 5 days") },
+  ];
+
   return (
     <section id="consult" className="section" style={{ background: "var(--color-warm)" }}>
       <div className="container-ad">
         <div className="flex flex-col gap-10 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-xl">
             <SectionHead
-              eyebrow="NODE 05–06 · CONSULTATION & PRESCRIPTION"
-              title="The consultation starts"
-              drop="before the call does."
+              eyebrow={c("home.doctor.eyebrow", "NODE 05–06 · CONSULTATION & PRESCRIPTION")}
+              title={c("home.doctor.title", "The consultation starts")}
+              drop={c("home.doctor.title_drop", "before the call does.")}
             >
-              The doctor opens a patient who is already understood — brief read,
-              history attached, allergies flagged, last visit one click away.
-              What is left is the part only a clinician can do.
+              {c(
+                "home.doctor.lead",
+                "The doctor opens a patient who is already understood — brief read, history attached, allergies flagged, last visit one click away. What is left is the part only a clinician can do.",
+                { type: "rich" },
+              )}
             </SectionHead>
           </div>
           <Reveal delay={140}>
             <Link href="/doctors" className="btn btn-ghost">
-              For doctors
+              {c("home.doctor.cta", "For doctors")}
               <span aria-hidden="true" className="text-[var(--color-slate)]">→</span>
             </Link>
           </Reveal>
@@ -42,8 +45,8 @@ export function DoctorConsole() {
         <Reveal delay={100}>
           <ScreenFrame
             className="mt-14"
-            context="APNEDOC · DR. P. KAPOOR · CARDIOLOGY · ROOM 03"
-            status="In consultation"
+            context={c("home.doctor.demo.context", "APNEDOC · DR. P. KAPOOR · CARDIOLOGY · ROOM 03")}
+            status={c("home.doctor.demo.status", "In consultation")}
             statusTone="live"
           >
             <div className="grid lg:grid-cols-12">
@@ -52,7 +55,7 @@ export function DoctorConsole() {
                 className="border-b px-5 py-6 lg:col-span-3 lg:border-b-0 lg:border-r"
                 style={{ borderColor: "var(--color-rule)" }}
               >
-                <p className="label mb-5">TODAY&rsquo;S QUEUE</p>
+                <p className="label mb-5">{c("home.doctor.demo.queue_label", "TODAY’S QUEUE")}</p>
                 <ul className="space-y-2">
                   {queue.map((q) => (
                     <li
@@ -83,11 +86,11 @@ export function DoctorConsole() {
                         {q.state === "now" && (
                           <span className="badge badge-live">
                             <span className="dot dot-live" aria-hidden="true" />
-                            Now
+                            {c("home.doctor.demo.now", "Now")}
                           </span>
                         )}
                         {q.state === "next" && (
-                          <span className="label-sm">NEXT</span>
+                          <span className="label-sm">{c("home.doctor.demo.next", "NEXT")}</span>
                         )}
                       </span>
                       <span className="label-sm mt-2 block" style={{ fontSize: "0.5625rem" }}>
@@ -100,7 +103,7 @@ export function DoctorConsole() {
                   className="mono mt-6 border-t pt-4 text-[11px]"
                   style={{ color: "var(--color-faint)", borderColor: "var(--color-rule)" }}
                 >
-                  BUILT FROM CHECK-IN ORDER
+                  {c("home.doctor.demo.queue_footnote", "BUILT FROM CHECK-IN ORDER")}
                 </p>
               </div>
 
@@ -111,24 +114,24 @@ export function DoctorConsole() {
               >
                 <div className="flex items-start justify-between gap-4">
                   <div>
-                    <p className="t-h3">Arjun Mehta</p>
-                    <p className="label-sm mt-2">34 · MALE · O+ · MRN 44-0912</p>
+                    <p className="t-h3">{c("home.doctor.demo.patient_name", "Arjun Mehta")}</p>
+                    <p className="label-sm mt-2">{c("home.doctor.demo.patient_meta", "34 · MALE · O+ · MRN 44-0912")}</p>
                   </div>
-                  <span className="badge badge-alert">Penicillin allergy</span>
+                  <span className="badge badge-alert">{c("home.doctor.demo.allergy_badge", "Penicillin allergy")}</span>
                 </div>
 
                 <div
                   className="mt-6 rounded-[16px] p-4"
                   style={{ background: "var(--color-wash)" }}
                 >
-                  <p className="label mb-4">PRE-CONSULTATION BRIEF</p>
+                  <p className="label mb-4">{c("home.doctor.demo.brief_label", "PRE-CONSULTATION BRIEF")}</p>
                   <dl className="space-y-3">
                     {[
-                      ["CHIEF", "Fever + sore throat"],
-                      ["DURATION", "2 days"],
-                      ["MEASURED", "101°F · last night"],
-                      ["TAKEN", "Paracetamol 650mg"],
-                      ["SEVERITY", "Moderate"],
+                      [c("home.doctor.demo.brief_1.k", "CHIEF"), c("home.doctor.demo.brief_1.v", "Fever + sore throat")],
+                      [c("home.doctor.demo.brief_2.k", "DURATION"), c("home.doctor.demo.brief_2.v", "2 days")],
+                      [c("home.doctor.demo.brief_3.k", "MEASURED"), c("home.doctor.demo.brief_3.v", "101°F · last night")],
+                      [c("home.doctor.demo.brief_4.k", "TAKEN"), c("home.doctor.demo.brief_4.v", "Paracetamol 650mg")],
+                      [c("home.doctor.demo.brief_5.k", "SEVERITY"), c("home.doctor.demo.brief_5.v", "Moderate")],
                     ].map(([k, v]) => (
                       <div key={k} className="grid grid-cols-[104px_1fr] gap-3">
                         <dt className="label-sm">{k}</dt>
@@ -140,9 +143,9 @@ export function DoctorConsole() {
 
                 <div className="mt-5 grid grid-cols-3 gap-2">
                   {[
-                    ["BP", "118/76"],
-                    ["PULSE", "88"],
-                    ["SPO2", "98%"],
+                    [c("home.doctor.demo.vital_1.k", "BP"), c("home.doctor.demo.vital_1.v", "118/76")],
+                    [c("home.doctor.demo.vital_2.k", "PULSE"), c("home.doctor.demo.vital_2.v", "88")],
+                    [c("home.doctor.demo.vital_3.k", "SPO2"), c("home.doctor.demo.vital_3.v", "98%")],
                   ].map(([k, v]) => (
                     <div key={k} className="card-inner px-3 py-2.5">
                       <p className="label-sm mb-1.5" style={{ fontSize: "0.5625rem" }}>
@@ -157,15 +160,15 @@ export function DoctorConsole() {
                   className="mono mt-5 text-[11px]"
                   style={{ color: "var(--color-faint)" }}
                 >
-                  LAST VISIT · 11 FEB 2026 · CITY HOSPITAL, RAJKOT
+                  {c("home.doctor.demo.last_visit", "LAST VISIT · 11 FEB 2026 · CITY HOSPITAL, RAJKOT")}
                 </p>
               </div>
 
               {/* prescription */}
               <div className="px-5 py-6 lg:col-span-4 lg:px-7">
                 <div className="flex items-center justify-between">
-                  <p className="label">PRESCRIPTION</p>
-                  <span className="badge badge-neutral">DRAFT</span>
+                  <p className="label">{c("home.doctor.demo.rx_label", "PRESCRIPTION")}</p>
+                  <span className="badge badge-neutral">{c("home.doctor.demo.rx_status", "DRAFT")}</span>
                 </div>
 
                 <ul className="mt-5 space-y-2">
@@ -184,7 +187,7 @@ export function DoctorConsole() {
                   style={{ background: "var(--color-alert-soft)" }}
                 >
                   <p className="mono text-[11px]" style={{ color: "var(--color-alert)" }}>
-                    ALLERGY CHECK · PENICILLIN CLASS SUPPRESSED
+                    {c("home.doctor.demo.allergy_check", "ALLERGY CHECK · PENICILLIN CLASS SUPPRESSED")}
                   </p>
                 </div>
 
@@ -192,13 +195,13 @@ export function DoctorConsole() {
                   className="mt-5 flex items-center justify-between gap-3 rounded-full px-4 py-3"
                   style={{ background: "var(--color-ink)" }}
                 >
-                  <span className="text-[14px] text-white">Sign &amp; release</span>
+                  <span className="text-[14px] text-white">{c("home.doctor.demo.sign", "Sign & release")}</span>
                   <span className="mono text-[11px]" style={{ color: "#8494a6" }}>
-                    → APNEMEDS
+                    {c("home.doctor.demo.sign_target", "→ APNEMEDS")}
                   </span>
                 </div>
                 <p className="mono mt-4 text-[11px]" style={{ color: "var(--color-faint)" }}>
-                  RELEASE SENDS TO THE PATIENT AND THE COUNTER AT ONCE
+                  {c("home.doctor.demo.release_footnote", "RELEASE SENDS TO THE PATIENT AND THE COUNTER AT ONCE")}
                 </p>
               </div>
             </div>

@@ -5,15 +5,28 @@ import { Reveal, useInView } from "@/components/Reveal";
 import { SectionHead } from "@/components/SectionHead";
 import { PhoneFrame } from "@/components/mock/Frames";
 
-const timeline = [
-  { k: "Booking confirmed", t: "9:32 AM", state: "done" },
-  { k: "AI pre-screening complete", t: "9:38 AM", state: "done" },
-  { k: "Waiting for doctor", t: "now", state: "active" },
-  { k: "Consultation starts", t: "—", state: "idle" },
-  { k: "Prescription ready", t: "—", state: "idle" },
-];
+export type QueueCopy = {
+  eyebrow: string;
+  title: string;
+  titleDrop: string;
+  lead: string;
+  answers: { k: string; v: string }[];
+  demo: {
+    frameLabel: string;
+    queueLabel: string;
+    live: string;
+    inQueue: string;
+    estimatedWait: string;
+    timeline: { k: string; t: string; state: "done" | "active" | "idle" }[];
+    doctorInitials: string;
+    doctor: string;
+    doctorMeta: string;
+    rating: string;
+  };
+};
 
-export function Queue() {
+export function Queue({ copy }: { copy: QueueCopy }) {
+  const timeline = copy.demo.timeline;
   const { ref, inView } = useInView<HTMLDivElement>(0.3);
   const [ahead, setAhead] = useState(3);
   const [mins, setMins] = useState(12);
@@ -41,13 +54,13 @@ export function Queue() {
         <div className="grid gap-14 lg:grid-cols-12 lg:gap-16">
           <div className="order-2 lg:order-1 lg:col-span-6" ref={ref}>
             <Reveal>
-              <PhoneFrame label="PATIENT · LIVE QUEUE">
+              <PhoneFrame label={copy.demo.frameLabel}>
                 <div className="px-5 pb-7 pt-3">
                   <div className="flex items-center justify-between">
-                    <span className="label">LIVE QUEUE</span>
+                    <span className="label">{copy.demo.queueLabel}</span>
                     <span className="badge badge-live">
                       <span className="dot dot-live" aria-hidden="true" />
-                      Live
+                      {copy.demo.live}
                     </span>
                   </div>
 
@@ -59,10 +72,10 @@ export function Queue() {
                       >
                         {ahead}
                       </p>
-                      <p className="label-sm mt-3">IN QUEUE</p>
+                      <p className="label-sm mt-3">{copy.demo.inQueue}</p>
                     </div>
                     <div className="pb-1">
-                      <p className="label-sm mb-2">ESTIMATED WAIT</p>
+                      <p className="label-sm mb-2">{copy.demo.estimatedWait}</p>
                       <p className="mono text-[15px]">~{mins} min</p>
                     </div>
                   </div>
@@ -129,24 +142,24 @@ export function Queue() {
                       style={{ background: "var(--color-wash)", color: "var(--color-ink)" }}
                       aria-hidden="true"
                     >
-                      PK
+                      {copy.demo.doctorInitials}
                     </span>
                     <span className="min-w-0 flex-1">
                       <span className="block truncate text-[14px] tracking-[-0.02em]">
-                        Dr. Priya Kapoor
+                        {copy.demo.doctor}
                       </span>
                       <span
                         className="label-sm mt-1 block truncate"
                         style={{ fontSize: "0.5625rem" }}
                       >
-                        CARDIOLOGY · ROOM 03
+                        {copy.demo.doctorMeta}
                       </span>
                     </span>
                     <span
                       className="mono shrink-0 text-[11px]"
                       style={{ color: "var(--color-slate)" }}
                     >
-                      4.9
+                      {copy.demo.rating}
                     </span>
                   </div>
                 </div>
@@ -156,24 +169,17 @@ export function Queue() {
 
           <div className="order-1 lg:order-2 lg:col-span-6 lg:pt-8">
             <SectionHead
-              eyebrow="NODE 04 · QUEUE"
+              eyebrow={copy.eyebrow}
               dot="live"
-              title="Waiting is the part"
-              drop="nobody designed."
+              title={copy.title}
+              drop={copy.titleDrop}
             >
-              A waiting room tells a patient nothing. The live queue answers the
-              three questions people actually have — how many are ahead of me,
-              how long is this going to take, and has anything happened yet —
-              and it updates itself as the floor moves.
+              {copy.lead}
             </SectionHead>
 
             <Reveal delay={160}>
               <ul className="mt-10 space-y-px">
-                {[
-                  ["Where am I", "Position and estimated wait, recalculated live"],
-                  ["What has happened", "Every step stamped, in the patient's own timeline"],
-                  ["What is next", "The next event named before it happens"],
-                ].map(([k, v]) => (
+                {copy.answers.map(({ k, v }) => (
                   <li
                     key={k}
                     className="grid grid-cols-[132px_1fr] items-baseline gap-5 border-t py-4"

@@ -6,12 +6,29 @@ import { Reveal, useInView } from "@/components/Reveal";
 import { SectionHead, FactRow } from "@/components/SectionHead";
 import { ScreenFrame } from "@/components/mock/Frames";
 
-const arrivals = [
-  { name: "A. Mehta", dept: "General Medicine", t: "09:41" },
-  { name: "K. Sharma", dept: "Endocrinology", t: "09:43" },
-  { name: "R. Iyer", dept: "Cardiology", t: "09:44" },
-  { name: "S. Bano", dept: "General Medicine", t: "09:46" },
-];
+export type QRCheckInCopy = {
+  eyebrow: string;
+  title: string;
+  titleDrop: string;
+  lead: string;
+  facts: { k: string; v: string }[];
+  cta: string;
+  demo: {
+    context: string;
+    status: string;
+    scanTitle: string;
+    scanTitleDrop: string;
+    hospitalCodeLabel: string;
+    hospitalCode: string;
+    displayLabel: string;
+    display: string;
+    illustration: string;
+    intakeLabel: string;
+    arrivals: { name: string; dept: string; t: string }[];
+    awaiting: string;
+    footnote: string;
+  };
+};
 
 /* A deterministic QR-like field. It is a graphic, not a scannable code —
    labelled as such so nobody points a phone at it expecting a hospital. */
@@ -83,7 +100,8 @@ function QRField() {
   );
 }
 
-export function QRCheckIn() {
+export function QRCheckIn({ copy }: { copy: QRCheckInCopy }) {
+  const arrivals = copy.demo.arrivals;
   const { ref, inView } = useInView<HTMLDivElement>(0.3);
   const [count, setCount] = useState(0);
 
@@ -100,34 +118,25 @@ export function QRCheckIn() {
       if (n >= arrivals.length) clearInterval(t);
     }, 900);
     return () => clearInterval(t);
-  }, [inView]);
+  }, [inView, arrivals.length]);
 
   return (
     <section id="check-in" className="section">
       <div className="container-ad">
         <div className="grid gap-14 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-5">
-            <SectionHead eyebrow="NODE 02 · CHECK-IN" dot="vital" title="Walk in." drop="Scan once.">
-              Every hospital on ApneDoctors has its own code. The patient scans
-              it on arrival and the system learns two things at once: which
-              hospital this visit belongs to, and which patient just walked
-              through the door. Nothing is typed at a counter.
+            <SectionHead eyebrow={copy.eyebrow} dot="vital" title={copy.title} drop={copy.titleDrop}>
+              {copy.lead}
             </SectionHead>
 
-            <FactRow
-              items={[
-                { k: "Establishes", v: "The hospital tenant for this visit" },
-                { k: "Carries", v: "Only what the patient chooses to share" },
-                { k: "Ends at", v: "A queue position and a prepared brief" },
-              ]}
-            />
+            <FactRow items={copy.facts} />
 
             <Reveal delay={200}>
               <Link
                 href="/patients/qr-check-in"
                 className="btn btn-ghost mt-10"
               >
-                How check-in works
+                {copy.cta}
                 <span aria-hidden="true" className="text-[var(--color-slate)]">→</span>
               </Link>
             </Reveal>
@@ -136,8 +145,8 @@ export function QRCheckIn() {
           <div className="lg:col-span-7" ref={ref}>
             <Reveal delay={100}>
               <ScreenFrame
-                context="APNEDOCTORS OS · RECEPTION DISPLAY"
-                status="Realtime"
+                context={copy.demo.context}
+                status={copy.demo.status}
                 statusTone="live"
               >
                 <div className="grid md:grid-cols-2">
@@ -146,9 +155,9 @@ export function QRCheckIn() {
                     style={{ borderRight: "1px solid var(--color-rule)" }}
                   >
                     <p className="t-h3">
-                      Scan to
+                      {copy.demo.scanTitle}
                       <br />
-                      <span className="t-drop">check in.</span>
+                      <span className="t-drop">{copy.demo.scanTitleDrop}</span>
                     </p>
 
                     <div
@@ -166,22 +175,22 @@ export function QRCheckIn() {
 
                     <dl className="mt-6 space-y-3">
                       <div className="flex items-center justify-between gap-3">
-                        <dt className="label-sm">HOSPITAL CODE</dt>
-                        <dd className="mono text-[13px]">HOSP-RJK-04421</dd>
+                        <dt className="label-sm">{copy.demo.hospitalCodeLabel}</dt>
+                        <dd className="mono text-[13px]">{copy.demo.hospitalCode}</dd>
                       </div>
                       <div className="flex items-center justify-between gap-3">
-                        <dt className="label-sm">DISPLAY</dt>
-                        <dd className="mono text-[13px]">RECEPTION · 01</dd>
+                        <dt className="label-sm">{copy.demo.displayLabel}</dt>
+                        <dd className="mono text-[13px]">{copy.demo.display}</dd>
                       </div>
                     </dl>
                     <p className="mono mt-5 text-[10px]" style={{ color: "var(--color-faint)" }}>
-                      ILLUSTRATION ONLY · NOT A SCANNABLE CODE
+                      {copy.demo.illustration}
                     </p>
                   </div>
 
                   <div className="px-6 py-8 md:px-8">
                     <div className="flex items-center justify-between">
-                      <p className="label">LIVE PATIENT INTAKE</p>
+                      <p className="label">{copy.demo.intakeLabel}</p>
                       <span className="badge badge-live">
                         <span className="dot dot-live" aria-hidden="true" />
                         {count}
@@ -222,7 +231,7 @@ export function QRCheckIn() {
                           <span className="dot dot-idle" />
                         </span>
                         <p className="mono text-[12px]" style={{ color: "var(--color-faint)" }}>
-                          Awaiting patient scans…
+                          {copy.demo.awaiting}
                         </p>
                       </div>
                     )}
@@ -235,7 +244,7 @@ export function QRCheckIn() {
                           borderColor: "var(--color-rule)",
                         }}
                       >
-                        EACH ARRIVAL OPENS A VISIT ON THIS TENANT
+                        {copy.demo.footnote}
                       </p>
                     )}
                   </div>

@@ -2,7 +2,7 @@
 
 import { Link } from "@/components/Link";
 import { useEffect, useState } from "react";
-import { careSequence } from "@/lib/site";
+import type { CareStep } from "@/lib/content/schemas";
 import { useInView } from "@/components/Reveal";
 
 /* The signature, given its own room. It was competing with the headline in the
@@ -16,19 +16,23 @@ const actorTone: Record<string, string> = {
   PLATFORM: "var(--color-live)",
 };
 
-const stepDetail: Record<string, { line: string; meta: string }> = {
-  identity: { line: "A health profile the patient holds", meta: "PRIVATE · NOT YET SHARED" },
-  "check-in": { line: "One scan sets the hospital for this visit", meta: "HOSP-RJK-04421" },
-  prescreen: { line: "Intake becomes a structured clinical brief", meta: "3 OF 6 QUESTIONS" },
-  queue: { line: "A position, and an honest wait time", meta: "3 AHEAD · ~12 MIN" },
-  consult: { line: "The doctor opens with the brief already read", meta: "ROOM 03 · CARDIOLOGY" },
-  prescription: { line: "Signed once, released everywhere it is needed", meta: "RX #9047 · 4 ITEMS" },
-  dispense: { line: "The counter verifies, checks stock and pulls", meta: "SAI PHARMACY · READY" },
-  billing: { line: "Charges settle against the visit that opened", meta: "INVOICE RAISED" },
-  record: { line: "The visit is written back to the patient", meta: "OWNED BY PATIENT" },
+export type CareFlowCopy = {
+  eyebrow: string;
+  title: string;
+  titleDrop: string;
+  lead: string;
+  handoffState: string;
+  illustrative: string;
+  paused: string;
+  cta: string;
+  /* keyed by care-sequence step id; a step without an entry renders empty */
+  details: Record<string, { line: string; meta: string }>;
 };
 
-export function CareFlow() {
+const EMPTY_DETAIL = { line: "", meta: "" };
+
+export function CareFlow({ steps, copy }: { steps: CareStep[]; copy: CareFlowCopy }) {
+  const careSequence = steps;
   const { ref, inView } = useInView<HTMLDivElement>(0.2);
   const [i, setI] = useState(0);
   const [running, setRunning] = useState(true);
@@ -42,10 +46,10 @@ export function CareFlow() {
     }
     const t = setInterval(() => setI((n) => (n + 1) % careSequence.length), 1600);
     return () => clearInterval(t);
-  }, [inView]);
+  }, [inView, careSequence.length]);
 
   const current = careSequence[i];
-  const detail = stepDetail[current.id];
+  const detail = copy.details[current.id] ?? EMPTY_DETAIL;
 
   return (
     <section className="section" style={{ background: "var(--color-warm)" }}>
@@ -53,18 +57,15 @@ export function CareFlow() {
         <div className="mx-auto max-w-3xl text-center">
           <p className="eyebrow label mb-7 justify-center">
             <span className="dot dot-vital" aria-hidden="true" />
-            ONE VISIT, END TO END
+            {copy.eyebrow}
           </p>
           <h2 className="t-display">
-            Nine handoffs.
+            {copy.title}
             <br />
-            <span className="t-drop">Nothing dropped.</span>
+            <span className="t-drop">{copy.titleDrop}</span>
           </h2>
           <p className="t-lead mx-auto mt-7 max-w-[52ch]">
-            A single visit changes hands nine times. Every one of those handoffs
-            is where a form gets filled in again, a history gets retold, or a
-            prescription gets photographed. ApneDoctors is the record that
-            travels through all of them.
+            {copy.lead}
           </p>
         </div>
 
@@ -141,10 +142,10 @@ export function CareFlow() {
               <p className="t-h2 min-h-[2.3em] max-w-[20ch]">{detail.line}</p>
             </div>
             <div className="shrink-0 text-right">
-              <p className="label-sm mb-3">HANDOFF STATE</p>
+              <p className="label-sm mb-3">{copy.handoffState}</p>
               <p className="mono text-[15px]">{detail.meta}</p>
               <p className="mono mt-6 text-[11px]" style={{ color: "var(--color-faint)" }}>
-                {running ? "ILLUSTRATIVE · NOT LIVE DATA" : "PAUSED"}
+                {running ? copy.illustrative : copy.paused}
               </p>
             </div>
           </div>
@@ -221,7 +222,7 @@ export function CareFlow() {
 
         <div className="mt-12 flex justify-center">
           <Link href="/platform/architecture" className="btn btn-ghost">
-            See how it fits together
+            {copy.cta}
             <span aria-hidden="true" className="text-[var(--color-slate)]">→</span>
           </Link>
         </div>

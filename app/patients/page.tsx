@@ -8,9 +8,9 @@ import {
   FeatureGrid,
   Note,
 } from "@/components/page/Blocks";
-import { QRCheckIn } from "@/components/home/QRCheckIn";
-import { Prescreen } from "@/components/home/Prescreen";
-import { Queue } from "@/components/home/Queue";
+import { QRCheckInSection } from "@/components/home/QRCheckInSection";
+import { PrescreenSection } from "@/components/home/PrescreenSection";
+import { QueueSection } from "@/components/home/QueueSection";
 
 export const metadata: Metadata = {
   title: "For patients",
@@ -61,11 +61,11 @@ export default function PatientsPage() {
         </div>
       </Band>
 
-      <QRCheckIn />
-      <Prescreen />
+      <QRCheckInSection />
+      <PrescreenSection />
 
       <div id="queue">
-        <Queue />
+        <QueueSection />
       </div>
 
       <Band id="records" tone="warm">

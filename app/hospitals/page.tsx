@@ -10,7 +10,7 @@ import {
 } from "@/components/page/Blocks";
 import { HospitalOS } from "@/components/home/HospitalOS";
 import { Architecture } from "@/components/home/Architecture";
-import { QRCheckIn } from "@/components/home/QRCheckIn";
+import { QRCheckInSection } from "@/components/home/QRCheckInSection";
 
 export const metadata: Metadata = {
   title: "For hospitals",
@@ -97,7 +97,7 @@ export default function HospitalsPage() {
       </Band>
 
       <div id="patient-flow">
-        <QRCheckIn />
+        <QRCheckInSection />
       </div>
 
       <Architecture />

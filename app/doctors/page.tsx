@@ -9,7 +9,7 @@ import {
   SpecList,
 } from "@/components/page/Blocks";
 import { DoctorConsole } from "@/components/home/DoctorConsole";
-import { Prescreen } from "@/components/home/Prescreen";
+import { PrescreenSection } from "@/components/home/PrescreenSection";
 
 export const metadata: Metadata = {
   title: "For doctors",
@@ -77,7 +77,7 @@ export default function DoctorsPage() {
         </div>
       </Band>
 
-      <Prescreen />
+      <PrescreenSection />
 
       <Band id="prescription">
         <div className="max-w-2xl">

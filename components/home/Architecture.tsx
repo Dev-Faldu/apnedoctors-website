@@ -1,43 +1,61 @@
 import { Link } from "@/components/Link";
 import { Reveal } from "@/components/Reveal";
 import { SectionHead } from "@/components/SectionHead";
-
-const tenants = [
-  {
-    n: "Hospital A",
-    c: "HOSP-RJK-04421",
-    mods: ["Reception", "Doctors", "ApneMeds", "Billing", "Analytics"],
-    roles: "6 roles · 214 users",
-  },
-  {
-    n: "Hospital B",
-    c: "HOSP-AMD-01188",
-    mods: ["Reception", "Doctors", "Billing", "Theatre", "Wards", "Analytics"],
-    roles: "8 roles · 486 users",
-  },
-  {
-    n: "Hospital C",
-    c: "HOSP-SUR-07734",
-    mods: ["Reception", "Doctors", "ApneMeds"],
-    roles: "4 roles · 39 users",
-  },
-];
+import { c } from "@/lib/content";
 
 export function Architecture() {
+  const tenants = [
+    {
+      n: c("home.architecture.demo.tenant_1", "Hospital A"),
+      c: c("home.architecture.demo.tenant_1_code", "HOSP-RJK-04421"),
+      mods: [
+        c("home.architecture.demo.tenant_1_mod_1", "Reception"),
+        c("home.architecture.demo.tenant_1_mod_2", "Doctors"),
+        c("home.architecture.demo.tenant_1_mod_3", "ApneMeds"),
+        c("home.architecture.demo.tenant_1_mod_4", "Billing"),
+        c("home.architecture.demo.tenant_1_mod_5", "Analytics"),
+      ],
+      roles: c("home.architecture.demo.tenant_1_roles", "6 roles · 214 users"),
+    },
+    {
+      n: c("home.architecture.demo.tenant_2", "Hospital B"),
+      c: c("home.architecture.demo.tenant_2_code", "HOSP-AMD-01188"),
+      mods: [
+        c("home.architecture.demo.tenant_2_mod_1", "Reception"),
+        c("home.architecture.demo.tenant_2_mod_2", "Doctors"),
+        c("home.architecture.demo.tenant_2_mod_3", "Billing"),
+        c("home.architecture.demo.tenant_2_mod_4", "Theatre"),
+        c("home.architecture.demo.tenant_2_mod_5", "Wards"),
+        c("home.architecture.demo.tenant_2_mod_6", "Analytics"),
+      ],
+      roles: c("home.architecture.demo.tenant_2_roles", "8 roles · 486 users"),
+    },
+    {
+      n: c("home.architecture.demo.tenant_3", "Hospital C"),
+      c: c("home.architecture.demo.tenant_3_code", "HOSP-SUR-07734"),
+      mods: [
+        c("home.architecture.demo.tenant_3_mod_1", "Reception"),
+        c("home.architecture.demo.tenant_3_mod_2", "Doctors"),
+        c("home.architecture.demo.tenant_3_mod_3", "ApneMeds"),
+      ],
+      roles: c("home.architecture.demo.tenant_3_roles", "4 roles · 39 users"),
+    },
+  ];
+
   return (
     <section id="architecture" className="section">
       <div className="container-ad">
         <div className="max-w-2xl">
           <SectionHead
-            eyebrow="PLATFORM · MULTI-TENANT"
-            title="One platform."
-            drop="Many hospitals. No mixing."
+            eyebrow={c("home.architecture.eyebrow", "PLATFORM · MULTI-TENANT")}
+            title={c("home.architecture.title", "One platform.")}
+            drop={c("home.architecture.title_drop", "Many hospitals. No mixing.")}
           >
-            Every hospital runs as its own tenant with its own identity, users,
-            modules, workflows and data. The infrastructure underneath is
-            shared; the environment on top is not. A hospital configures what it
-            needs and never inherits somebody else&rsquo;s setup — or sees a
-            row of their data.
+            {c(
+              "home.architecture.lead",
+              "Every hospital runs as its own tenant with its own identity, users, modules, workflows and data. The infrastructure underneath is shared; the environment on top is not. A hospital configures what it needs and never inherits somebody else’s setup — or sees a row of their data.",
+              { type: "rich" },
+            )}
           </SectionHead>
         </div>
 
@@ -47,9 +65,9 @@ export function Architecture() {
               className="flex items-center justify-between gap-4 border-b px-5 py-3.5"
               style={{ borderColor: "var(--color-rule)" }}
             >
-              <p className="label">TENANCY MODEL</p>
+              <p className="label">{c("home.architecture.demo.model_label", "TENANCY MODEL")}</p>
               <p className="mono text-[11px]" style={{ color: "var(--color-faint)" }}>
-                SHARED INFRASTRUCTURE · ISOLATED ENVIRONMENTS
+                {c("home.architecture.demo.model_line", "SHARED INFRASTRUCTURE · ISOLATED ENVIRONMENTS")}
               </p>
             </div>
 
@@ -62,7 +80,7 @@ export function Architecture() {
                 >
                   <span className="dot dot-live" aria-hidden="true" />
                   <span className="label" style={{ color: "#fff" }}>
-                    APNEDOCTORS HQ
+                    {c("home.architecture.demo.hq", "APNEDOCTORS HQ")}
                   </span>
                 </div>
                 <span
@@ -80,10 +98,9 @@ export function Architecture() {
                     boxShadow: "var(--shadow-soft)",
                   }}
                 >
-                  <p className="label mb-2">APNEDOCTORS PLATFORM</p>
+                  <p className="label mb-2">{c("home.architecture.demo.platform", "APNEDOCTORS PLATFORM")}</p>
                   <p className="t-small" style={{ color: "var(--color-ink)" }}>
-                    Provisioning · Role-based access · Tenant isolation ·
-                    Configurable modules · Audit
+                    {c("home.architecture.demo.platform_line", "Provisioning · Role-based access · Tenant isolation · Configurable modules · Audit")}
                   </p>
                 </div>
 
@@ -119,7 +136,7 @@ export function Architecture() {
                       >
                         <div className="flex items-baseline justify-between gap-3">
                           <p className="text-[16px] tracking-[-0.025em]">{t.n}</p>
-                          <span className="badge badge-vital">Isolated</span>
+                          <span className="badge badge-vital">{c("home.architecture.demo.isolated", "Isolated")}</span>
                         </div>
                         <p
                           className="mono mt-2 text-[11px]"
@@ -133,7 +150,7 @@ export function Architecture() {
                           style={{ borderColor: "var(--color-rule)" }}
                         >
                           <p className="label-sm mb-3" style={{ fontSize: "0.5625rem" }}>
-                            ENABLED MODULES
+                            {c("home.architecture.demo.modules_label", "ENABLED MODULES")}
                           </p>
                           <div className="flex flex-wrap gap-1.5">
                             {t.mods.map((m) => (
@@ -168,12 +185,12 @@ export function Architecture() {
                 style={{ borderColor: "var(--color-rule)" }}
               >
                 {[
-                  "OWNER",
-                  "ADMIN",
-                  "RECEPTION",
-                  "DOCTOR",
-                  "PHARMACY",
-                  "BILLING",
+                  c("home.architecture.demo.role_1", "OWNER"),
+                  c("home.architecture.demo.role_2", "ADMIN"),
+                  c("home.architecture.demo.role_3", "RECEPTION"),
+                  c("home.architecture.demo.role_4", "DOCTOR"),
+                  c("home.architecture.demo.role_5", "PHARMACY"),
+                  c("home.architecture.demo.role_6", "BILLING"),
                 ].map((r) => (
                   <span key={r} className="label-sm">
                     {r}
@@ -184,7 +201,7 @@ export function Architecture() {
                 className="mono mt-4 text-center text-[11px]"
                 style={{ color: "var(--color-faint)" }}
               >
-                ROLES ARE GRANTED PER TENANT · NEVER ACROSS THEM
+                {c("home.architecture.demo.roles_line", "ROLES ARE GRANTED PER TENANT · NEVER ACROSS THEM")}
               </p>
             </div>
           </div>
@@ -193,11 +210,11 @@ export function Architecture() {
         <Reveal delay={160}>
           <div className="mt-10 flex flex-wrap gap-3">
             <Link href="/platform/architecture" className="btn btn-ghost">
-              The architecture
+              {c("home.architecture.cta_primary", "The architecture")}
               <span aria-hidden="true" className="text-[var(--color-slate)]">→</span>
             </Link>
             <Link href="/hospitals/onboarding" className="btn btn-ghost">
-              How a hospital goes live
+              {c("home.architecture.cta_secondary", "How a hospital goes live")}
               <span aria-hidden="true" className="text-[var(--color-slate)]">→</span>
             </Link>
           </div>

@@ -21,7 +21,16 @@ function tracePath(repeats: number, baseline: number) {
   return d;
 }
 
-export function Hero() {
+export type HeroCopy = {
+  title: string;
+  titleDrop: string;
+  lead: string;
+  ctaPrimary: string;
+  ctaSecondary: string;
+  strip: { role: string; product: string }[];
+};
+
+export function Hero({ copy }: { copy: HeroCopy }) {
   const [lit, setLit] = useState(false);
 
   useEffect(() => {
@@ -139,25 +148,24 @@ export function Hero() {
             className="t-hero"
             style={{ color: "#ffffff" }}
           >
-            Healthcare,
+            {copy.title}
             <br />
-            <span style={{ color: "#6c7c90" }}>connected.</span>
+            <span style={{ color: "#6c7c90" }}>{copy.titleDrop}</span>
           </h1>
 
           <p
             className="mx-auto mt-8 max-w-[38ch] text-[1.0625rem] leading-relaxed tracking-[-0.012em] lg:text-[1.1875rem]"
             style={{ color: "#93a2b4" }}
           >
-            The operating layer beneath the visit. One record, carried from the
-            front door to the pharmacy counter.
+            {copy.lead}
           </p>
 
           <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
             <Link href="/platform" className="btn btn-invert">
-              Explore the platform
+              {copy.ctaPrimary}
             </Link>
             <Link href="/company/contact" className="btn btn-invert-ghost">
-              Talk to us
+              {copy.ctaSecondary}
             </Link>
           </div>
         </div>
@@ -170,13 +178,7 @@ export function Hero() {
       >
         <div className="container-wide">
           <ul className="rail rail-fade flex items-center justify-between gap-6 overflow-x-auto py-5">
-            {[
-              ["PATIENT", "ApneDoctors"],
-              ["HOSPITAL", "ApneDoctors OS"],
-              ["DOCTOR", "ApneDoc"],
-              ["PHARMACY", "ApneMeds"],
-              ["NETWORK", "ApneDoctors HQ"],
-            ].map(([role, product]) => (
+            {copy.strip.map(({ role, product }) => (
               <li key={role} className="flex shrink-0 items-baseline gap-3">
                 <span className="label-sm" style={{ color: "#4c5b6d" }}>
                   {role}

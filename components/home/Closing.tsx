@@ -1,19 +1,25 @@
 import { Link } from "@/components/Link";
 import { Reveal } from "@/components/Reveal";
 import { SectionHead } from "@/components/SectionHead";
-import { accessRoutes } from "@/lib/site";
+import { c, collection } from "@/lib/content";
+import { COLLECTIONS } from "@/lib/content/schemas";
 
 export function Closing() {
+  const accessRoutes = collection("accessRoutes", COLLECTIONS.accessRoutes.schema, COLLECTIONS.accessRoutes.defaults);
   return (
     <>
       {/* ---- access routes ---- */}
       <section id="access" className="section-tight">
         <div className="container-ad">
           <div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
-            <SectionHead eyebrow="ACCESS" title="Everyone enters" drop="through their own door." />
+            <SectionHead
+              eyebrow={c("global.closing.access_eyebrow", "ACCESS")}
+              title={c("global.closing.access_title", "Everyone enters")}
+              drop={c("global.closing.access_title_drop", "through their own door.")}
+            />
             <Reveal delay={140}>
               <Link href="/access" className="btn btn-ghost">
-                All access routes
+                {c("global.closing.access_cta", "All access routes")}
                 <span aria-hidden="true" className="text-[var(--color-slate)]">→</span>
               </Link>
             </Reveal>
@@ -21,7 +27,7 @@ export function Closing() {
 
           <div className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {accessRoutes.map((r, i) => (
-              <Reveal key={r.role} delay={i * 70}>
+              <Reveal key={r.id} delay={i * 70}>
                 <Link
                   href={r.href}
                   className="group card flex h-full flex-col justify-between px-5 py-5 transition-shadow duration-300 hover:shadow-[var(--shadow-lift)]"
@@ -68,29 +74,31 @@ export function Closing() {
               <div className="relative mx-auto max-w-2xl">
                 <p className="eyebrow label mb-7 justify-center">
                   <span className="dot dot-vital" aria-hidden="true" />
-                  BRING YOUR HOSPITAL ONTO APNEDOCTORS
+                  {c("global.closing.eyebrow", "BRING YOUR HOSPITAL ONTO APNEDOCTORS")}
                 </p>
                 <h2 className="t-h1">
-                  Tell us how your floor runs.
+                  {c("global.closing.title", "Tell us how your floor runs.")}
                   <br />
-                  <span className="t-drop">We will configure around it.</span>
+                  <span className="t-drop">{c("global.closing.title_drop", "We will configure around it.")}</span>
                 </h2>
                 <p className="t-lead mx-auto mt-6 max-w-[48ch]">
-                  Onboarding starts with a conversation about your departments,
-                  your workflows and the systems you already use — then we
-                  provision an environment that matches them.
+                  {c(
+                    "global.closing.lead",
+                    "Onboarding starts with a conversation about your departments, your workflows and the systems you already use — then we provision an environment that matches them.",
+                    { type: "rich" },
+                  )}
                 </p>
                 <div className="mt-9 flex flex-wrap items-center justify-center gap-3">
                   <Link href="/company/contact" className="btn btn-primary">
-                    Talk to ApneDoctors
+                    {c("global.closing.cta_primary", "Talk to ApneDoctors")}
                   </Link>
                   <Link href="/hospitals" className="btn btn-ghost">
-                    See what hospitals get
+                    {c("global.closing.cta_secondary", "See what hospitals get")}
                     <span aria-hidden="true" className="text-[var(--color-slate)]">→</span>
                   </Link>
                 </div>
                 <p className="label-sm mt-10">
-                  DOCTORS AND PHARMACIES CAN JOIN DIRECTLY · SEE ACCESS ABOVE
+                  {c("global.closing.footnote", "DOCTORS AND PHARMACIES CAN JOIN DIRECTLY · SEE ACCESS ABOVE")}
                 </p>
               </div>
             </div>

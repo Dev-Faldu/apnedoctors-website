@@ -9,7 +9,7 @@ import {
   InFlow,
   Note,
 } from "@/components/page/Blocks";
-import { Queue } from "@/components/home/Queue";
+import { QueueSection } from "@/components/home/QueueSection";
 
 export const metadata: Metadata = {
   title: "Patient app",
@@ -68,7 +68,7 @@ export default function PatientAppPage() {
         </div>
       </Band>
 
-      <Queue />
+      <QueueSection />
 
       <Band>
         <div className="max-w-2xl">

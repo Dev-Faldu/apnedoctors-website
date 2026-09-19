@@ -2,39 +2,42 @@ import { Link } from "@/components/Link";
 import { Reveal } from "@/components/Reveal";
 import { SectionHead } from "@/components/SectionHead";
 import { ScreenFrame } from "@/components/mock/Frames";
+import { c } from "@/lib/content";
 
-const stages = [
-  "RECEIVED",
-  "VERIFIED",
-  "STOCK",
-  "PULLING",
-  "DISPENSED",
-  "BILLED",
-];
+/* Index of the stage the demo prescription is currently at. */
 const at = 3;
 
-const scripts = [
-  { id: "#9047", n: "A. Mehta", items: "3 items", tone: "live", state: "Pulling" },
-  { id: "#9048", n: "K. Sharma", items: "2 items", tone: "vital", state: "Ready" },
-  { id: "#9049", n: "R. Iyer", items: "5 items", tone: "alert", state: "1 substitute" },
-];
-
 export function Pharmacy() {
+  const stages = [
+    c("home.pharmacy.demo.stage_1", "RECEIVED"),
+    c("home.pharmacy.demo.stage_2", "VERIFIED"),
+    c("home.pharmacy.demo.stage_3", "STOCK"),
+    c("home.pharmacy.demo.stage_4", "PULLING"),
+    c("home.pharmacy.demo.stage_5", "DISPENSED"),
+    c("home.pharmacy.demo.stage_6", "BILLED"),
+  ];
+
+  const scripts = [
+    { id: c("home.pharmacy.demo.script_1_id", "#9047"), n: c("home.pharmacy.demo.script_1", "A. Mehta"), items: c("home.pharmacy.demo.script_1_items", "3 items"), tone: "live", state: c("home.pharmacy.demo.script_1_state", "Pulling") },
+    { id: c("home.pharmacy.demo.script_2_id", "#9048"), n: c("home.pharmacy.demo.script_2", "K. Sharma"), items: c("home.pharmacy.demo.script_2_items", "2 items"), tone: "vital", state: c("home.pharmacy.demo.script_2_state", "Ready") },
+    { id: c("home.pharmacy.demo.script_3_id", "#9049"), n: c("home.pharmacy.demo.script_3", "R. Iyer"), items: c("home.pharmacy.demo.script_3_items", "5 items"), tone: "alert", state: c("home.pharmacy.demo.script_3_state", "1 substitute") },
+  ];
+
   return (
     <section id="dispense" className="section">
       <div className="container-ad">
         <div className="grid gap-14 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-5">
             <SectionHead
-              eyebrow="NODE 07 · DISPENSING"
-              title="From prescription"
-              drop="to fulfilment."
+              eyebrow={c("home.pharmacy.eyebrow", "NODE 07 · DISPENSING")}
+              title={c("home.pharmacy.title", "From prescription")}
+              drop={c("home.pharmacy.title_drop", "to fulfilment.")}
             >
-              The counter does not retype anything. A signed prescription lands
-              at ApneMeds already verified against the patient it belongs to,
-              already checked against what is on the shelf — and when it is
-              handed over, the visit&rsquo;s bill and the patient&rsquo;s record
-              both close themselves.
+              {c(
+                "home.pharmacy.lead",
+                "The counter does not retype anything. A signed prescription lands at ApneMeds already verified against the patient it belongs to, already checked against what is on the shelf — and when it is handed over, the visit’s bill and the patient’s record both close themselves.",
+                { type: "rich" },
+              )}
             </SectionHead>
 
             <Reveal delay={160}>
@@ -43,11 +46,11 @@ export function Pharmacy() {
                 style={{ borderColor: "var(--color-rule)" }}
               >
                 {[
-                  ["01", "Intake", "Arrives signed from ApneDoc — no re-entry, no photo of a paper slip"],
-                  ["02", "Verification", "Patient, prescriber and item list checked against the visit"],
-                  ["03", "Inventory", "Availability resolved before the patient reaches the counter"],
-                  ["04", "Dispensing", "Every hand-over logged against the prescription line"],
-                  ["05", "Billing", "Charges settle into the same visit the doctor opened"],
+                  [c("home.pharmacy.step_1.n", "01"), c("home.pharmacy.step_1.k", "Intake"), c("home.pharmacy.step_1.v", "Arrives signed from ApneDoc — no re-entry, no photo of a paper slip")],
+                  [c("home.pharmacy.step_2.n", "02"), c("home.pharmacy.step_2.k", "Verification"), c("home.pharmacy.step_2.v", "Patient, prescriber and item list checked against the visit")],
+                  [c("home.pharmacy.step_3.n", "03"), c("home.pharmacy.step_3.k", "Inventory"), c("home.pharmacy.step_3.v", "Availability resolved before the patient reaches the counter")],
+                  [c("home.pharmacy.step_4.n", "04"), c("home.pharmacy.step_4.k", "Dispensing"), c("home.pharmacy.step_4.v", "Every hand-over logged against the prescription line")],
+                  [c("home.pharmacy.step_5.n", "05"), c("home.pharmacy.step_5.k", "Billing"), c("home.pharmacy.step_5.v", "Charges settle into the same visit the doctor opened")],
                 ].map(([n, k, v]) => (
                   <li
                     key={n}
@@ -66,7 +69,7 @@ export function Pharmacy() {
 
             <Reveal delay={220}>
               <Link href="/pharmacy" className="btn btn-ghost mt-10">
-                For pharmacies
+                {c("home.pharmacy.cta", "For pharmacies")}
                 <span aria-hidden="true" className="text-[var(--color-slate)]">→</span>
               </Link>
             </Reveal>
@@ -75,8 +78,8 @@ export function Pharmacy() {
           <div className="lg:col-span-7">
             <Reveal delay={80}>
               <ScreenFrame
-                context="APNEMEDS · SAI PHARMACY · RAJKOT CENTRAL"
-                status="Counter open"
+                context={c("home.pharmacy.demo.context", "APNEMEDS · SAI PHARMACY · RAJKOT CENTRAL")}
+                status={c("home.pharmacy.demo.status", "Counter open")}
                 statusTone="vital"
               >
                 {/* pipeline */}
@@ -85,9 +88,9 @@ export function Pharmacy() {
                   style={{ borderColor: "var(--color-rule)" }}
                 >
                   <div className="flex items-baseline justify-between gap-4">
-                    <p className="label">RX #9047 · A. MEHTA</p>
+                    <p className="label">{c("home.pharmacy.demo.rx_heading", "RX #9047 · A. MEHTA")}</p>
                     <p className="mono text-[12px]" style={{ color: "var(--color-slate)" }}>
-                      RELEASED 09:52
+                      {c("home.pharmacy.demo.rx_released", "RELEASED 09:52")}
                     </p>
                   </div>
 
@@ -148,7 +151,7 @@ export function Pharmacy() {
                     className="px-6 py-6"
                     style={{ borderRight: "1px solid var(--color-rule)" }}
                   >
-                    <p className="label mb-5">PRESCRIPTION QUEUE</p>
+                    <p className="label mb-5">{c("home.pharmacy.demo.queue_label", "PRESCRIPTION QUEUE")}</p>
                     <ul className="space-y-2">
                       {scripts.map((s) => (
                         <li key={s.id} className="card-inner px-4 py-3">
@@ -159,7 +162,7 @@ export function Pharmacy() {
                             <span className={`badge badge-${s.tone}`}>{s.state}</span>
                           </span>
                           <span className="label-sm mt-2 block" style={{ fontSize: "0.5625rem" }}>
-                            RX {s.id} · {s.items}
+                            {c("home.pharmacy.demo.rx_prefix", "RX")} {s.id} · {s.items}
                           </span>
                         </li>
                       ))}
@@ -167,13 +170,13 @@ export function Pharmacy() {
                   </div>
 
                   <div className="px-6 py-6">
-                    <p className="label mb-5">COUNTER TODAY</p>
+                    <p className="label mb-5">{c("home.pharmacy.demo.counter_label", "COUNTER TODAY")}</p>
                     <div className="grid grid-cols-2 gap-2">
                       {[
-                        ["94", "DISPENSED"],
-                        ["12", "AWAITING STOCK"],
-                        ["3", "SUBSTITUTIONS"],
-                        ["₹38K", "BILLED"],
+                        [c("home.pharmacy.demo.counter_1.v", "94"), c("home.pharmacy.demo.counter_1.k", "DISPENSED")],
+                        [c("home.pharmacy.demo.counter_2.v", "12"), c("home.pharmacy.demo.counter_2.k", "AWAITING STOCK")],
+                        [c("home.pharmacy.demo.counter_3.v", "3"), c("home.pharmacy.demo.counter_3.k", "SUBSTITUTIONS")],
+                        [c("home.pharmacy.demo.counter_4.v", "₹38K"), c("home.pharmacy.demo.counter_4.k", "BILLED")],
                       ].map(([v, k], i) => (
                         <div key={k} className="card-inner px-3.5 py-3">
                           <p
@@ -200,7 +203,7 @@ export function Pharmacy() {
                       className="mono mt-5 text-[11px]"
                       style={{ color: "var(--color-faint)" }}
                     >
-                      DEMO VALUES
+                      {c("home.pharmacy.demo.footnote", "DEMO VALUES")}
                     </p>
                   </div>
                 </div>

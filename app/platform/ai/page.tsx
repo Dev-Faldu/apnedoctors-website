@@ -9,7 +9,7 @@ import {
   InFlow,
   Note,
 } from "@/components/page/Blocks";
-import { Prescreen } from "@/components/home/Prescreen";
+import { PrescreenSection } from "@/components/home/PrescreenSection";
 
 export const metadata: Metadata = {
   title: "AI pre-screening",
@@ -49,7 +49,7 @@ export default function AIPage() {
         ]}
       />
 
-      <Prescreen />
+      <PrescreenSection />
 
       <Band>
         <div className="grid gap-14 lg:grid-cols-12 lg:gap-16">

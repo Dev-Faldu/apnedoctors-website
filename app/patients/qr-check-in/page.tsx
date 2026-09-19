@@ -9,7 +9,7 @@ import {
   InFlow,
   Note,
 } from "@/components/page/Blocks";
-import { QRCheckIn } from "@/components/home/QRCheckIn";
+import { QRCheckInSection } from "@/components/home/QRCheckInSection";
 
 export const metadata: Metadata = {
   title: "QR check-in",
@@ -48,7 +48,7 @@ export default function QRCheckInPage() {
         ]}
       />
 
-      <QRCheckIn />
+      <QRCheckInSection />
 
       <Band tone="warm">
         <div className="grid gap-14 lg:grid-cols-12 lg:gap-16">

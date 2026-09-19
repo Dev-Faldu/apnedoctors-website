@@ -1,7 +1,2882 @@
 {
   "generatedAt": "build",
-  "fields": [],
-  "sections": [],
-  "collections": [],
+  "fields": [
+    {
+      "key": "home.hero.title",
+      "default": "Healthcare,",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/HeroSection.tsx",
+      "line": 8
+    },
+    {
+      "key": "home.prescreen.eyebrow",
+      "default": "NODE 03 · PRE-SCREENING",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/PrescreenSection.tsx",
+      "line": 8
+    },
+    {
+      "key": "home.provisioning.eyebrow",
+      "default": "WHAT HAPPENS WHEN A HOSPITAL SIGNS",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/ProvisioningSection.tsx",
+      "line": 8
+    },
+    {
+      "key": "home.qr.eyebrow",
+      "default": "NODE 02 · CHECK-IN",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QRCheckInSection.tsx",
+      "line": 8
+    },
+    {
+      "key": "home.queue.eyebrow",
+      "default": "NODE 04 · QUEUE",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QueueSection.tsx",
+      "line": 8
+    },
+    {
+      "key": "home.architecture.demo.tenant_1",
+      "default": "Hospital A",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 9
+    },
+    {
+      "key": "home.doctor.demo.patient_1",
+      "default": "A. Mehta",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 9
+    },
+    {
+      "key": "home.doctor.demo.patient_1_meta",
+      "default": "34 · M · Fever + sore throat",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 9
+    },
+    {
+      "key": "home.hero.title_drop",
+      "default": "connected.",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/HeroSection.tsx",
+      "line": 9
+    },
+    {
+      "key": "home.prescreen.title",
+      "default": "Before the doctor,",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/PrescreenSection.tsx",
+      "line": 9
+    },
+    {
+      "key": "home.provisioning.title",
+      "default": "You don’t buy software.",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/ProvisioningSection.tsx",
+      "line": 9
+    },
+    {
+      "key": "home.qr.title",
+      "default": "Walk in.",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QRCheckInSection.tsx",
+      "line": 9
+    },
+    {
+      "key": "home.queue.title",
+      "default": "Waiting is the part",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QueueSection.tsx",
+      "line": 9
+    },
+    {
+      "key": "home.trust.principle_1.k",
+      "default": "Tenant isolation",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Trust.tsx",
+      "line": 9
+    },
+    {
+      "key": "home.architecture.demo.tenant_1_code",
+      "default": "HOSP-RJK-04421",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 10
+    },
+    {
+      "key": "home.careflow.eyebrow",
+      "default": "ONE VISIT, END TO END",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/CareFlowSection.tsx",
+      "line": 10
+    },
+    {
+      "key": "home.doctor.demo.patient_2",
+      "default": "K. Sharma",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 10
+    },
+    {
+      "key": "home.doctor.demo.patient_2_meta",
+      "default": "51 · F · Diabetes review",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 10
+    },
+    {
+      "key": "home.hero.lead",
+      "default": "The operating layer beneath the visit. One record, carried from the front door to the pharmacy counter.",
+      "type": "rich",
+      "route": "/",
+      "file": "components/home/HeroSection.tsx",
+      "line": 10
+    },
+    {
+      "key": "home.partners.eyebrow",
+      "default": "Building and shipping alongside",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/PartnersSection.tsx",
+      "line": 10
+    },
+    {
+      "key": "home.prescreen.title_drop",
+      "default": "the context is ready.",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/PrescreenSection.tsx",
+      "line": 10
+    },
+    {
+      "key": "home.provisioning.title_drop",
+      "default": "You get your hospital.",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/ProvisioningSection.tsx",
+      "line": 10
+    },
+    {
+      "key": "home.qr.title_drop",
+      "default": "Scan once.",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QRCheckInSection.tsx",
+      "line": 10
+    },
+    {
+      "key": "home.queue.title_drop",
+      "default": "nobody designed.",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QueueSection.tsx",
+      "line": 10
+    },
+    {
+      "key": "home.trust.principle_1.v",
+      "default": "A hospital's data is scoped to that hospital. Access is granted inside a tenant and does not reach across one.",
+      "type": "rich",
+      "route": "/",
+      "file": "components/home/Trust.tsx",
+      "line": 10
+    },
+    {
+      "key": "home.careflow.title",
+      "default": "Nine handoffs.",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/CareFlowSection.tsx",
+      "line": 11
+    },
+    {
+      "key": "home.doctor.demo.patient_3",
+      "default": "R. Iyer",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 11
+    },
+    {
+      "key": "home.doctor.demo.patient_3_meta",
+      "default": "62 · M · Post-op follow-up",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 11
+    },
+    {
+      "key": "home.prescreen.lead",
+      "default": "While the patient waits, ApneDoctors AI runs the intake in plain language — in the words the patient actually uses — and turns it into a structured brief the clinician can read in seconds. The questions a doctor would otherwise spend the first four minutes asking are already answered.",
+      "type": "rich",
+      "route": "/",
+      "file": "components/home/PrescreenSection.tsx",
+      "line": 11
+    },
+    {
+      "key": "home.provisioning.lead",
+      "default": "Your own isolated workspace, your doctors, your QR code, your data. Configured by our team and running your floor within 24 hours — no servers, no implementation fee, no man-day charges.",
+      "type": "rich",
+      "route": "/",
+      "file": "components/home/ProvisioningSection.tsx",
+      "line": 11
+    },
+    {
+      "key": "home.qr.lead",
+      "default": "Every hospital on ApneDoctors has its own code. The patient scans it on arrival and the system learns two things at once: which hospital this visit belongs to, and which patient just walked through the door. Nothing is typed at a counter.",
+      "type": "rich",
+      "route": "/",
+      "file": "components/home/QRCheckInSection.tsx",
+      "line": 11
+    },
+    {
+      "key": "home.queue.lead",
+      "default": "A waiting room tells a patient nothing. The live queue answers the three questions people actually have — how many are ahead of me, how long is this going to take, and has anything happened yet — and it updates itself as the floor moves.",
+      "type": "rich",
+      "route": "/",
+      "file": "components/home/QueueSection.tsx",
+      "line": 11
+    },
+    {
+      "key": "home.architecture.demo.tenant_1_mod_1",
+      "default": "Reception",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 12
+    },
+    {
+      "key": "home.careflow.title_drop",
+      "default": "Nothing dropped.",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/CareFlowSection.tsx",
+      "line": 12
+    },
+    {
+      "key": "home.pharmacy.demo.stage_1",
+      "default": "RECEIVED",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 12
+    },
+    {
+      "key": "home.architecture.demo.tenant_1_mod_2",
+      "default": "Doctors",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 13
+    },
+    {
+      "key": "home.careflow.lead",
+      "default": "A single visit changes hands nine times. Every one of those handoffs is where a form gets filled in again, a history gets retold, or a prescription gets photographed. ApneDoctors is the record that travels through all of them.",
+      "type": "rich",
+      "route": "/",
+      "file": "components/home/CareFlowSection.tsx",
+      "line": 13
+    },
+    {
+      "key": "home.pharmacy.demo.stage_2",
+      "default": "VERIFIED",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 13
+    },
+    {
+      "key": "home.trust.principle_2.k",
+      "default": "Role-based access",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Trust.tsx",
+      "line": 13
+    },
+    {
+      "key": "home.architecture.demo.tenant_1_mod_3",
+      "default": "ApneMeds",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 14
+    },
+    {
+      "key": "home.pharmacy.demo.stage_3",
+      "default": "STOCK",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 14
+    },
+    {
+      "key": "home.trust.principle_2.v",
+      "default": "Owner, admin, reception, doctor, pharmacy and billing each see the surface their work needs — and no more than that.",
+      "type": "rich",
+      "route": "/",
+      "file": "components/home/Trust.tsx",
+      "line": 14
+    },
+    {
+      "key": "home.architecture.demo.tenant_1_mod_4",
+      "default": "Billing",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 15
+    },
+    {
+      "key": "home.doctor.demo.rx_1",
+      "default": "Azithromycin 500mg",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 15
+    },
+    {
+      "key": "home.doctor.demo.rx_1_dose",
+      "default": "1 tablet · once daily · 3 days",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 15
+    },
+    {
+      "key": "home.hero.cta_primary",
+      "default": "Explore the platform",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/HeroSection.tsx",
+      "line": 15
+    },
+    {
+      "key": "home.pharmacy.demo.stage_4",
+      "default": "PULLING",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 15
+    },
+    {
+      "key": "home.architecture.demo.tenant_1_mod_5",
+      "default": "Analytics",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 16
+    },
+    {
+      "key": "home.doctor.demo.rx_2",
+      "default": "Paracetamol 650mg",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 16
+    },
+    {
+      "key": "home.doctor.demo.rx_2_dose",
+      "default": "1 tablet · as needed · max 3/day",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 16
+    },
+    {
+      "key": "home.hero.cta_secondary",
+      "default": "Talk to us",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/HeroSection.tsx",
+      "line": 16
+    },
+    {
+      "key": "home.pharmacy.demo.stage_5",
+      "default": "DISPENSED",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 16
+    },
+    {
+      "key": "home.prescreen.disclaimer",
+      "default": "Pre-screening prepares context. It does not diagnose, prescribe or triage on its own — the clinician reads the brief and decides everything that follows.",
+      "type": "rich",
+      "route": "/",
+      "file": "components/home/PrescreenSection.tsx",
+      "line": 16
+    },
+    {
+      "key": "home.provisioning.line",
+      "default": "LIVE IN 24 HOURS · NO IMPLEMENTATION FEE · BROWSER ONLY",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/ProvisioningSection.tsx",
+      "line": 16
+    },
+    {
+      "key": "home.doctor.demo.rx_3",
+      "default": "Warm saline gargle",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 17
+    },
+    {
+      "key": "home.doctor.demo.rx_3_dose",
+      "default": "Twice daily · 5 days",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 17
+    },
+    {
+      "key": "home.pharmacy.demo.stage_6",
+      "default": "BILLED",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 17
+    },
+    {
+      "key": "home.provisioning.workspace_label",
+      "default": "YOUR WORKSPACE · T+0",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/ProvisioningSection.tsx",
+      "line": 17
+    },
+    {
+      "key": "home.qr.fact_1.k",
+      "default": "Establishes",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QRCheckInSection.tsx",
+      "line": 17
+    },
+    {
+      "key": "home.qr.fact_1.v",
+      "default": "The hospital tenant for this visit",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QRCheckInSection.tsx",
+      "line": 17
+    },
+    {
+      "key": "home.queue.answer_1.k",
+      "default": "Where am I",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QueueSection.tsx",
+      "line": 17
+    },
+    {
+      "key": "home.queue.answer_1.v",
+      "default": "Position and estimated wait, recalculated live",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QueueSection.tsx",
+      "line": 17
+    },
+    {
+      "key": "home.trust.principle_3.k",
+      "default": "Auditable by design",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Trust.tsx",
+      "line": 17
+    },
+    {
+      "key": "home.architecture.demo.tenant_1_roles",
+      "default": "6 roles · 214 users",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 18
+    },
+    {
+      "key": "home.careflow.handoff_state",
+      "default": "HANDOFF STATE",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/CareFlowSection.tsx",
+      "line": 18
+    },
+    {
+      "key": "home.hero.strip.patient",
+      "default": "PATIENT",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/HeroSection.tsx",
+      "line": 18
+    },
+    {
+      "key": "home.hero.strip.patient_product",
+      "default": "ApneDoctors",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/HeroSection.tsx",
+      "line": 18
+    },
+    {
+      "key": "home.provisioning.ready",
+      "default": "Ready",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/ProvisioningSection.tsx",
+      "line": 18
+    },
+    {
+      "key": "home.qr.fact_2.k",
+      "default": "Carries",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QRCheckInSection.tsx",
+      "line": 18
+    },
+    {
+      "key": "home.qr.fact_2.v",
+      "default": "Only what the patient chooses to share",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QRCheckInSection.tsx",
+      "line": 18
+    },
+    {
+      "key": "home.queue.answer_2.k",
+      "default": "What has happened",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QueueSection.tsx",
+      "line": 18
+    },
+    {
+      "key": "home.queue.answer_2.v",
+      "default": "Every step stamped, in the patient's own timeline",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QueueSection.tsx",
+      "line": 18
+    },
+    {
+      "key": "home.trust.principle_3.v",
+      "default": "Administrative and clinical actions are recorded with who did them and when, so a question about a record has an answer.",
+      "type": "rich",
+      "route": "/",
+      "file": "components/home/Trust.tsx",
+      "line": 18
+    },
+    {
+      "key": "home.careflow.illustrative",
+      "default": "ILLUSTRATIVE · NOT LIVE DATA",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/CareFlowSection.tsx",
+      "line": 19
+    },
+    {
+      "key": "home.hero.strip.hospital",
+      "default": "HOSPITAL",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/HeroSection.tsx",
+      "line": 19
+    },
+    {
+      "key": "home.hero.strip.hospital_product",
+      "default": "ApneDoctors OS",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/HeroSection.tsx",
+      "line": 19
+    },
+    {
+      "key": "home.provisioning.hospital_label",
+      "default": "HOSPITAL NAME",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/ProvisioningSection.tsx",
+      "line": 19
+    },
+    {
+      "key": "home.qr.fact_3.k",
+      "default": "Ends at",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QRCheckInSection.tsx",
+      "line": 19
+    },
+    {
+      "key": "home.qr.fact_3.v",
+      "default": "A queue position and a prepared brief",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QRCheckInSection.tsx",
+      "line": 19
+    },
+    {
+      "key": "home.queue.answer_3.k",
+      "default": "What is next",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QueueSection.tsx",
+      "line": 19
+    },
+    {
+      "key": "home.queue.answer_3.v",
+      "default": "The next event named before it happens",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QueueSection.tsx",
+      "line": 19
+    },
+    {
+      "key": "home.careflow.paused",
+      "default": "PAUSED",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/CareFlowSection.tsx",
+      "line": 20
+    },
+    {
+      "key": "home.hero.strip.doctor",
+      "default": "DOCTOR",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/HeroSection.tsx",
+      "line": 20
+    },
+    {
+      "key": "home.hero.strip.doctor_product",
+      "default": "ApneDoc",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/HeroSection.tsx",
+      "line": 20
+    },
+    {
+      "key": "home.provisioning.city_label",
+      "default": "CITY",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/ProvisioningSection.tsx",
+      "line": 20
+    },
+    {
+      "key": "home.architecture.demo.tenant_2",
+      "default": "Hospital B",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 21
+    },
+    {
+      "key": "home.careflow.cta",
+      "default": "See how it fits together",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/CareFlowSection.tsx",
+      "line": 21
+    },
+    {
+      "key": "home.hero.strip.pharmacy",
+      "default": "PHARMACY",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/HeroSection.tsx",
+      "line": 21
+    },
+    {
+      "key": "home.hero.strip.pharmacy_product",
+      "default": "ApneMeds",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/HeroSection.tsx",
+      "line": 21
+    },
+    {
+      "key": "home.pharmacy.demo.script_1_id",
+      "default": "#9047",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 21
+    },
+    {
+      "key": "home.pharmacy.demo.script_1",
+      "default": "A. Mehta",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 21
+    },
+    {
+      "key": "home.pharmacy.demo.script_1_items",
+      "default": "3 items",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 21
+    },
+    {
+      "key": "home.pharmacy.demo.script_1_state",
+      "default": "Pulling",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 21
+    },
+    {
+      "key": "home.prescreen.cta",
+      "default": "How pre-screening is built",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/PrescreenSection.tsx",
+      "line": 21
+    },
+    {
+      "key": "home.provisioning.edit",
+      "default": "EDIT",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/ProvisioningSection.tsx",
+      "line": 21
+    },
+    {
+      "key": "home.qr.cta",
+      "default": "How check-in works",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QRCheckInSection.tsx",
+      "line": 21
+    },
+    {
+      "key": "home.trust.principle_4.k",
+      "default": "Encryption in transit and at rest",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Trust.tsx",
+      "line": 21
+    },
+    {
+      "key": "home.architecture.demo.tenant_2_code",
+      "default": "HOSP-AMD-01188",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 22
+    },
+    {
+      "key": "home.hero.strip.network",
+      "default": "NETWORK",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/HeroSection.tsx",
+      "line": 22
+    },
+    {
+      "key": "home.hero.strip.network_product",
+      "default": "ApneDoctors HQ",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/HeroSection.tsx",
+      "line": 22
+    },
+    {
+      "key": "home.pharmacy.demo.script_2_id",
+      "default": "#9048",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 22
+    },
+    {
+      "key": "home.pharmacy.demo.script_2",
+      "default": "K. Sharma",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 22
+    },
+    {
+      "key": "home.pharmacy.demo.script_2_items",
+      "default": "2 items",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 22
+    },
+    {
+      "key": "home.pharmacy.demo.script_2_state",
+      "default": "Ready",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 22
+    },
+    {
+      "key": "home.provisioning.demo.hospital_name",
+      "default": "City Hospital",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/ProvisioningSection.tsx",
+      "line": 22
+    },
+    {
+      "key": "home.queue.demo.frame_label",
+      "default": "PATIENT · LIVE QUEUE",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QueueSection.tsx",
+      "line": 22
+    },
+    {
+      "key": "home.trust.principle_4.v",
+      "default": "Standard transport security across the platform, with credentials and clinical data handled as sensitive by default.",
+      "type": "rich",
+      "route": "/",
+      "file": "components/home/Trust.tsx",
+      "line": 22
+    },
+    {
+      "key": "home.careflow.step.identity.line",
+      "default": "A health profile the patient holds",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/CareFlowSection.tsx",
+      "line": 23
+    },
+    {
+      "key": "home.careflow.step.identity.meta",
+      "default": "PRIVATE · NOT YET SHARED",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/CareFlowSection.tsx",
+      "line": 23
+    },
+    {
+      "key": "home.pharmacy.demo.script_3_id",
+      "default": "#9049",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 23
+    },
+    {
+      "key": "home.pharmacy.demo.script_3",
+      "default": "R. Iyer",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 23
+    },
+    {
+      "key": "home.pharmacy.demo.script_3_items",
+      "default": "5 items",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 23
+    },
+    {
+      "key": "home.pharmacy.demo.script_3_state",
+      "default": "1 substitute",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 23
+    },
+    {
+      "key": "home.prescreen.demo.frame_label",
+      "default": "PATIENT · APNEDOCTORS",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/PrescreenSection.tsx",
+      "line": 23
+    },
+    {
+      "key": "home.provisioning.demo.city",
+      "default": "Rajkot",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/ProvisioningSection.tsx",
+      "line": 23
+    },
+    {
+      "key": "home.qr.demo.context",
+      "default": "APNEDOCTORS OS · RECEPTION DISPLAY",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QRCheckInSection.tsx",
+      "line": 23
+    },
+    {
+      "key": "home.queue.demo.queue_label",
+      "default": "LIVE QUEUE",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QueueSection.tsx",
+      "line": 23
+    },
+    {
+      "key": "home.architecture.demo.tenant_2_mod_1",
+      "default": "Reception",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 24
+    },
+    {
+      "key": "home.careflow.step.check_in.line",
+      "default": "One scan sets the hospital for this visit",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/CareFlowSection.tsx",
+      "line": 24
+    },
+    {
+      "key": "home.careflow.step.check_in.meta",
+      "default": "HOSP-RJK-04421",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/CareFlowSection.tsx",
+      "line": 24
+    },
+    {
+      "key": "home.prescreen.demo.app_title",
+      "default": "AI Pre-screening",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/PrescreenSection.tsx",
+      "line": 24
+    },
+    {
+      "key": "home.provisioning.illustration",
+      "default": "ILLUSTRATION · NOT A LIVE CODE",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/ProvisioningSection.tsx",
+      "line": 24
+    },
+    {
+      "key": "home.qr.demo.status",
+      "default": "Realtime",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QRCheckInSection.tsx",
+      "line": 24
+    },
+    {
+      "key": "home.queue.demo.live",
+      "default": "Live",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QueueSection.tsx",
+      "line": 24
+    },
+    {
+      "key": "home.architecture.demo.tenant_2_mod_2",
+      "default": "Doctors",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 25
+    },
+    {
+      "key": "home.careflow.step.prescreen.line",
+      "default": "Intake becomes a structured clinical brief",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/CareFlowSection.tsx",
+      "line": 25
+    },
+    {
+      "key": "home.careflow.step.prescreen.meta",
+      "default": "3 OF 6 QUESTIONS",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/CareFlowSection.tsx",
+      "line": 25
+    },
+    {
+      "key": "home.prescreen.demo.live",
+      "default": "Live",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/PrescreenSection.tsx",
+      "line": 25
+    },
+    {
+      "key": "home.qr.demo.scan_title",
+      "default": "Scan to",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QRCheckInSection.tsx",
+      "line": 25
+    },
+    {
+      "key": "home.queue.demo.in_queue",
+      "default": "IN QUEUE",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QueueSection.tsx",
+      "line": 25
+    },
+    {
+      "key": "home.trust.principle_5.k",
+      "default": "Least-privilege operations",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Trust.tsx",
+      "line": 25
+    },
+    {
+      "key": "home.architecture.demo.tenant_2_mod_3",
+      "default": "Billing",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 26
+    },
+    {
+      "key": "home.careflow.step.queue.line",
+      "default": "A position, and an honest wait time",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/CareFlowSection.tsx",
+      "line": 26
+    },
+    {
+      "key": "home.careflow.step.queue.meta",
+      "default": "3 AHEAD · ~12 MIN",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/CareFlowSection.tsx",
+      "line": 26
+    },
+    {
+      "key": "home.doctor.eyebrow",
+      "default": "NODE 05–06 · CONSULTATION & PRESCRIPTION",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 26
+    },
+    {
+      "key": "home.provisioning.phase_1.t",
+      "default": "T+0",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/ProvisioningSection.tsx",
+      "line": 26
+    },
+    {
+      "key": "home.provisioning.phase_1.k",
+      "default": "Tenant provisioned",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/ProvisioningSection.tsx",
+      "line": 26
+    },
+    {
+      "key": "home.qr.demo.scan_title_drop",
+      "default": "check in.",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QRCheckInSection.tsx",
+      "line": 26
+    },
+    {
+      "key": "home.queue.demo.estimated_wait",
+      "default": "ESTIMATED WAIT",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QueueSection.tsx",
+      "line": 26
+    },
+    {
+      "key": "home.trust.principle_5.v",
+      "default": "Internal access to a hospital's environment is scoped, logged and granted for a reason, not held permanently.",
+      "type": "rich",
+      "route": "/",
+      "file": "components/home/Trust.tsx",
+      "line": 26
+    },
+    {
+      "key": "home.architecture.demo.tenant_2_mod_4",
+      "default": "Theatre",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 27
+    },
+    {
+      "key": "home.careflow.step.consult.line",
+      "default": "The doctor opens with the brief already read",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/CareFlowSection.tsx",
+      "line": 27
+    },
+    {
+      "key": "home.careflow.step.consult.meta",
+      "default": "ROOM 03 · CARDIOLOGY",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/CareFlowSection.tsx",
+      "line": 27
+    },
+    {
+      "key": "home.doctor.title",
+      "default": "The consultation starts",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 27
+    },
+    {
+      "key": "home.prescreen.demo.turn_1",
+      "default": "What brings you in today?",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/PrescreenSection.tsx",
+      "line": 27
+    },
+    {
+      "key": "home.provisioning.phase_2.t",
+      "default": "T+4",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/ProvisioningSection.tsx",
+      "line": 27
+    },
+    {
+      "key": "home.provisioning.phase_2.k",
+      "default": "Configured",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/ProvisioningSection.tsx",
+      "line": 27
+    },
+    {
+      "key": "home.qr.demo.hospital_code_label",
+      "default": "HOSPITAL CODE",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QRCheckInSection.tsx",
+      "line": 27
+    },
+    {
+      "key": "home.architecture.demo.tenant_2_mod_5",
+      "default": "Wards",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 28
+    },
+    {
+      "key": "home.careflow.step.prescription.line",
+      "default": "Signed once, released everywhere it is needed",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/CareFlowSection.tsx",
+      "line": 28
+    },
+    {
+      "key": "home.careflow.step.prescription.meta",
+      "default": "RX #9047 · 4 ITEMS",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/CareFlowSection.tsx",
+      "line": 28
+    },
+    {
+      "key": "home.doctor.title_drop",
+      "default": "before the call does.",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 28
+    },
+    {
+      "key": "home.prescreen.demo.turn_2",
+      "default": "Fever since 2 days, throat also paining",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/PrescreenSection.tsx",
+      "line": 28
+    },
+    {
+      "key": "home.provisioning.phase_3.t",
+      "default": "T+8",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/ProvisioningSection.tsx",
+      "line": 28
+    },
+    {
+      "key": "home.provisioning.phase_3.k",
+      "default": "Staff trained",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/ProvisioningSection.tsx",
+      "line": 28
+    },
+    {
+      "key": "home.qr.demo.hospital_code",
+      "default": "HOSP-RJK-04421",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QRCheckInSection.tsx",
+      "line": 28
+    },
+    {
+      "key": "home.queue.demo.step_1",
+      "default": "Booking confirmed",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QueueSection.tsx",
+      "line": 28
+    },
+    {
+      "key": "home.queue.demo.step_1_time",
+      "default": "9:32 AM",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QueueSection.tsx",
+      "line": 28
+    },
+    {
+      "key": "home.architecture.demo.tenant_2_mod_6",
+      "default": "Analytics",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 29
+    },
+    {
+      "key": "home.careflow.step.dispense.line",
+      "default": "The counter verifies, checks stock and pulls",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/CareFlowSection.tsx",
+      "line": 29
+    },
+    {
+      "key": "home.careflow.step.dispense.meta",
+      "default": "SAI PHARMACY · READY",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/CareFlowSection.tsx",
+      "line": 29
+    },
+    {
+      "key": "home.prescreen.demo.turn_3",
+      "default": "Got it. How high has the fever been — did you measure it?",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/PrescreenSection.tsx",
+      "line": 29
+    },
+    {
+      "key": "home.provisioning.phase_4.t",
+      "default": "LIVE",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/ProvisioningSection.tsx",
+      "line": 29
+    },
+    {
+      "key": "home.provisioning.phase_4.k",
+      "default": "First patient",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/ProvisioningSection.tsx",
+      "line": 29
+    },
+    {
+      "key": "home.qr.demo.display_label",
+      "default": "DISPLAY",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QRCheckInSection.tsx",
+      "line": 29
+    },
+    {
+      "key": "home.queue.demo.step_2",
+      "default": "AI pre-screening complete",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QueueSection.tsx",
+      "line": 29
+    },
+    {
+      "key": "home.queue.demo.step_2_time",
+      "default": "9:38 AM",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QueueSection.tsx",
+      "line": 29
+    },
+    {
+      "key": "home.trust.principle_6.k",
+      "default": "Built for compliance work",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Trust.tsx",
+      "line": 29
+    },
+    {
+      "key": "home.careflow.step.billing.line",
+      "default": "Charges settle against the visit that opened",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/CareFlowSection.tsx",
+      "line": 30
+    },
+    {
+      "key": "home.careflow.step.billing.meta",
+      "default": "INVOICE RAISED",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/CareFlowSection.tsx",
+      "line": 30
+    },
+    {
+      "key": "home.doctor.lead",
+      "default": "The doctor opens a patient who is already understood — brief read, history attached, allergies flagged, last visit one click away. What is left is the part only a clinician can do.",
+      "type": "rich",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 30
+    },
+    {
+      "key": "home.prescreen.demo.turn_4",
+      "default": "101 last night, took Dolo",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/PrescreenSection.tsx",
+      "line": 30
+    },
+    {
+      "key": "home.qr.demo.display",
+      "default": "RECEPTION · 01",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QRCheckInSection.tsx",
+      "line": 30
+    },
+    {
+      "key": "home.queue.demo.step_3",
+      "default": "Waiting for doctor",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QueueSection.tsx",
+      "line": 30
+    },
+    {
+      "key": "home.queue.demo.step_3_time",
+      "default": "now",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QueueSection.tsx",
+      "line": 30
+    },
+    {
+      "key": "home.trust.principle_6.v",
+      "default": "The architecture is designed to support formal assessment. We publish certifications only once they are held — never before.",
+      "type": "rich",
+      "route": "/",
+      "file": "components/home/Trust.tsx",
+      "line": 30
+    },
+    {
+      "key": "home.architecture.demo.tenant_2_roles",
+      "default": "8 roles · 486 users",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 31
+    },
+    {
+      "key": "home.careflow.step.record.line",
+      "default": "The visit is written back to the patient",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/CareFlowSection.tsx",
+      "line": 31
+    },
+    {
+      "key": "home.careflow.step.record.meta",
+      "default": "OWNED BY PATIENT",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/CareFlowSection.tsx",
+      "line": 31
+    },
+    {
+      "key": "home.prescreen.demo.turn_5",
+      "default": "Any trouble swallowing, or breathlessness?",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/PrescreenSection.tsx",
+      "line": 31
+    },
+    {
+      "key": "home.qr.demo.illustration",
+      "default": "ILLUSTRATION ONLY · NOT A SCANNABLE CODE",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QRCheckInSection.tsx",
+      "line": 31
+    },
+    {
+      "key": "home.queue.demo.step_4",
+      "default": "Consultation starts",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QueueSection.tsx",
+      "line": 31
+    },
+    {
+      "key": "home.queue.demo.step_4_time",
+      "default": "—",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QueueSection.tsx",
+      "line": 31
+    },
+    {
+      "key": "home.pharmacy.eyebrow",
+      "default": "NODE 07 · DISPENSING",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 32
+    },
+    {
+      "key": "home.provisioning.chip_1",
+      "default": "ApneOS",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/ProvisioningSection.tsx",
+      "line": 32
+    },
+    {
+      "key": "home.qr.demo.intake_label",
+      "default": "LIVE PATIENT INTAKE",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QRCheckInSection.tsx",
+      "line": 32
+    },
+    {
+      "key": "home.queue.demo.step_5",
+      "default": "Prescription ready",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QueueSection.tsx",
+      "line": 32
+    },
+    {
+      "key": "home.queue.demo.step_5_time",
+      "default": "—",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QueueSection.tsx",
+      "line": 32
+    },
+    {
+      "key": "home.pharmacy.title",
+      "default": "From prescription",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 33
+    },
+    {
+      "key": "home.prescreen.demo.ai_label",
+      "default": "APNEAI",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/PrescreenSection.tsx",
+      "line": 33
+    },
+    {
+      "key": "home.provisioning.chip_2",
+      "default": "ApneDoc",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/ProvisioningSection.tsx",
+      "line": 33
+    },
+    {
+      "key": "home.architecture.demo.tenant_3",
+      "default": "Hospital C",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 34
+    },
+    {
+      "key": "home.pharmacy.title_drop",
+      "default": "to fulfilment.",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 34
+    },
+    {
+      "key": "home.prescreen.demo.patient_label",
+      "default": "PATIENT",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/PrescreenSection.tsx",
+      "line": 34
+    },
+    {
+      "key": "home.provisioning.chip_3",
+      "default": "ApneMeds",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/ProvisioningSection.tsx",
+      "line": 34
+    },
+    {
+      "key": "home.qr.demo.patient_1",
+      "default": "A. Mehta",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QRCheckInSection.tsx",
+      "line": 34
+    },
+    {
+      "key": "home.qr.demo.patient_1_dept",
+      "default": "General Medicine",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QRCheckInSection.tsx",
+      "line": 34
+    },
+    {
+      "key": "home.qr.demo.patient_1_time",
+      "default": "09:41",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QRCheckInSection.tsx",
+      "line": 34
+    },
+    {
+      "key": "home.queue.demo.doctor_initials",
+      "default": "PK",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QueueSection.tsx",
+      "line": 34
+    },
+    {
+      "key": "home.architecture.demo.tenant_3_code",
+      "default": "HOSP-SUR-07734",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 35
+    },
+    {
+      "key": "home.prescreen.demo.composer_done",
+      "default": "Answer to continue",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/PrescreenSection.tsx",
+      "line": 35
+    },
+    {
+      "key": "home.provisioning.chip_4",
+      "default": "Patient App",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/ProvisioningSection.tsx",
+      "line": 35
+    },
+    {
+      "key": "home.qr.demo.patient_2",
+      "default": "K. Sharma",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QRCheckInSection.tsx",
+      "line": 35
+    },
+    {
+      "key": "home.qr.demo.patient_2_dept",
+      "default": "Endocrinology",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QRCheckInSection.tsx",
+      "line": 35
+    },
+    {
+      "key": "home.qr.demo.patient_2_time",
+      "default": "09:43",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QRCheckInSection.tsx",
+      "line": 35
+    },
+    {
+      "key": "home.queue.demo.doctor",
+      "default": "Dr. Priya Kapoor",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QueueSection.tsx",
+      "line": 35
+    },
+    {
+      "key": "home.pharmacy.lead",
+      "default": "The counter does not retype anything. A signed prescription lands at ApneMeds already verified against the patient it belongs to, already checked against what is on the shelf — and when it is handed over, the visit’s bill and the patient’s record both close themselves.",
+      "type": "rich",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 36
+    },
+    {
+      "key": "home.prescreen.demo.composer_idle",
+      "default": "Describe how you're feeling",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/PrescreenSection.tsx",
+      "line": 36
+    },
+    {
+      "key": "home.qr.demo.patient_3",
+      "default": "R. Iyer",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QRCheckInSection.tsx",
+      "line": 36
+    },
+    {
+      "key": "home.qr.demo.patient_3_dept",
+      "default": "Cardiology",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QRCheckInSection.tsx",
+      "line": 36
+    },
+    {
+      "key": "home.qr.demo.patient_3_time",
+      "default": "09:44",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QRCheckInSection.tsx",
+      "line": 36
+    },
+    {
+      "key": "home.queue.demo.doctor_meta",
+      "default": "CARDIOLOGY · ROOM 03",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QueueSection.tsx",
+      "line": 36
+    },
+    {
+      "key": "home.architecture.demo.tenant_3_mod_1",
+      "default": "Reception",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 37
+    },
+    {
+      "key": "home.prescreen.demo.becomes",
+      "default": "BECOMES",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/PrescreenSection.tsx",
+      "line": 37
+    },
+    {
+      "key": "home.qr.demo.patient_4",
+      "default": "S. Bano",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QRCheckInSection.tsx",
+      "line": 37
+    },
+    {
+      "key": "home.qr.demo.patient_4_dept",
+      "default": "General Medicine",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QRCheckInSection.tsx",
+      "line": 37
+    },
+    {
+      "key": "home.qr.demo.patient_4_time",
+      "default": "09:46",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QRCheckInSection.tsx",
+      "line": 37
+    },
+    {
+      "key": "home.queue.demo.rating",
+      "default": "4.9",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QueueSection.tsx",
+      "line": 37
+    },
+    {
+      "key": "home.architecture.demo.tenant_3_mod_2",
+      "default": "Doctors",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 38
+    },
+    {
+      "key": "home.prescreen.demo.brief_label",
+      "default": "CLINICAL BRIEF · BUILDING",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/PrescreenSection.tsx",
+      "line": 38
+    },
+    {
+      "key": "home.provisioning.rows.hospital",
+      "default": "HOSPITAL",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/ProvisioningSection.tsx",
+      "line": 38
+    },
+    {
+      "key": "home.architecture.demo.tenant_3_mod_3",
+      "default": "ApneMeds",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 39
+    },
+    {
+      "key": "home.doctor.cta",
+      "default": "For doctors",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 39
+    },
+    {
+      "key": "home.provisioning.rows.tenant",
+      "default": "TENANT",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/ProvisioningSection.tsx",
+      "line": 39
+    },
+    {
+      "key": "home.qr.demo.awaiting",
+      "default": "Awaiting patient scans…",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QRCheckInSection.tsx",
+      "line": 39
+    },
+    {
+      "key": "home.prescreen.demo.brief_1.k",
+      "default": "CHIEF",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/PrescreenSection.tsx",
+      "line": 40
+    },
+    {
+      "key": "home.prescreen.demo.brief_1.v",
+      "default": "Fever + sore throat",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/PrescreenSection.tsx",
+      "line": 40
+    },
+    {
+      "key": "home.provisioning.rows.admin",
+      "default": "ADMIN LOGIN",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/ProvisioningSection.tsx",
+      "line": 40
+    },
+    {
+      "key": "home.qr.demo.footnote",
+      "default": "EACH ARRIVAL OPENS A VISIT ON THIS TENANT",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/QRCheckInSection.tsx",
+      "line": 40
+    },
+    {
+      "key": "home.trust.eyebrow",
+      "default": "TRUST · SECURITY",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Trust.tsx",
+      "line": 40
+    },
+    {
+      "key": "home.architecture.demo.tenant_3_roles",
+      "default": "4 roles · 39 users",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 41
+    },
+    {
+      "key": "home.prescreen.demo.brief_2.k",
+      "default": "DURATION",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/PrescreenSection.tsx",
+      "line": 41
+    },
+    {
+      "key": "home.prescreen.demo.brief_2.v",
+      "default": "2 days",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/PrescreenSection.tsx",
+      "line": 41
+    },
+    {
+      "key": "home.provisioning.rows.admin_value",
+      "default": "issued",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/ProvisioningSection.tsx",
+      "line": 41
+    },
+    {
+      "key": "home.trust.title",
+      "default": "A health record is not",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Trust.tsx",
+      "line": 41
+    },
+    {
+      "key": "home.prescreen.demo.brief_3.k",
+      "default": "MEASURED",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/PrescreenSection.tsx",
+      "line": 42
+    },
+    {
+      "key": "home.prescreen.demo.brief_3.v",
+      "default": "101°F · last night",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/PrescreenSection.tsx",
+      "line": 42
+    },
+    {
+      "key": "home.provisioning.rows.isolation",
+      "default": "ISOLATION",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/ProvisioningSection.tsx",
+      "line": 42
+    },
+    {
+      "key": "home.trust.title_drop",
+      "default": "a growth asset.",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Trust.tsx",
+      "line": 42
+    },
+    {
+      "key": "home.prescreen.demo.brief_4.k",
+      "default": "SELF-MEDICATED",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/PrescreenSection.tsx",
+      "line": 43
+    },
+    {
+      "key": "home.prescreen.demo.brief_4.v",
+      "default": "Paracetamol 650mg",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/PrescreenSection.tsx",
+      "line": 43
+    },
+    {
+      "key": "home.provisioning.rows.isolation_value",
+      "default": "row-level, India-resident",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/ProvisioningSection.tsx",
+      "line": 43
+    },
+    {
+      "key": "home.prescreen.demo.brief_5.k",
+      "default": "SEVERITY",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/PrescreenSection.tsx",
+      "line": 44
+    },
+    {
+      "key": "home.prescreen.demo.brief_5.v",
+      "default": "Moderate",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/PrescreenSection.tsx",
+      "line": 44
+    },
+    {
+      "key": "home.trust.lead",
+      "default": "ApneDoctors connects care without turning a patient’s health identity into a commodity. The profile belongs to the patient; a hospital receives what a visit requires, when the patient scans in — and the visit is written back to a record the patient keeps.",
+      "type": "rich",
+      "route": "/",
+      "file": "components/home/Trust.tsx",
+      "line": 44
+    },
+    {
+      "key": "home.prescreen.demo.listening",
+      "default": "listening…",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/PrescreenSection.tsx",
+      "line": 46
+    },
+    {
+      "key": "home.prescreen.demo.delivered",
+      "default": "→ DELIVERED TO DR. P. KAPOOR · ROOM 03 · BEFORE ARRIVAL",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/PrescreenSection.tsx",
+      "line": 47
+    },
+    {
+      "key": "home.doctor.demo.context",
+      "default": "APNEDOC · DR. P. KAPOOR · CARDIOLOGY · ROOM 03",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 48
+    },
+    {
+      "key": "home.prescreen.demo.locked",
+      "default": "SUBMIT UNLOCKS AFTER ALL QUESTIONS",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/PrescreenSection.tsx",
+      "line": 48
+    },
+    {
+      "key": "home.doctor.demo.status",
+      "default": "In consultation",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 49
+    },
+    {
+      "key": "home.pharmacy.step_1.n",
+      "default": "01",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 49
+    },
+    {
+      "key": "home.pharmacy.step_1.k",
+      "default": "Intake",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 49
+    },
+    {
+      "key": "home.pharmacy.step_1.v",
+      "default": "Arrives signed from ApneDoc — no re-entry, no photo of a paper slip",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 49
+    },
+    {
+      "key": "home.architecture.eyebrow",
+      "default": "PLATFORM · MULTI-TENANT",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 50
+    },
+    {
+      "key": "home.pharmacy.step_2.n",
+      "default": "02",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 50
+    },
+    {
+      "key": "home.pharmacy.step_2.k",
+      "default": "Verification",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 50
+    },
+    {
+      "key": "home.pharmacy.step_2.v",
+      "default": "Patient, prescriber and item list checked against the visit",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 50
+    },
+    {
+      "key": "home.architecture.title",
+      "default": "One platform.",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 51
+    },
+    {
+      "key": "home.pharmacy.step_3.n",
+      "default": "03",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 51
+    },
+    {
+      "key": "home.pharmacy.step_3.k",
+      "default": "Inventory",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 51
+    },
+    {
+      "key": "home.pharmacy.step_3.v",
+      "default": "Availability resolved before the patient reaches the counter",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 51
+    },
+    {
+      "key": "home.architecture.title_drop",
+      "default": "Many hospitals. No mixing.",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 52
+    },
+    {
+      "key": "home.pharmacy.step_4.n",
+      "default": "04",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 52
+    },
+    {
+      "key": "home.pharmacy.step_4.k",
+      "default": "Dispensing",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 52
+    },
+    {
+      "key": "home.pharmacy.step_4.v",
+      "default": "Every hand-over logged against the prescription line",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 52
+    },
+    {
+      "key": "home.pharmacy.step_5.n",
+      "default": "05",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 53
+    },
+    {
+      "key": "home.pharmacy.step_5.k",
+      "default": "Billing",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 53
+    },
+    {
+      "key": "home.pharmacy.step_5.v",
+      "default": "Charges settle into the same visit the doctor opened",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 53
+    },
+    {
+      "key": "home.architecture.lead",
+      "default": "Every hospital runs as its own tenant with its own identity, users, modules, workflows and data. The infrastructure underneath is shared; the environment on top is not. A hospital configures what it needs and never inherits somebody else’s setup — or sees a row of their data.",
+      "type": "rich",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 54
+    },
+    {
+      "key": "home.trust.claim_label",
+      "default": "WHAT WE DO NOT CLAIM",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Trust.tsx",
+      "line": 56
+    },
+    {
+      "key": "home.doctor.demo.queue_label",
+      "default": "TODAY’S QUEUE",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 58
+    },
+    {
+      "key": "home.trust.claim_body",
+      "default": "We do not advertise certifications we have not been awarded, and nothing on this site should be read as a compliance attestation. If a certification matters to your procurement, ask us directly and we will tell you exactly where we stand.",
+      "type": "rich",
+      "route": "/",
+      "file": "components/home/Trust.tsx",
+      "line": 58
+    },
+    {
+      "key": "home.architecture.demo.model_label",
+      "default": "TENANCY MODEL",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 68
+    },
+    {
+      "key": "home.trust.cta",
+      "default": "Read the security overview",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Trust.tsx",
+      "line": 69
+    },
+    {
+      "key": "home.architecture.demo.model_line",
+      "default": "SHARED INFRASTRUCTURE · ISOLATED ENVIRONMENTS",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 70
+    },
+    {
+      "key": "home.pharmacy.cta",
+      "default": "For pharmacies",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 72
+    },
+    {
+      "key": "home.pharmacy.demo.context",
+      "default": "APNEMEDS · SAI PHARMACY · RAJKOT CENTRAL",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 81
+    },
+    {
+      "key": "home.pharmacy.demo.status",
+      "default": "Counter open",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 82
+    },
+    {
+      "key": "home.architecture.demo.hq",
+      "default": "APNEDOCTORS HQ",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 83
+    },
+    {
+      "key": "home.doctor.demo.now",
+      "default": "Now",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 89
+    },
+    {
+      "key": "home.pharmacy.demo.rx_heading",
+      "default": "RX #9047 · A. MEHTA",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 91
+    },
+    {
+      "key": "home.doctor.demo.next",
+      "default": "NEXT",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 93
+    },
+    {
+      "key": "home.pharmacy.demo.rx_released",
+      "default": "RELEASED 09:52",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 93
+    },
+    {
+      "key": "home.architecture.demo.platform",
+      "default": "APNEDOCTORS PLATFORM",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 101
+    },
+    {
+      "key": "home.architecture.demo.platform_line",
+      "default": "Provisioning · Role-based access · Tenant isolation · Configurable modules · Audit",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 103
+    },
+    {
+      "key": "home.doctor.demo.queue_footnote",
+      "default": "BUILT FROM CHECK-IN ORDER",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 106
+    },
+    {
+      "key": "home.doctor.demo.patient_name",
+      "default": "Arjun Mehta",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 117
+    },
+    {
+      "key": "home.doctor.demo.patient_meta",
+      "default": "34 · MALE · O+ · MRN 44-0912",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 118
+    },
+    {
+      "key": "home.doctor.demo.allergy_badge",
+      "default": "Penicillin allergy",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 120
+    },
+    {
+      "key": "home.doctor.demo.brief_label",
+      "default": "PRE-CONSULTATION BRIEF",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 127
+    },
+    {
+      "key": "home.doctor.demo.brief_1.k",
+      "default": "CHIEF",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 130
+    },
+    {
+      "key": "home.doctor.demo.brief_1.v",
+      "default": "Fever + sore throat",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 130
+    },
+    {
+      "key": "home.doctor.demo.brief_2.k",
+      "default": "DURATION",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 131
+    },
+    {
+      "key": "home.doctor.demo.brief_2.v",
+      "default": "2 days",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 131
+    },
+    {
+      "key": "home.doctor.demo.brief_3.k",
+      "default": "MEASURED",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 132
+    },
+    {
+      "key": "home.doctor.demo.brief_3.v",
+      "default": "101°F · last night",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 132
+    },
+    {
+      "key": "home.doctor.demo.brief_4.k",
+      "default": "TAKEN",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 133
+    },
+    {
+      "key": "home.doctor.demo.brief_4.v",
+      "default": "Paracetamol 650mg",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 133
+    },
+    {
+      "key": "home.doctor.demo.brief_5.k",
+      "default": "SEVERITY",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 134
+    },
+    {
+      "key": "home.doctor.demo.brief_5.v",
+      "default": "Moderate",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 134
+    },
+    {
+      "key": "home.architecture.demo.isolated",
+      "default": "Isolated",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 139
+    },
+    {
+      "key": "home.doctor.demo.vital_1.k",
+      "default": "BP",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 146
+    },
+    {
+      "key": "home.doctor.demo.vital_1.v",
+      "default": "118/76",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 146
+    },
+    {
+      "key": "home.doctor.demo.vital_2.k",
+      "default": "PULSE",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 147
+    },
+    {
+      "key": "home.doctor.demo.vital_2.v",
+      "default": "88",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 147
+    },
+    {
+      "key": "home.doctor.demo.vital_3.k",
+      "default": "SPO2",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 148
+    },
+    {
+      "key": "home.doctor.demo.vital_3.v",
+      "default": "98%",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 148
+    },
+    {
+      "key": "home.architecture.demo.modules_label",
+      "default": "ENABLED MODULES",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 153
+    },
+    {
+      "key": "home.pharmacy.demo.queue_label",
+      "default": "PRESCRIPTION QUEUE",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 154
+    },
+    {
+      "key": "home.doctor.demo.last_visit",
+      "default": "LAST VISIT · 11 FEB 2026 · CITY HOSPITAL, RAJKOT",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 163
+    },
+    {
+      "key": "home.pharmacy.demo.rx_prefix",
+      "default": "RX",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 165
+    },
+    {
+      "key": "home.doctor.demo.rx_label",
+      "default": "PRESCRIPTION",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 170
+    },
+    {
+      "key": "home.doctor.demo.rx_status",
+      "default": "DRAFT",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 171
+    },
+    {
+      "key": "home.pharmacy.demo.counter_label",
+      "default": "COUNTER TODAY",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 173
+    },
+    {
+      "key": "home.pharmacy.demo.counter_1.v",
+      "default": "94",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 176
+    },
+    {
+      "key": "home.pharmacy.demo.counter_1.k",
+      "default": "DISPENSED",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 176
+    },
+    {
+      "key": "home.pharmacy.demo.counter_2.v",
+      "default": "12",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 177
+    },
+    {
+      "key": "home.pharmacy.demo.counter_2.k",
+      "default": "AWAITING STOCK",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 177
+    },
+    {
+      "key": "home.pharmacy.demo.counter_3.v",
+      "default": "3",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 178
+    },
+    {
+      "key": "home.pharmacy.demo.counter_3.k",
+      "default": "SUBSTITUTIONS",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 178
+    },
+    {
+      "key": "home.pharmacy.demo.counter_4.v",
+      "default": "₹38K",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 179
+    },
+    {
+      "key": "home.pharmacy.demo.counter_4.k",
+      "default": "BILLED",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 179
+    },
+    {
+      "key": "home.architecture.demo.role_1",
+      "default": "OWNER",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 188
+    },
+    {
+      "key": "home.architecture.demo.role_2",
+      "default": "ADMIN",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 189
+    },
+    {
+      "key": "home.architecture.demo.role_3",
+      "default": "RECEPTION",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 190
+    },
+    {
+      "key": "home.doctor.demo.allergy_check",
+      "default": "ALLERGY CHECK · PENICILLIN CLASS SUPPRESSED",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 190
+    },
+    {
+      "key": "home.architecture.demo.role_4",
+      "default": "DOCTOR",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 191
+    },
+    {
+      "key": "home.architecture.demo.role_5",
+      "default": "PHARMACY",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 192
+    },
+    {
+      "key": "home.architecture.demo.role_6",
+      "default": "BILLING",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 193
+    },
+    {
+      "key": "home.doctor.demo.sign",
+      "default": "Sign & release",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 198
+    },
+    {
+      "key": "home.doctor.demo.sign_target",
+      "default": "→ APNEMEDS",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 200
+    },
+    {
+      "key": "home.architecture.demo.roles_line",
+      "default": "ROLES ARE GRANTED PER TENANT · NEVER ACROSS THEM",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 204
+    },
+    {
+      "key": "home.doctor.demo.release_footnote",
+      "default": "RELEASE SENDS TO THE PATIENT AND THE COUNTER AT ONCE",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/DoctorConsole.tsx",
+      "line": 204
+    },
+    {
+      "key": "home.pharmacy.demo.footnote",
+      "default": "DEMO VALUES",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 206
+    },
+    {
+      "key": "home.architecture.cta_primary",
+      "default": "The architecture",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 213
+    },
+    {
+      "key": "home.architecture.cta_secondary",
+      "default": "How a hospital goes live",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Architecture.tsx",
+      "line": 217
+    },
+    {
+      "key": "global.closing.access_eyebrow",
+      "default": "ACCESS",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/Closing.tsx",
+      "line": 16
+    },
+    {
+      "key": "global.closing.access_title",
+      "default": "Everyone enters",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/Closing.tsx",
+      "line": 17
+    },
+    {
+      "key": "global.closing.access_title_drop",
+      "default": "through their own door.",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/Closing.tsx",
+      "line": 18
+    },
+    {
+      "key": "global.closing.access_cta",
+      "default": "All access routes",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/Closing.tsx",
+      "line": 22
+    },
+    {
+      "key": "global.closing.eyebrow",
+      "default": "BRING YOUR HOSPITAL ONTO APNEDOCTORS",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/Closing.tsx",
+      "line": 77
+    },
+    {
+      "key": "global.closing.title",
+      "default": "Tell us how your floor runs.",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/Closing.tsx",
+      "line": 80
+    },
+    {
+      "key": "global.closing.title_drop",
+      "default": "We will configure around it.",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/Closing.tsx",
+      "line": 82
+    },
+    {
+      "key": "global.closing.lead",
+      "default": "Onboarding starts with a conversation about your departments, your workflows and the systems you already use — then we provision an environment that matches them.",
+      "type": "rich",
+      "route": "global",
+      "file": "components/home/Closing.tsx",
+      "line": 85
+    },
+    {
+      "key": "global.closing.cta_primary",
+      "default": "Talk to ApneDoctors",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/Closing.tsx",
+      "line": 93
+    },
+    {
+      "key": "global.closing.cta_secondary",
+      "default": "See what hospitals get",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/Closing.tsx",
+      "line": 96
+    },
+    {
+      "key": "global.closing.footnote",
+      "default": "DOCTORS AND PHARMACIES CAN JOIN DIRECTLY · SEE ACCESS ABOVE",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/Closing.tsx",
+      "line": 101
+    }
+  ],
+  "sections": [
+    {
+      "key": "home.partners",
+      "route": "/",
+      "file": "app/page.tsx",
+      "line": 40
+    },
+    {
+      "key": "home.proof",
+      "route": "/",
+      "file": "app/page.tsx",
+      "line": 41
+    },
+    {
+      "key": "home.qr",
+      "route": "/",
+      "file": "app/page.tsx",
+      "line": 44
+    },
+    {
+      "key": "home.queue",
+      "route": "/",
+      "file": "app/page.tsx",
+      "line": 45
+    },
+    {
+      "key": "home.doctor",
+      "route": "/",
+      "file": "app/page.tsx",
+      "line": 46
+    },
+    {
+      "key": "home.pharmacy",
+      "route": "/",
+      "file": "app/page.tsx",
+      "line": 47
+    },
+    {
+      "key": "home.careflow",
+      "route": "/",
+      "file": "app/page.tsx",
+      "line": 49
+    },
+    {
+      "key": "home.prescreen",
+      "route": "/",
+      "file": "app/page.tsx",
+      "line": 50
+    },
+    {
+      "key": "home.provisioning",
+      "route": "/",
+      "file": "app/page.tsx",
+      "line": 51
+    },
+    {
+      "key": "home.architecture",
+      "route": "/",
+      "file": "app/page.tsx",
+      "line": 54
+    },
+    {
+      "key": "home.trust",
+      "route": "/",
+      "file": "app/page.tsx",
+      "line": 55
+    },
+    {
+      "key": "home.closing",
+      "route": "/",
+      "file": "app/page.tsx",
+      "line": 57
+    }
+  ],
+  "collections": [
+    {
+      "name": "careSequence",
+      "route": "global",
+      "file": "components/home/CareFlowSection.tsx",
+      "line": 8
+    },
+    {
+      "name": "accessRoutes",
+      "route": "global",
+      "file": "components/home/Closing.tsx",
+      "line": 8
+    },
+    {
+      "name": "partners",
+      "route": "global",
+      "file": "components/home/PartnersSection.tsx",
+      "line": 8
+    },
+    {
+      "name": "proof",
+      "route": "global",
+      "file": "components/home/Proof.tsx",
+      "line": 14
+    }
+  ],
   "routes": []
 }

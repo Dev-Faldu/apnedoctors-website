@@ -6,25 +6,35 @@ import { Reveal, useInView } from "@/components/Reveal";
 import { SectionHead } from "@/components/SectionHead";
 import { PhoneFrame } from "@/components/mock/Frames";
 
-const turns = [
-  { from: "ai", text: "What brings you in today?" },
-  { from: "patient", text: "Fever since 2 days, throat also paining" },
-  { from: "ai", text: "Got it. How high has the fever been — did you measure it?" },
-  { from: "patient", text: "101 last night, took Dolo" },
-  { from: "ai", text: "Any trouble swallowing, or breathlessness?" },
-] as const;
+export type PrescreenCopy = {
+  eyebrow: string;
+  title: string;
+  titleDrop: string;
+  lead: string;
+  disclaimer: string;
+  cta: string;
+  demo: {
+    frameLabel: string;
+    appTitle: string;
+    live: string;
+    turns: { from: "ai" | "patient"; text: string }[];
+    aiLabel: string;
+    patientLabel: string;
+    composerDone: string;
+    composerIdle: string;
+    becomes: string;
+    briefLabel: string;
+    /* The brief is not a transcript. Each field appears only once the answer
+       that supports it has been given — that is the whole point of the section. */
+    brief: { at: number; k: string; v: string }[];
+    listening: string;
+    delivered: string;
+    locked: string;
+  };
+};
 
-/* The brief is not a transcript. Each field appears only once the answer that
-   supports it has been given — that is the whole point of the section. */
-const brief = [
-  { at: 2, k: "CHIEF", v: "Fever + sore throat" },
-  { at: 2, k: "DURATION", v: "2 days" },
-  { at: 4, k: "MEASURED", v: "101°F · last night" },
-  { at: 4, k: "SELF-MEDICATED", v: "Paracetamol 650mg" },
-  { at: 5, k: "SEVERITY", v: "Moderate" },
-];
-
-export function Prescreen() {
+export function Prescreen({ copy }: { copy: PrescreenCopy }) {
+  const { turns, brief } = copy.demo;
   const { ref, inView } = useInView<HTMLDivElement>(0.25);
   const [step, setStep] = useState(0);
 
@@ -41,7 +51,7 @@ export function Prescreen() {
       if (n >= turns.length) clearInterval(t);
     }, 1100);
     return () => clearInterval(t);
-  }, [inView]);
+  }, [inView, turns.length]);
 
   const done = step >= turns.length;
 
@@ -50,31 +60,27 @@ export function Prescreen() {
       <div className="container-ad">
         <div className="max-w-2xl">
           <SectionHead
-            eyebrow="NODE 03 · PRE-SCREENING"
+            eyebrow={copy.eyebrow}
             dot="live"
-            title="Before the doctor,"
-            drop="the context is ready."
+            title={copy.title}
+            drop={copy.titleDrop}
           >
-            While the patient waits, ApneDoctors AI runs the intake in plain
-            language — in the words the patient actually uses — and turns it
-            into a structured brief the clinician can read in seconds. The
-            questions a doctor would otherwise spend the first four minutes
-            asking are already answered.
+            {copy.lead}
           </SectionHead>
         </div>
 
         <div ref={ref} className="mt-14 grid items-start gap-10 lg:mt-16 lg:grid-cols-12 lg:gap-14">
           {/* ---- the conversation ---- */}
           <Reveal className="lg:col-span-5">
-            <PhoneFrame label="PATIENT · APNEDOCTORS">
+            <PhoneFrame label={copy.demo.frameLabel}>
               <div className="px-4 pb-6 pt-3">
                 <div className="flex items-center justify-between px-1 pb-4">
                   <span className="text-[15px] tracking-[-0.02em]">
-                    AI Pre-screening
+                    {copy.demo.appTitle}
                   </span>
                   <span className="badge badge-live">
                     <span className="dot dot-live" aria-hidden="true" />
-                    Live
+                    {copy.demo.live}
                   </span>
                 </div>
 
@@ -102,7 +108,7 @@ export function Prescreen() {
                         {t.text}
                       </div>
                       <p className="label-sm mt-1.5 px-1" style={{ fontSize: "0.5625rem" }}>
-                        {t.from === "ai" ? "APNEAI" : "PATIENT"}
+                        {t.from === "ai" ? copy.demo.aiLabel : copy.demo.patientLabel}
                       </p>
                     </li>
                   ))}
@@ -116,7 +122,7 @@ export function Prescreen() {
                     className="flex-1 text-[13px] italic"
                     style={{ color: "var(--color-faint)" }}
                   >
-                    {done ? "Answer to continue" : "Describe how you're feeling"}
+                    {done ? copy.demo.composerDone : copy.demo.composerIdle}
                   </span>
                   <span
                     className="inline-flex h-7 w-7 items-center justify-center rounded-full text-[12px] text-white"
@@ -141,7 +147,7 @@ export function Prescreen() {
                 className="label-sm whitespace-nowrap"
                 style={{ writingMode: "vertical-rl" }}
               >
-                BECOMES
+                {copy.demo.becomes}
               </span>
               <span className="h-20 w-px" style={{ background: "var(--color-rule)" }} />
             </div>
@@ -154,7 +160,7 @@ export function Prescreen() {
                 className="flex items-center justify-between border-b px-5 py-3.5"
                 style={{ borderColor: "var(--color-rule)" }}
               >
-                <p className="label">CLINICAL BRIEF · BUILDING</p>
+                <p className="label">{copy.demo.briefLabel}</p>
                 <span className={`badge ${done ? "badge-vital" : "badge-neutral"}`}>
                   {brief.filter((b) => b.at <= step).length} OF {brief.length}
                 </span>
@@ -180,7 +186,7 @@ export function Prescreen() {
                         {on ? (
                           b.v
                         ) : (
-                          <span className="mono text-[13px] italic">listening…</span>
+                          <span className="mono text-[13px] italic">{copy.demo.listening}</span>
                         )}
                       </dd>
                     </div>
@@ -200,9 +206,7 @@ export function Prescreen() {
                   className="mono text-[12px]"
                   style={{ color: done ? "var(--color-vital)" : "var(--color-slate)" }}
                 >
-                  {done
-                    ? "→ DELIVERED TO DR. P. KAPOOR · ROOM 03 · BEFORE ARRIVAL"
-                    : "SUBMIT UNLOCKS AFTER ALL QUESTIONS"}
+                  {done ? copy.demo.delivered : copy.demo.locked}
                 </p>
               </div>
             </div>
@@ -212,16 +216,12 @@ export function Prescreen() {
               style={{ background: "var(--color-paper)", border: "1px solid var(--color-rule)" }}
             >
               <span className="dot dot-idle mt-2" aria-hidden="true" />
-              <p className="t-small">
-                Pre-screening prepares context. It does not diagnose, prescribe
-                or triage on its own — the clinician reads the brief and
-                decides everything that follows.
-              </p>
+              <p className="t-small">{copy.disclaimer}</p>
             </div>
 
             <Reveal delay={180}>
               <Link href="/platform/ai" className="btn btn-ghost mt-6">
-                How pre-screening is built
+                {copy.cta}
                 <span aria-hidden="true" className="text-[var(--color-slate)]">→</span>
               </Link>
             </Reveal>

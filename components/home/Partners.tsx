@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import type { Partner } from "@/lib/content/schemas";
 
 /* A slow marquee of the companies we build and ship alongside.
 
@@ -17,23 +18,11 @@ import { useEffect, useRef, useState } from "react";
    No blend mode: the grounds are already transparent, and multiply would erase
    the white script inside the Sutra Gala disc. */
 
-type Partner = {
-  name: string;
-  logo: string;
-  /** height the visible mark should render at, in px */
-  mark: number;
-  /** mark height ÷ file height */
-  fracH: number;
-  /** mark width ÷ mark height */
-  aspect: number;
-};
+/* The list itself (name, logo, mark, fracH, aspect) is the `partners`
+   collection in lib/content/schemas.ts; PartnersSection resolves it on the
+   server and passes it in. */
 
-const partners: Partner[] = [
-  { name: "Elystra AI", logo: "/partners/elystra-ai.png", mark: 36, fracH: 0.368, aspect: 3.51 },
-  { name: "Sutra Gala", logo: "/partners/sutra-gala.png", mark: 54, fracH: 0.93, aspect: 1.0 },
-  { name: "Learn Fluent", logo: "/partners/learn-fluent.png", mark: 36, fracH: 0.371, aspect: 3.52 },
-  { name: "Speedwell Hospital", logo: "/partners/speedwell-hospital.png", mark: 50, fracH: 0.645, aspect: 1.54 },
-];
+export type PartnersCopy = { eyebrow: string };
 
 /* Uniform clip box — tall enough for the largest mark, so the row never jumps. */
 const BOX_H = 64;
@@ -82,7 +71,7 @@ function Logo({ p }: { p: Partner }) {
   );
 }
 
-function Track({ hidden = false }: { hidden?: boolean }) {
+function Track({ items, hidden = false }: { items: Partner[]; hidden?: boolean }) {
   return (
     <ul
       className="flex shrink-0 items-center"
@@ -93,7 +82,7 @@ function Track({ hidden = false }: { hidden?: boolean }) {
       }}
     >
       {Array.from({ length: REPEATS }).flatMap((_, r) =>
-        partners.map((p) => (
+        items.map((p) => (
           <li key={`${r}-${p.name}`} className="partner flex shrink-0 items-center">
             <Logo p={p} />
           </li>
@@ -103,7 +92,7 @@ function Track({ hidden = false }: { hidden?: boolean }) {
   );
 }
 
-export function Partners() {
+export function Partners({ items, copy }: { items: Partner[]; copy: PartnersCopy }) {
   return (
     <section
       className="py-16 lg:py-20"
@@ -112,15 +101,15 @@ export function Partners() {
     >
       <div className="container-ad">
         <p className="t-small text-center" style={{ color: "var(--color-muted)" }}>
-          Building and shipping alongside
+          {copy.eyebrow}
         </p>
 
         {/* held inside the container so the row sits with the rest of the page
             rather than running the full width of the screen */}
         <div className="marquee mt-10">
           <div className="marquee-inner">
-            <Track />
-            <Track hidden />
+            <Track items={items} />
+            <Track items={items} hidden />
           </div>
         </div>
       </div>
