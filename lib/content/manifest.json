@@ -2895,7 +2895,7 @@
       "type": "text",
       "route": "global",
       "file": "app/layout.tsx",
-      "line": 104
+      "line": 107
     },
     {
       "key": "global.footer.cta",
@@ -3007,13 +3007,13 @@
       "key": "global.announcement",
       "route": "global",
       "file": "app/layout.tsx",
-      "line": 111
+      "line": 96
     },
     {
       "key": "global.footer",
       "route": "global",
       "file": "app/layout.tsx",
-      "line": 115
+      "line": 114
     }
   ],
   "collections": [

@@ -3,7 +3,11 @@ import { setting } from "@/lib/content";
 import { SettingsSchema } from "@/lib/content/schemas";
 
 /* One line above the bar, on ink, in the mono micro-label voice. Off unless
-   the founder switches it on in settings, so by default it renders nothing. */
+   the founder switches it on in settings, so by default it renders nothing.
+
+   The strip is exactly BANNER_HEIGHT tall, so the layout can shift the page
+   down by the same amount in CSS (`body[data-banner] main`) with no script. */
+export const BANNER_HEIGHT = 36;
 const Announcement = SettingsSchema.shape.announcement.unwrap();
 const OFF = { on: false, text: "", href: undefined as string | undefined };
 
@@ -20,7 +24,7 @@ export function AnnouncementBar() {
 
   const body = (
     <>
-      <span>{ann.text}</span>
+      <span className="min-w-0 overflow-hidden text-ellipsis">{ann.text}</span>
       {ann.href && (
         <span
           aria-hidden="true"
@@ -40,17 +44,23 @@ export function AnnouncementBar() {
       aria-label="Announcement"
     >
       <div className="container-wide">
-        <div className="flex min-h-9 items-center justify-center py-2.5 text-center">
+        <div
+          className="flex items-center justify-center overflow-hidden whitespace-nowrap"
+          style={{ height: BANNER_HEIGHT }}
+        >
           {ann.href ? (
             <Link
               href={ann.href}
-              className="label group inline-flex items-center gap-2 transition-colors duration-200 hover:text-white"
+              className="label group inline-flex min-w-0 items-center gap-2 transition-colors duration-200 hover:text-white"
               style={{ color: "#e6ebf0" }}
             >
               {body}
             </Link>
           ) : (
-            <span className="label inline-flex items-center gap-2" style={{ color: "#e6ebf0" }}>
+            <span
+              className="label inline-flex min-w-0 items-center gap-2"
+              style={{ color: "#e6ebf0" }}
+            >
               {body}
             </span>
           )}

@@ -85,6 +85,12 @@
     scroll-padding-top: 96px;
   }
 
+  /* With the announcement strip on, the fixed header is 36px taller; shift the
+     whole page by the same amount so hero padding keeps clearing the bar. */
+  body[data-banner] main {
+    padding-top: 36px;
+  }
+
   body {
     background: var(--color-wash);
     color: var(--color-ink);

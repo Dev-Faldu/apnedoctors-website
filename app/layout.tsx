@@ -91,12 +91,15 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
+  /* Resolved once here: the strip mounts inside the fixed header, and `body`
+     carries a flag so CSS can shift the page down by its height — no script. */
+  const banner = section("global.announcement") && announcement() !== null;
   return (
     <html lang="en" className={`${onest.variable} ${plexMono.variable}`}>
       <head>
         <script dangerouslySetInnerHTML={{ __html: BOOT }} />
       </head>
-      <body>
+      <body data-banner={banner ? "" : undefined}>
         <a
           href="#main"
           className="sr-only focus:not-sr-only focus:fixed focus:left-6 focus:top-6 focus:z-[60] focus:rounded-full focus:bg-white focus:px-5 focus:py-3 focus:shadow-lg"
@@ -106,11 +109,7 @@ export default function RootLayout({
         <Boot />
         {/* The announcement rides inside the fixed header so it stays with
             the bar and the nav's dark-hero measurement can account for it. */}
-        <NavServer
-          banner={
-            section("global.announcement") && announcement() ? <AnnouncementBar /> : null
-          }
-        />
+        <NavServer banner={banner ? <AnnouncementBar /> : null} />
         <main id="main">{children}</main>
         {section("global.footer") && <Footer />}
         <ConnectionStatus />
