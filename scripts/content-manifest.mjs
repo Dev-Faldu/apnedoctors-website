@@ -22,11 +22,13 @@ export function walk(dir, out = []) {
   return out;
 }
 
-/* app/platform/os/page.tsx -> /platform/os ; app/page.tsx -> / ; components/* -> global */
-function routeOf(rel) {
+/* app/platform/os/page.tsx -> /platform/os ; app/page.tsx -> / .
+   Anything else (components/*) is attributed by its key: home.* belongs to
+   the home page, everything else is shared chrome -> global. */
+function routeOf(rel, key = "") {
   const m = rel.match(/^app\/(.*?)\/?page\.tsx$/);
-  if (!m) return "global";
-  return "/" + m[1];
+  if (m) return "/" + m[1];
+  return key.startsWith("home.") ? "/" : "global";
 }
 
 function lit(node) {
@@ -39,7 +41,6 @@ export function scanFiles(files, root) {
   const seen = new Map();
   for (const file of files) {
     const rel = relative(root, file).split(sep).join("/");
-    const route = routeOf(rel);
     const src = readFileSync(file, "utf8");
     const sf = ts.createSourceFile(rel, src, ts.ScriptTarget.Latest, true, ts.ScriptKind.TSX);
     const visit = (node) => {
@@ -48,6 +49,7 @@ export function scanFiles(files, root) {
         const line = sf.getLineAndCharacterOfPosition(node.getStart(sf)).line + 1;
         const a0 = lit(node.arguments[0]);
         if (a0 !== undefined) {
+          const route = routeOf(rel, a0);
           if (name === "c") {
             const def = lit(node.arguments[1]) ?? "";
             let type = "text";

@@ -18,6 +18,9 @@ next-env.d.ts
 /ad-check
 /lumalabs-design
 
+# the product platform is its own git repository
+/Product_ApneDoctors
+
 # env
 .env
 .env*.local
@@ -36,3 +39,6 @@ Thumbs.db
 
 # fetched at build time from Supabase
 /.content
+
+# pre-Phase-2 build snapshot for text-identity checks
+/out-before

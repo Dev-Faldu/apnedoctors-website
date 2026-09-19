@@ -13,6 +13,11 @@ describe("manifest scanner", () => {
     expect(m.collections).toContainEqual({ name: "partners", route: "global", file: "components/Thing.tsx", line: 5 });
     expect(m.routes).toContainEqual({ route: "/demo", file: "app/demo/page.tsx", title: "Demo", description: "Demo page" });
   });
+  it("attributes component keys by prefix: home.* -> /, anything else -> global", () => {
+    const m = scanFiles([join(root, "components", "Foo.tsx")], root);
+    expect(m.fields).toContainEqual({ key: "home.x.y", default: "Home copy", type: "text", route: "/", file: "components/Foo.tsx", line: 5 });
+    expect(m.fields).toContainEqual({ key: "global.x.y", default: "Global copy", type: "text", route: "global", file: "components/Foo.tsx", line: 6 });
+  });
   it("throws on a duplicate key with a different default", () => {
     expect(() => scanFiles([join(root, "app", "dup", "page.tsx")], root)).toThrow(/duplicate key "dup.a" with different defaults/);
   });
