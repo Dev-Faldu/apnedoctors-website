@@ -13,6 +13,17 @@ export type RouteMeta = {
   noindex?: boolean;
 };
 
+/* What meta() hands to a page's `export const metadata`: RouteMeta projected
+   onto the fields Next actually reads. Structurally assignable to Next's
+   `Metadata` without importing it here. */
+export type RouteMetadata = {
+  title: string;
+  description: string;
+  robots?: { index: boolean; follow: boolean };
+  openGraph?: { images: string[] };
+  twitter?: { images: string[] };
+};
+
 export type ManifestField = {
   key: string;
   default: string;

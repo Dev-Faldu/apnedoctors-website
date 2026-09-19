@@ -30,6 +30,7 @@ describe("accessors", () => {
     collections: { partners: [{ name: "A", logo: "/a.png" }], broken: [{ name: 1 }] },
     settings: {
       "meta./": { title: "T", description: "D" },
+      "meta./y": { noindex: true, ogImage: "/og-x.png" },
       announcement: { on: true, text: "Now live", href: "/platform" },
       brokenAnnouncement: { on: "yes", text: 3 },
     },
@@ -51,6 +52,15 @@ describe("accessors", () => {
   it("meta merges the override over the default", () => {
     expect(meta("/", { title: "t0", description: "d0" })).toEqual({ title: "T", description: "D" });
     expect(meta("/x", { title: "t0", description: "d0" })).toEqual({ title: "t0", description: "d0" });
+  });
+  it("meta projects noindex and ogImage onto robots and the share cards", () => {
+    const m = meta("/y", { title: "t0", description: "d0" });
+    expect(m.title).toBe("t0");
+    expect(m.description).toBe("d0");
+    expect(m.robots).toEqual({ index: false, follow: false });
+    expect(m.openGraph?.images).toEqual(["/og-x.png"]);
+    expect(m.twitter?.images).toEqual(["/og-x.png"]);
+    expect(Object.keys(meta("/x", { title: "t0", description: "d0" }))).toEqual(["title", "description"]);
   });
   it("setting returns the override when it validates", () =>
     expect(setting("announcement", Announcement, annOff)).toEqual({ on: true, text: "Now live", href: "/platform" }));
