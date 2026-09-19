@@ -2690,11 +2690,27 @@
       "line": 217
     },
     {
+      "key": "global.nav.signin",
+      "default": "Sign in",
+      "type": "text",
+      "route": "global",
+      "file": "components/NavServer.tsx",
+      "line": 15
+    },
+    {
       "key": "global.closing.access_eyebrow",
       "default": "ACCESS",
       "type": "text",
       "route": "global",
       "file": "components/home/Closing.tsx",
+      "line": 16
+    },
+    {
+      "key": "global.nav.talk",
+      "default": "Talk to us",
+      "type": "text",
+      "route": "global",
+      "file": "components/NavServer.tsx",
       "line": 16
     },
     {
@@ -2706,6 +2722,14 @@
       "line": 17
     },
     {
+      "key": "global.nav.menu",
+      "default": "Menu",
+      "type": "text",
+      "route": "global",
+      "file": "components/NavServer.tsx",
+      "line": 17
+    },
+    {
       "key": "global.closing.access_title_drop",
       "default": "through their own door.",
       "type": "text",
@@ -2714,12 +2738,76 @@
       "line": 18
     },
     {
+      "key": "global.nav.overview",
+      "default": "Overview",
+      "type": "text",
+      "route": "global",
+      "file": "components/NavServer.tsx",
+      "line": 18
+    },
+    {
+      "key": "global.nav.access_heading",
+      "default": "Sign in as",
+      "type": "text",
+      "route": "global",
+      "file": "components/NavServer.tsx",
+      "line": 19
+    },
+    {
       "key": "global.closing.access_cta",
       "default": "All access routes",
       "type": "text",
       "route": "global",
       "file": "components/home/Closing.tsx",
       "line": 22
+    },
+    {
+      "key": "global.footer.legal_privacy",
+      "default": "Privacy",
+      "type": "text",
+      "route": "global",
+      "file": "components/Footer.tsx",
+      "line": 23
+    },
+    {
+      "key": "global.footer.legal_terms",
+      "default": "Terms",
+      "type": "text",
+      "route": "global",
+      "file": "components/Footer.tsx",
+      "line": 24
+    },
+    {
+      "key": "global.footer.legal_security",
+      "default": "Security",
+      "type": "text",
+      "route": "global",
+      "file": "components/Footer.tsx",
+      "line": 25
+    },
+    {
+      "key": "global.seo.title",
+      "default": "ApneDoctors — The connected operating layer for healthcare",
+      "type": "text",
+      "route": "global",
+      "file": "app/layout.tsx",
+      "line": 31
+    },
+    {
+      "key": "global.seo.description",
+      "default": "ApneDoctors is healthcare infrastructure: one multi-tenant platform connecting patients, doctors, hospitals and pharmacies through a single operating layer.",
+      "type": "text",
+      "route": "global",
+      "file": "app/layout.tsx",
+      "line": 35
+    },
+    {
+      "key": "global.seo.site_name",
+      "default": "ApneDoctors",
+      "type": "text",
+      "route": "global",
+      "file": "app/layout.tsx",
+      "line": 39
     },
     {
       "key": "global.closing.eyebrow",
@@ -2754,12 +2842,28 @@
       "line": 85
     },
     {
+      "key": "global.footer.tagline",
+      "default": "Healthcare infrastructure,",
+      "type": "text",
+      "route": "global",
+      "file": "components/Footer.tsx",
+      "line": 92
+    },
+    {
       "key": "global.closing.cta_primary",
       "default": "Talk to ApneDoctors",
       "type": "text",
       "route": "global",
       "file": "components/home/Closing.tsx",
       "line": 93
+    },
+    {
+      "key": "global.footer.tagline_drop",
+      "default": "connected.",
+      "type": "text",
+      "route": "global",
+      "file": "components/Footer.tsx",
+      "line": 95
     },
     {
       "key": "global.closing.cta_secondary",
@@ -2776,6 +2880,54 @@
       "route": "global",
       "file": "components/home/Closing.tsx",
       "line": 101
+    },
+    {
+      "key": "global.footer.blurb",
+      "default": "One platform beneath every point of care — patients, doctors, hospitals and pharmacies, operating as one system.",
+      "type": "text",
+      "route": "global",
+      "file": "components/Footer.tsx",
+      "line": 102
+    },
+    {
+      "key": "global.skip_link",
+      "default": "Skip to content",
+      "type": "text",
+      "route": "global",
+      "file": "app/layout.tsx",
+      "line": 104
+    },
+    {
+      "key": "global.footer.cta",
+      "default": "Talk to ApneDoctors",
+      "type": "text",
+      "route": "global",
+      "file": "components/Footer.tsx",
+      "line": 112
+    },
+    {
+      "key": "global.footer.copyright_name",
+      "default": "APNEDOCTORS",
+      "type": "text",
+      "route": "global",
+      "file": "components/Footer.tsx",
+      "line": 159
+    },
+    {
+      "key": "global.footer.disclaimer",
+      "default": "Interface values shown across this site are illustrative demo data, not company metrics. ApneDoctors AI prepares clinical context; it does not diagnose or treat.",
+      "type": "rich",
+      "route": "global",
+      "file": "components/Footer.tsx",
+      "line": 171
+    },
+    {
+      "key": "global.footer.signoff",
+      "default": "ApneDoctors",
+      "type": "text",
+      "route": "global",
+      "file": "components/Footer.tsx",
+      "line": 197
     }
   ],
   "sections": [
@@ -2850,6 +3002,18 @@
       "route": "/",
       "file": "app/page.tsx",
       "line": 57
+    },
+    {
+      "key": "global.announcement",
+      "route": "global",
+      "file": "app/layout.tsx",
+      "line": 111
+    },
+    {
+      "key": "global.footer",
+      "route": "global",
+      "file": "app/layout.tsx",
+      "line": 115
     }
   ],
   "collections": [
@@ -2872,10 +3036,34 @@
       "line": 8
     },
     {
+      "name": "nav",
+      "route": "global",
+      "file": "components/NavServer.tsx",
+      "line": 8
+    },
+    {
+      "name": "accessRoutes",
+      "route": "global",
+      "file": "components/NavServer.tsx",
+      "line": 9
+    },
+    {
+      "name": "careSequence",
+      "route": "global",
+      "file": "components/Footer.tsx",
+      "line": 12
+    },
+    {
       "name": "proof",
       "route": "global",
       "file": "components/home/Proof.tsx",
       "line": 14
+    },
+    {
+      "name": "footerColumns",
+      "route": "global",
+      "file": "components/Footer.tsx",
+      "line": 17
     }
   ],
   "routes": []

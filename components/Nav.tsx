@@ -2,14 +2,35 @@
 
 import { Link } from "@/components/Link";
 import { useEffect, useRef, useState } from "react";
-import { nav, accessRoutes } from "@/lib/site";
+import type { AccessRoute, NavGroup } from "@/lib/content/schemas";
 import { Wordmark } from "./Logo";
 
-export function Nav() {
+/* Every string the bar renders, already resolved by NavServer. This file is a
+   client component and must not touch the content layer itself. */
+export type NavCopy = {
+  signIn: string;
+  talk: string;
+  menu: string;
+  overview: string;
+  accessHeading: string;
+};
+
+export type NavProps = {
+  groups: NavGroup[];
+  access: AccessRoute[];
+  copy: NavCopy;
+  /* An optional strip mounted inside the fixed header, above the bar (the
+     announcement). Living here rather than in page flow keeps it visible with
+     the bar and lets the dark-hero measurement account for its height. */
+  banner?: React.ReactNode;
+};
+
+export function Nav({ groups, access, copy, banner }: NavProps) {
   const [open, setOpen] = useState<string | null>(null);
   const [scrolled, setScrolled] = useState(false);
   const [mobile, setMobile] = useState(false);
   const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const bannerRef = useRef<HTMLDivElement | null>(null);
 
   /* A page can open on a dark full-bleed hero. While the bar is still over it,
      the bar goes light-on-dark and keeps its background transparent. */
@@ -19,7 +40,10 @@ export function Nav() {
     const measure = () => {
       setScrolled(window.scrollY > 8);
       const hero = document.querySelector<HTMLElement>("[data-nav-dark]");
-      setOnDark(!!hero && hero.getBoundingClientRect().bottom > 72);
+      /* 72 = the 64px bar plus a little slack; a banner above it pushes the
+         bar down by its own height, so the threshold moves with it. */
+      const offset = bannerRef.current?.offsetHeight ?? 0;
+      setOnDark(!!hero && hero.getBoundingClientRect().bottom > 72 + offset);
     };
     measure();
     window.addEventListener("scroll", measure, { passive: true });
@@ -57,7 +81,7 @@ export function Nav() {
     closeTimer.current = setTimeout(() => setOpen(null), 140);
   };
 
-  const active = nav.find((g) => g.label === open);
+  const active = groups.find((g) => g.label === open);
 
   /* The bar and its panel always take the tone of whatever they are sitting
      over. Over the dark hero that means a dark panel — a light one there reads
@@ -103,6 +127,7 @@ export function Nav() {
       onMouseLeave={release}
       data-open={open ? "true" : "false"}
     >
+      {banner ? <div ref={bannerRef}>{banner}</div> : null}
       <div
         className="transition-[background-color,border-color,backdrop-filter] duration-300"
         style={{
@@ -123,7 +148,7 @@ export function Nav() {
             </Link>
 
             <nav className="hidden lg:flex items-center gap-1" aria-label="Main">
-              {nav.map((group) => (
+              {groups.map((group) => (
                 <div key={group.label} onMouseEnter={() => hold(group.label)}>
                   <Link
                     href={group.href}
@@ -145,13 +170,13 @@ export function Nav() {
                 className="btn btn-quiet"
                 style={dark ? { color: "rgba(255,255,255,0.8)" } : undefined}
               >
-                Sign in
+                {copy.signIn}
               </Link>
               <Link
                 href="/company/contact"
                 className={`btn ${dark ? "btn-invert" : "btn-primary"}`}
               >
-                Talk to us
+                {copy.talk}
               </Link>
             </div>
 
@@ -165,7 +190,7 @@ export function Nav() {
               onClick={() => setMobile(true)}
               aria-label="Open menu"
             >
-              <span className="sr-only">Menu</span>
+              <span className="sr-only">{copy.menu}</span>
               <svg width="16" height="12" viewBox="0 0 16 12" aria-hidden="true">
                 <path d="M0 1h16M0 6h16M0 11h11" stroke="currentColor" strokeWidth="1.4" />
               </svg>
@@ -202,7 +227,7 @@ export function Nav() {
                     style={{ color: c.overview }}
                     onClick={() => setOpen(null)}
                   >
-                    Overview
+                    {copy.overview}
                     <span aria-hidden="true">→</span>
                   </Link>
                 </div>
@@ -262,12 +287,30 @@ export function Nav() {
       </div>
 
       {/* ---- mobile ---- */}
-      <MobileMenu open={mobile} onClose={() => setMobile(false)} />
+      <MobileMenu
+        open={mobile}
+        onClose={() => setMobile(false)}
+        groups={groups}
+        access={access}
+        copy={copy}
+      />
     </header>
   );
 }
 
-function MobileMenu({ open, onClose }: { open: boolean; onClose: () => void }) {
+function MobileMenu({
+  open,
+  onClose,
+  groups,
+  access,
+  copy,
+}: {
+  open: boolean;
+  onClose: () => void;
+  groups: NavGroup[];
+  access: AccessRoute[];
+  copy: NavCopy;
+}) {
   const [section, setSection] = useState<string | null>(null);
 
   return (
@@ -298,7 +341,7 @@ function MobileMenu({ open, onClose }: { open: boolean; onClose: () => void }) {
 
       <div className="h-[calc(100dvh-4rem)] overflow-y-auto overscroll-contain pb-10">
         <ul>
-          {nav.map((group) => {
+          {groups.map((group) => {
             const isOpen = section === group.label;
             return (
               <li key={group.label} className="border-b" style={{ borderColor: "var(--color-rule)" }}>
@@ -369,10 +412,10 @@ function MobileMenu({ open, onClose }: { open: boolean; onClose: () => void }) {
 
         <div className="px-6 pt-8">
           <p className="label-sm mb-4" style={{ color: "var(--color-faint)" }}>
-            Sign in as
+            {copy.accessHeading}
           </p>
           <div className="grid grid-cols-2 gap-2">
-            {accessRoutes.map((r) => (
+            {access.map((r) => (
               <Link
                 key={r.role}
                 href={r.href}
@@ -389,7 +432,7 @@ function MobileMenu({ open, onClose }: { open: boolean; onClose: () => void }) {
             onClick={onClose}
             className="btn btn-primary mt-4 w-full justify-center"
           >
-            Talk to us
+            {copy.talk}
           </Link>
         </div>
       </div>

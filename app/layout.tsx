@@ -1,7 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import { Onest, IBM_Plex_Mono } from "next/font/google";
 import "./globals.css";
-import { Nav } from "@/components/Nav";
+import { c, section } from "@/lib/content";
+import { NavServer } from "@/components/NavServer";
+import { AnnouncementBar, announcement } from "@/components/AnnouncementBar";
 import { Footer } from "@/components/Footer";
 import { Boot } from "@/components/Boot";
 import { ConnectionStatus } from "@/components/ConnectionStatus";
@@ -26,15 +28,21 @@ const plexMono = IBM_Plex_Mono({
   display: "swap",
 });
 
-const TITLE = "ApneDoctors — The connected operating layer for healthcare";
-const DESCRIPTION =
-  "ApneDoctors is healthcare infrastructure: one multi-tenant platform connecting patients, doctors, hospitals and pharmacies through a single operating layer.";
+const TITLE = c(
+  "global.seo.title",
+  "ApneDoctors — The connected operating layer for healthcare",
+);
+const DESCRIPTION = c(
+  "global.seo.description",
+  "ApneDoctors is healthcare infrastructure: one multi-tenant platform connecting patients, doctors, hospitals and pharmacies through a single operating layer.",
+);
+const SITE_NAME = c("global.seo.site_name", "ApneDoctors");
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://apnedoctors.in"),
-  title: { default: TITLE, template: "%s · ApneDoctors" },
+  title: { default: TITLE, template: `%s · ${SITE_NAME}` },
   description: DESCRIPTION,
-  applicationName: "ApneDoctors",
+  applicationName: SITE_NAME,
   // resolved per page, so every route declares its own canonical
   alternates: { canonical: "./" },
   /* The share card is a static /og.png rather than a generated
@@ -43,7 +51,7 @@ export const metadata: Metadata = {
      rendering the same composition and replacing public/og.png. */
   openGraph: {
     type: "website",
-    siteName: "ApneDoctors",
+    siteName: SITE_NAME,
     locale: "en_IN",
     url: "/",
     title: TITLE,
@@ -93,12 +101,18 @@ export default function RootLayout({
           href="#main"
           className="sr-only focus:not-sr-only focus:fixed focus:left-6 focus:top-6 focus:z-[60] focus:rounded-full focus:bg-white focus:px-5 focus:py-3 focus:shadow-lg"
         >
-          Skip to content
+          {c("global.skip_link", "Skip to content")}
         </a>
         <Boot />
-        <Nav />
+        {/* The announcement rides inside the fixed header so it stays with
+            the bar and the nav's dark-hero measurement can account for it. */}
+        <NavServer
+          banner={
+            section("global.announcement") && announcement() ? <AnnouncementBar /> : null
+          }
+        />
         <main id="main">{children}</main>
-        <Footer />
+        {section("global.footer") && <Footer />}
         <ConnectionStatus />
       </body>
     </html>

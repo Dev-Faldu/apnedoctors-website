@@ -1,5 +1,6 @@
 import { Link } from "@/components/Link";
-import { footerColumns, careSequence } from "@/lib/site";
+import { c, collection } from "@/lib/content";
+import { COLLECTIONS } from "@/lib/content/schemas";
 import { Mark } from "./Logo";
 
 /* The closing plate. Three bands, each doing one job: the sequence as a
@@ -8,6 +9,21 @@ import { Mark } from "./Logo";
    instead of a hole. */
 
 export function Footer() {
+  const careSequence = collection(
+    "careSequence",
+    COLLECTIONS.careSequence.schema,
+    COLLECTIONS.careSequence.defaults,
+  );
+  const footerColumns = collection(
+    "footerColumns",
+    COLLECTIONS.footerColumns.schema,
+    COLLECTIONS.footerColumns.defaults,
+  );
+  const legalLinks = [
+    { label: c("global.footer.legal_privacy", "Privacy"), href: "/legal/privacy" },
+    { label: c("global.footer.legal_terms", "Terms"), href: "/legal/terms" },
+    { label: c("global.footer.legal_security", "Security"), href: "/company/security" },
+  ];
   return (
     <footer
       className="relative overflow-hidden"
@@ -73,23 +89,27 @@ export function Footer() {
               className="mt-7 text-[1.375rem] leading-[1.2] tracking-[-0.032em]"
               style={{ color: "#fff" }}
             >
-              Healthcare infrastructure,
+              {c("global.footer.tagline", "Healthcare infrastructure,")}
               <br />
-              <span style={{ color: "#5f6f83" }}>connected.</span>
+              <span style={{ color: "#5f6f83" }}>
+                {c("global.footer.tagline_drop", "connected.")}
+              </span>
             </p>
             <p
               className="mt-5 max-w-[32ch] text-[14px] leading-relaxed"
               style={{ color: "#77879a" }}
             >
-              One platform beneath every point of care — patients, doctors,
-              hospitals and pharmacies, operating as one system.
+              {c(
+                "global.footer.blurb",
+                "One platform beneath every point of care — patients, doctors, hospitals and pharmacies, operating as one system.",
+              )}
             </p>
             <Link
               href="/company/contact"
               className="mono group mt-7 inline-flex items-center gap-2 text-[12.5px] tracking-[0.02em] transition-colors duration-200"
               style={{ color: "#e6ebf0" }}
             >
-              Talk to ApneDoctors
+              {c("global.footer.cta", "Talk to ApneDoctors")}
               <span
                 aria-hidden="true"
                 className="transition-transform duration-300 group-hover:translate-x-1"
@@ -136,13 +156,9 @@ export function Footer() {
         <div className="flex flex-col gap-5 lg:flex-row lg:items-start lg:justify-between">
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
             <span className="label-sm" style={{ color: "#465264" }}>
-              © {new Date().getFullYear()} APNEDOCTORS
+              © {new Date().getFullYear()} {c("global.footer.copyright_name", "APNEDOCTORS")}
             </span>
-            {[
-              ["Privacy", "/legal/privacy"],
-              ["Terms", "/legal/terms"],
-              ["Security", "/company/security"],
-            ].map(([label, href]) => (
+            {legalLinks.map(({ label, href }) => (
               <Link key={href} href={href} className="footer-link label-sm">
                 {label}
               </Link>
@@ -152,9 +168,11 @@ export function Footer() {
             className="max-w-[64ch] text-[11.5px] leading-relaxed lg:text-right"
             style={{ color: "#465264" }}
           >
-            Interface values shown across this site are illustrative demo data,
-            not company metrics. ApneDoctors AI prepares clinical context; it
-            does not diagnose or treat.
+            {c(
+              "global.footer.disclaimer",
+              "Interface values shown across this site are illustrative demo data, not company metrics. ApneDoctors AI prepares clinical context; it does not diagnose or treat.",
+              { type: "rich" },
+            )}
           </p>
         </div>
       </div>
@@ -176,7 +194,7 @@ export function Footer() {
             color: "rgba(255,255,255,0.05)",
           }}
         >
-          ApneDoctors
+          {c("global.footer.signoff", "ApneDoctors")}
         </span>
       </div>
     </footer>
