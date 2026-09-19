@@ -2690,6 +2690,3510 @@
       "line": 217
     },
     {
+      "key": "platform.surfaces.items.app.code",
+      "default": "APP",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 20
+    },
+    {
+      "key": "platform.surfaces.items.app.name",
+      "default": "ApneDoctors",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 21
+    },
+    {
+      "key": "platform.surfaces.items.app.who",
+      "default": "Patients",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 22
+    },
+    {
+      "key": "platform.surfaces.items.app.line",
+      "default": "Health identity, hospital check-in, live queue, consultation, prescriptions and a record the patient keeps.",
+      "type": "rich",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "platform.surfaces.items.doc.code",
+      "default": "DOC",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 27
+    },
+    {
+      "key": "platform.surfaces.items.doc.name",
+      "default": "ApneDoc",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 28
+    },
+    {
+      "key": "platform.surfaces.items.doc.who",
+      "default": "Doctors",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 29
+    },
+    {
+      "key": "platform.surfaces.items.doc.line",
+      "default": "The clinical workstation: queue, prepared brief, history, consultation notes and prescribing.",
+      "type": "rich",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 31
+    },
+    {
+      "key": "platform.surfaces.items.os.code",
+      "default": "OS",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 34
+    },
+    {
+      "key": "platform.surfaces.items.os.name",
+      "default": "ApneDoctors OS",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 35
+    },
+    {
+      "key": "platform.surfaces.items.os.who",
+      "default": "Hospitals",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 36
+    },
+    {
+      "key": "platform.surfaces.items.os.line",
+      "default": "The command bridge for the building — patient flow, staff, departments, pharmacy, billing and operations.",
+      "type": "rich",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 38
+    },
+    {
+      "key": "platform.surfaces.items.rx.code",
+      "default": "RX",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 41
+    },
+    {
+      "key": "platform.surfaces.items.rx.name",
+      "default": "ApneMeds",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 42
+    },
+    {
+      "key": "platform.surfaces.items.rx.who",
+      "default": "Pharmacies",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 43
+    },
+    {
+      "key": "platform.surfaces.items.rx.line",
+      "default": "The counter: verified prescriptions, inventory resolution, dispensing records and billing.",
+      "type": "rich",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 45
+    },
+    {
+      "key": "platform.surfaces.items.hq.code",
+      "default": "HQ",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 48
+    },
+    {
+      "key": "platform.surfaces.items.hq.name",
+      "default": "ApneDoctors HQ",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 49
+    },
+    {
+      "key": "platform.surfaces.items.hq.who",
+      "default": "ApneDoctors",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 50
+    },
+    {
+      "key": "platform.surfaces.items.hq.line",
+      "default": "Our internal control plane. Hospitals are provisioned, configured and operated from here.",
+      "type": "rich",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 52
+    },
+    {
+      "key": "platform.layers.items.1.code",
+      "default": "LAYER",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 58
+    },
+    {
+      "key": "platform.layers.items.1.k",
+      "default": "AI pre-screening",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 59
+    },
+    {
+      "key": "platform.layers.items.1.v",
+      "default": "Turns a patient's own words into a structured brief the clinician reads before the consultation begins.",
+      "type": "rich",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 60
+    },
+    {
+      "key": "platform.layers.items.2.code",
+      "default": "LAYER",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 63
+    },
+    {
+      "key": "platform.layers.items.2.k",
+      "default": "QR check-in",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 64
+    },
+    {
+      "key": "platform.layers.items.2.v",
+      "default": "The bridge between the physical hospital and the platform. One scan establishes which tenant a visit belongs to.",
+      "type": "rich",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 65
+    },
+    {
+      "key": "platform.layers.items.3.code",
+      "default": "LAYER",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 68
+    },
+    {
+      "key": "platform.layers.items.3.k",
+      "default": "Multi-tenant architecture",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 69
+    },
+    {
+      "key": "platform.layers.items.3.v",
+      "default": "Shared infrastructure underneath, an isolated environment on top. Each hospital configures only what it needs.",
+      "type": "rich",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 70
+    },
+    {
+      "key": "platform.layers.items.4.code",
+      "default": "LAYER",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 73
+    },
+    {
+      "key": "platform.layers.items.4.k",
+      "default": "Role-based access",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 74
+    },
+    {
+      "key": "platform.layers.items.4.v",
+      "default": "Owner, admin, reception, doctor, pharmacy and billing. Permissions are granted inside a tenant, never across.",
+      "type": "rich",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 75
+    },
+    {
+      "key": "platform.layers.items.5.code",
+      "default": "LAYER",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 78
+    },
+    {
+      "key": "platform.layers.items.5.k",
+      "default": "Connected workflows",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 79
+    },
+    {
+      "key": "platform.layers.items.5.v",
+      "default": "A prescription signed in ApneDoc is the same object the counter dispenses and finance bills.",
+      "type": "rich",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 80
+    },
+    {
+      "key": "platform.layers.items.6.code",
+      "default": "LAYER",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 83
+    },
+    {
+      "key": "platform.layers.items.6.k",
+      "default": "Auditability",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 84
+    },
+    {
+      "key": "platform.layers.items.6.v",
+      "default": "Administrative and clinical actions are recorded with who performed them and when.",
+      "type": "rich",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 85
+    },
+    {
+      "key": "platform.hero.eyebrow",
+      "default": "PLATFORM · OVERVIEW",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 92
+    },
+    {
+      "key": "platform.hero.title",
+      "default": "One platform.",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 93
+    },
+    {
+      "key": "platform.hero.drop",
+      "default": "Five ways in.",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 94
+    },
+    {
+      "key": "platform.hero.lead",
+      "default": "ApneDoctors is not five products that integrate. It is one system with five surfaces, each built for the work a particular role does — and one record underneath all of them.",
+      "type": "rich",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 95
+    },
+    {
+      "key": "platform.hero.cta_primary",
+      "default": "Talk to us",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 101
+    },
+    {
+      "key": "platform.hero.cta_secondary",
+      "default": "See the architecture",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 102
+    },
+    {
+      "key": "platform.surfaces.eyebrow",
+      "default": "SURFACES",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 110
+    },
+    {
+      "key": "platform.surfaces.title",
+      "default": "Same record.",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 111
+    },
+    {
+      "key": "platform.surfaces.drop",
+      "default": "Different work.",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 112
+    },
+    {
+      "key": "platform.surfaces.lead",
+      "default": "A pharmacist and a hospital administrator are looking at the same prescription from two ends of the same system. What changes between them is the surface, the permissions and the task.",
+      "type": "rich",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 114
+    },
+    {
+      "key": "platform.sequence.eyebrow",
+      "default": "THE SEQUENCE",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 160
+    },
+    {
+      "key": "platform.sequence.title",
+      "default": "Nine handoffs,",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 162
+    },
+    {
+      "key": "platform.sequence.drop",
+      "default": "one continuous record.",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 163
+    },
+    {
+      "key": "platform.sequence.lead",
+      "default": "Every surface exists because a visit passes through it. This is the path, and every product page tells you what comes before it and what comes after.",
+      "type": "rich",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 165
+    },
+    {
+      "key": "platform.layers.eyebrow",
+      "default": "LAYERS",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 199
+    },
+    {
+      "key": "platform.layers.title",
+      "default": "What runs",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 200
+    },
+    {
+      "key": "platform.layers.drop",
+      "default": "underneath.",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 201
+    },
+    {
+      "key": "platform.layers.lead",
+      "default": "The parts of the platform that are not a screen anyone signs into, but decide how every screen behaves.",
+      "type": "rich",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 203
+    },
+    {
+      "key": "platform.cta.eyebrow",
+      "default": "GET STARTED",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 218
+    },
+    {
+      "key": "platform.cta.title",
+      "default": "Tell us how your floor runs.",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 219
+    },
+    {
+      "key": "platform.cta.drop",
+      "default": "We will configure around it.",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 220
+    },
+    {
+      "key": "platform.cta.lead",
+      "default": "Onboarding starts with a conversation about your departments, workflows and the systems you already use.",
+      "type": "rich",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 221
+    },
+    {
+      "key": "platform.cta.cta_primary",
+      "default": "Talk to ApneDoctors",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 227
+    },
+    {
+      "key": "platform.cta.cta_secondary",
+      "default": "For hospitals",
+      "type": "text",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 228
+    },
+    {
+      "key": "platform.ai.gathers.specs.1.k",
+      "default": "Presenting complaint",
+      "type": "text",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "platform.ai.gathers.specs.1.v",
+      "default": "What brought the patient in, in the words they used, not a dropdown they were made to pick from.",
+      "type": "rich",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "platform.ai.gathers.specs.2.k",
+      "default": "Duration and progression",
+      "type": "text",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "platform.ai.gathers.specs.2.v",
+      "default": "How long, and whether it is getting better or worse since it started.",
+      "type": "rich",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "platform.ai.gathers.specs.3.k",
+      "default": "Severity",
+      "type": "text",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "platform.ai.gathers.specs.3.v",
+      "default": "Described by the patient and recorded as stated, never scored into a diagnosis.",
+      "type": "rich",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "platform.ai.gathers.specs.4.k",
+      "default": "Self-medication",
+      "type": "text",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 26
+    },
+    {
+      "key": "platform.ai.gathers.specs.4.v",
+      "default": "What has already been taken, at what dose and for how long.",
+      "type": "rich",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 26
+    },
+    {
+      "key": "platform.ai.gathers.specs.5.k",
+      "default": "Relevant history",
+      "type": "text",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 27
+    },
+    {
+      "key": "platform.ai.gathers.specs.5.v",
+      "default": "Conditions and past episodes the patient has recorded in their profile.",
+      "type": "rich",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 27
+    },
+    {
+      "key": "platform.ai.gathers.specs.6.k",
+      "default": "Allergies",
+      "type": "text",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 28
+    },
+    {
+      "key": "platform.ai.gathers.specs.6.v",
+      "default": "Carried from the patient's health identity and surfaced as a flag on the clinical header.",
+      "type": "rich",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 28
+    },
+    {
+      "key": "platform.ai.gathers.specs.7.k",
+      "default": "Vitals where available",
+      "type": "text",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 29
+    },
+    {
+      "key": "platform.ai.gathers.specs.7.v",
+      "default": "Values captured at the hospital or from the patient's own record, attached to the visit.",
+      "type": "rich",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 29
+    },
+    {
+      "key": "platform.ai.line.steps.1.k",
+      "default": "It prepares, it does not decide",
+      "type": "text",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 33
+    },
+    {
+      "key": "platform.ai.line.steps.1.v",
+      "default": "The brief is intake. Diagnosis, treatment and prescribing are the clinician's, always.",
+      "type": "rich",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 33
+    },
+    {
+      "key": "platform.ai.line.steps.2.k",
+      "default": "It does not triage on its own",
+      "type": "text",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 34
+    },
+    {
+      "key": "platform.ai.line.steps.2.v",
+      "default": "Nothing in the sequence uses the brief to route a patient away from a clinician or reorder clinical priority without a person.",
+      "type": "rich",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 34
+    },
+    {
+      "key": "platform.ai.line.steps.3.k",
+      "default": "It records, it does not interpret",
+      "type": "text",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 35
+    },
+    {
+      "key": "platform.ai.line.steps.3.v",
+      "default": "Severity, duration and history are presented as the patient stated them, attributed to the patient.",
+      "type": "rich",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 35
+    },
+    {
+      "key": "platform.ai.line.steps.4.k",
+      "default": "The clinician sees the source",
+      "type": "text",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 36
+    },
+    {
+      "key": "platform.ai.line.steps.4.v",
+      "default": "Every line in the brief traces back to the answer that produced it, so a doctor can check it rather than trust it.",
+      "type": "rich",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 36
+    },
+    {
+      "key": "platform.ai.hero.eyebrow",
+      "default": "AI · PRE-SCREENING",
+      "type": "text",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 42
+    },
+    {
+      "key": "platform.ai.hero.title",
+      "default": "Before the doctor,",
+      "type": "text",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 44
+    },
+    {
+      "key": "platform.ai.hero.drop",
+      "default": "the context is ready.",
+      "type": "text",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 45
+    },
+    {
+      "key": "platform.ai.hero.lead",
+      "default": "While a patient waits, ApneDoctors AI runs the intake in plain language — in the words the patient actually uses — and turns it into a structured brief the clinician can read in seconds.",
+      "type": "rich",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 46
+    },
+    {
+      "key": "platform.ai.hero.cta_primary",
+      "default": "For doctors",
+      "type": "text",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 52
+    },
+    {
+      "key": "platform.ai.hero.cta_secondary",
+      "default": "See the doctor console",
+      "type": "text",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 53
+    },
+    {
+      "key": "platform.ai.gathers.eyebrow",
+      "default": "WHAT IT GATHERS",
+      "type": "text",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 64
+    },
+    {
+      "key": "platform.ai.gathers.title",
+      "default": "Intake,",
+      "type": "text",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 65
+    },
+    {
+      "key": "platform.ai.gathers.drop",
+      "default": "structured.",
+      "type": "text",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 66
+    },
+    {
+      "key": "platform.ai.gathers.lead",
+      "default": "The questions a doctor would otherwise spend the first four minutes asking.",
+      "type": "rich",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 68
+    },
+    {
+      "key": "platform.ai.line.eyebrow",
+      "default": "WHERE THE LINE IS",
+      "type": "text",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 87
+    },
+    {
+      "key": "platform.ai.line.title",
+      "default": "What this",
+      "type": "text",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 88
+    },
+    {
+      "key": "platform.ai.line.drop",
+      "default": "is not.",
+      "type": "text",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 89
+    },
+    {
+      "key": "platform.ai.line.lead",
+      "default": "An AI in a clinical setting has to be explicit about its limits, so here are ours, stated plainly rather than buried.",
+      "type": "rich",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 91
+    },
+    {
+      "key": "platform.ai.line.note",
+      "default": "ApneDoctors AI is not a diagnostic device and is not offered as one. It does not provide medical advice to patients and does not act without a clinician.",
+      "type": "rich",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 99
+    },
+    {
+      "key": "platform.ai.inflow.before",
+      "default": "CHECK-IN",
+      "type": "text",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 117
+    },
+    {
+      "key": "platform.ai.inflow.here",
+      "default": "PRE-SCREENING",
+      "type": "text",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 118
+    },
+    {
+      "key": "platform.ai.inflow.after",
+      "default": "QUEUE · CONSULTATION",
+      "type": "text",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 119
+    },
+    {
+      "key": "platform.ai.cta.eyebrow",
+      "default": "SEE IT IN CONTEXT",
+      "type": "text",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 126
+    },
+    {
+      "key": "platform.ai.cta.title",
+      "default": "The brief is only useful",
+      "type": "text",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 127
+    },
+    {
+      "key": "platform.ai.cta.drop",
+      "default": "if the doctor gets it.",
+      "type": "text",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 128
+    },
+    {
+      "key": "platform.ai.cta.lead",
+      "default": "Pre-screening exists because ApneDoc is on the other end of it. Neither works alone.",
+      "type": "rich",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 129
+    },
+    {
+      "key": "platform.ai.cta.cta_primary",
+      "default": "The doctor console",
+      "type": "text",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 135
+    },
+    {
+      "key": "platform.ai.cta.cta_secondary",
+      "default": "Talk to us",
+      "type": "text",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 136
+    },
+    {
+      "key": "platform.apnemeds.counter.items.1.code",
+      "default": "COUNTER",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 22
+    },
+    {
+      "key": "platform.apnemeds.counter.items.1.k",
+      "default": "Prescription intake",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 22
+    },
+    {
+      "key": "platform.apnemeds.counter.items.1.v",
+      "default": "Signed prescriptions arrive from ApneDoc as records, not as a photograph of a paper slip.",
+      "type": "rich",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 22
+    },
+    {
+      "key": "platform.apnemeds.counter.items.2.code",
+      "default": "COUNTER",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "platform.apnemeds.counter.items.2.k",
+      "default": "Verification",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "platform.apnemeds.counter.items.2.v",
+      "default": "Patient, prescriber and item list are checked against the visit that produced them.",
+      "type": "rich",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "platform.apnemeds.counter.items.3.code",
+      "default": "COUNTER",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "platform.apnemeds.counter.items.3.k",
+      "default": "Inventory",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "platform.apnemeds.counter.items.3.v",
+      "default": "Availability resolves before the patient reaches the counter, so substitutions are a decision, not a surprise.",
+      "type": "rich",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "platform.apnemeds.counter.items.4.code",
+      "default": "COUNTER",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "platform.apnemeds.counter.items.4.k",
+      "default": "Substitutions",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "platform.apnemeds.counter.items.4.v",
+      "default": "Alternatives are proposed against the prescribed molecule and recorded against the line they replace.",
+      "type": "rich",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "platform.apnemeds.counter.items.5.code",
+      "default": "COUNTER",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 26
+    },
+    {
+      "key": "platform.apnemeds.counter.items.5.k",
+      "default": "Dispensing",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 26
+    },
+    {
+      "key": "platform.apnemeds.counter.items.5.v",
+      "default": "Every hand-over is logged against the prescription line, with who dispensed it and when.",
+      "type": "rich",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 26
+    },
+    {
+      "key": "platform.apnemeds.counter.items.6.code",
+      "default": "COUNTER",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 27
+    },
+    {
+      "key": "platform.apnemeds.counter.items.6.k",
+      "default": "Billing",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 27
+    },
+    {
+      "key": "platform.apnemeds.counter.items.6.v",
+      "default": "Charges settle into the same visit the doctor opened, rather than a separate pharmacy bill.",
+      "type": "rich",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 27
+    },
+    {
+      "key": "platform.apnemeds.counter.items.7.code",
+      "default": "COUNTER",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 28
+    },
+    {
+      "key": "platform.apnemeds.counter.items.7.k",
+      "default": "Queue",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 28
+    },
+    {
+      "key": "platform.apnemeds.counter.items.7.v",
+      "default": "What is ready, what is being pulled and what is waiting on stock, in the order it arrived.",
+      "type": "rich",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 28
+    },
+    {
+      "key": "platform.apnemeds.counter.items.8.code",
+      "default": "COUNTER",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 29
+    },
+    {
+      "key": "platform.apnemeds.counter.items.8.k",
+      "default": "Records",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 29
+    },
+    {
+      "key": "platform.apnemeds.counter.items.8.v",
+      "default": "The dispensed items are written back to the patient's record as part of the visit.",
+      "type": "rich",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 29
+    },
+    {
+      "key": "platform.apnemeds.shape.specs.1.k",
+      "default": "Who it is for",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 33
+    },
+    {
+      "key": "platform.apnemeds.shape.specs.1.v",
+      "default": "The in-house pharmacy of a hospital running ApneDoctors OS, and standalone pharmacies connected to a hospital on the network.",
+      "type": "rich",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 33
+    },
+    {
+      "key": "platform.apnemeds.shape.specs.2.k",
+      "default": "What arrives",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 34
+    },
+    {
+      "key": "platform.apnemeds.shape.specs.2.v",
+      "default": "Prescriptions released by a doctor in ApneDoc — never keyed in twice, never interpreted from handwriting.",
+      "type": "rich",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 34
+    },
+    {
+      "key": "platform.apnemeds.shape.specs.3.k",
+      "default": "What leaves",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 35
+    },
+    {
+      "key": "platform.apnemeds.shape.specs.3.v",
+      "default": "A dispensing record, a settled charge and an updated patient record, all against the same visit.",
+      "type": "rich",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 35
+    },
+    {
+      "key": "platform.apnemeds.shape.specs.4.k",
+      "default": "Isolation",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 36
+    },
+    {
+      "key": "platform.apnemeds.shape.specs.4.v",
+      "default": "A pharmacy sees the prescriptions of the tenant it belongs to. Nothing crosses between hospitals.",
+      "type": "rich",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 36
+    },
+    {
+      "key": "platform.apnemeds.hero.eyebrow",
+      "default": "APNEMEDS · PHARMACIES",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 42
+    },
+    {
+      "key": "platform.apnemeds.hero.title",
+      "default": "Prescriptions,",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 43
+    },
+    {
+      "key": "platform.apnemeds.hero.drop",
+      "default": "fulfilled.",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 44
+    },
+    {
+      "key": "platform.apnemeds.hero.lead",
+      "default": "The counter does not retype anything. A signed prescription lands already verified against the patient it belongs to and already checked against the shelf — and when it is handed over, the bill and the patient's record both close themselves.",
+      "type": "rich",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 45
+    },
+    {
+      "key": "platform.apnemeds.hero.cta_primary",
+      "default": "Connect your pharmacy",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 51
+    },
+    {
+      "key": "platform.apnemeds.hero.cta_secondary",
+      "default": "For pharmacies",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 52
+    },
+    {
+      "key": "platform.apnemeds.counter.eyebrow",
+      "default": "AT THE COUNTER",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 62
+    },
+    {
+      "key": "platform.apnemeds.counter.title",
+      "default": "What the terminal",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 63
+    },
+    {
+      "key": "platform.apnemeds.counter.drop",
+      "default": "does for you.",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 64
+    },
+    {
+      "key": "platform.apnemeds.shape.eyebrow",
+      "default": "THE SHAPE OF IT",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 78
+    },
+    {
+      "key": "platform.apnemeds.shape.title",
+      "default": "How it",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 79
+    },
+    {
+      "key": "platform.apnemeds.shape.drop",
+      "default": "connects.",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 80
+    },
+    {
+      "key": "platform.apnemeds.inflow.before",
+      "default": "PRESCRIPTION",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 93
+    },
+    {
+      "key": "platform.apnemeds.inflow.here",
+      "default": "DISPENSING · BILLING",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 94
+    },
+    {
+      "key": "platform.apnemeds.inflow.after",
+      "default": "HEALTH RECORD",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 95
+    },
+    {
+      "key": "platform.apnemeds.cta.eyebrow",
+      "default": "FOR PHARMACIES",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 102
+    },
+    {
+      "key": "platform.apnemeds.cta.title",
+      "default": "Stop reading",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 103
+    },
+    {
+      "key": "platform.apnemeds.cta.drop",
+      "default": "other people's handwriting.",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 104
+    },
+    {
+      "key": "platform.apnemeds.cta.lead",
+      "default": "Tell us where you dispense and which hospital you serve, and we will connect the counter.",
+      "type": "rich",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 105
+    },
+    {
+      "key": "platform.apnemeds.cta.cta_primary",
+      "default": "Connect your pharmacy",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 111
+    },
+    {
+      "key": "platform.apnemeds.cta.cta_secondary",
+      "default": "Pharmacy sign in",
+      "type": "text",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 112
+    },
+    {
+      "key": "platform.architecture.stack.items.1.k",
+      "default": "APNEDOCTORS HQ",
+      "type": "text",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "platform.architecture.stack.items.1.v",
+      "default": "The control plane. Provisioning, configuration, platform health, audit.",
+      "type": "rich",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "platform.architecture.stack.items.2.k",
+      "default": "APNEDOCTORS PLATFORM",
+      "type": "text",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "platform.architecture.stack.items.2.v",
+      "default": "Tenancy, role-based access, module configuration, the AI and workflow layer.",
+      "type": "rich",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "platform.architecture.stack.items.3.k",
+      "default": "HOSPITAL TENANTS",
+      "type": "text",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "platform.architecture.stack.items.3.v",
+      "default": "One isolated environment per hospital, with its own identity, users and data.",
+      "type": "rich",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "platform.architecture.stack.items.4.k",
+      "default": "ROLE SURFACES",
+      "type": "text",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 26
+    },
+    {
+      "key": "platform.architecture.stack.items.4.v",
+      "default": "ApneDoctors OS, ApneDoc, ApneMeds and the patient app, scoped by role inside a tenant.",
+      "type": "rich",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 26
+    },
+    {
+      "key": "platform.architecture.guarantees.specs.1.k",
+      "default": "Tenant isolation",
+      "type": "text",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 30
+    },
+    {
+      "key": "platform.architecture.guarantees.specs.1.v",
+      "default": "A hospital's operational data is scoped to that hospital. Access is granted inside a tenant and does not reach across one.",
+      "type": "rich",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 30
+    },
+    {
+      "key": "platform.architecture.guarantees.specs.2.k",
+      "default": "Role-based access",
+      "type": "text",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 31
+    },
+    {
+      "key": "platform.architecture.guarantees.specs.2.v",
+      "default": "Owner, admin, reception, doctor, pharmacy and billing. A role exists within a tenant and carries no meaning outside it.",
+      "type": "rich",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 31
+    },
+    {
+      "key": "platform.architecture.guarantees.specs.3.k",
+      "default": "Configurable modules",
+      "type": "text",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 32
+    },
+    {
+      "key": "platform.architecture.guarantees.specs.3.v",
+      "default": "Two hospitals on the same platform can run entirely different environments, because the modules are chosen per tenant.",
+      "type": "rich",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 32
+    },
+    {
+      "key": "platform.architecture.guarantees.specs.4.k",
+      "default": "Patient-held identity",
+      "type": "text",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 33
+    },
+    {
+      "key": "platform.architecture.guarantees.specs.4.v",
+      "default": "Health identity belongs to the patient, not to a tenant. A hospital receives what a visit requires when the patient scans in.",
+      "type": "rich",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 33
+    },
+    {
+      "key": "platform.architecture.guarantees.specs.5.k",
+      "default": "Auditability",
+      "type": "text",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 34
+    },
+    {
+      "key": "platform.architecture.guarantees.specs.5.v",
+      "default": "Administrative and clinical actions are recorded with actor and timestamp, inside the tenant they happened in.",
+      "type": "rich",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 34
+    },
+    {
+      "key": "platform.architecture.guarantees.specs.6.k",
+      "default": "One record per visit",
+      "type": "text",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 35
+    },
+    {
+      "key": "platform.architecture.guarantees.specs.6.v",
+      "default": "Check-in, brief, consultation, prescription, dispensing and billing attach to the same visit rather than to six systems.",
+      "type": "rich",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 35
+    },
+    {
+      "key": "platform.architecture.questions.items.1.code",
+      "default": "Q",
+      "type": "text",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 39
+    },
+    {
+      "key": "platform.architecture.questions.items.1.k",
+      "default": "Is our data shared with other hospitals?",
+      "type": "text",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 39
+    },
+    {
+      "key": "platform.architecture.questions.items.1.v",
+      "default": "No. Operational data is scoped to your tenant. Nothing about your hospital is visible from another hospital's environment.",
+      "type": "rich",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 39
+    },
+    {
+      "key": "platform.architecture.questions.items.2.code",
+      "default": "Q",
+      "type": "text",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 40
+    },
+    {
+      "key": "platform.architecture.questions.items.2.k",
+      "default": "Do we get the same setup as everyone else?",
+      "type": "text",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 40
+    },
+    {
+      "key": "platform.architecture.questions.items.2.v",
+      "default": "No. Modules, roles and workflows are configured per hospital. The platform underneath is shared; the environment on top is not.",
+      "type": "rich",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 40
+    },
+    {
+      "key": "platform.architecture.questions.items.3.code",
+      "default": "Q",
+      "type": "text",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 41
+    },
+    {
+      "key": "platform.architecture.questions.items.3.k",
+      "default": "Who can see a patient's history?",
+      "type": "text",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 41
+    },
+    {
+      "key": "platform.architecture.questions.items.3.v",
+      "default": "The hospital the patient has shared with, through the visit they opened by scanning. Sharing is per hospital, by the patient's action.",
+      "type": "rich",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 41
+    },
+    {
+      "key": "platform.architecture.questions.items.4.code",
+      "default": "Q",
+      "type": "text",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 42
+    },
+    {
+      "key": "platform.architecture.questions.items.4.k",
+      "default": "Can we keep our existing systems?",
+      "type": "text",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 42
+    },
+    {
+      "key": "platform.architecture.questions.items.4.v",
+      "default": "That is part of the onboarding conversation. We map what you already run before deciding what ApneDoctors should replace or sit alongside.",
+      "type": "rich",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 42
+    },
+    {
+      "key": "platform.architecture.hero.eyebrow",
+      "default": "PLATFORM · ARCHITECTURE",
+      "type": "text",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 48
+    },
+    {
+      "key": "platform.architecture.hero.title",
+      "default": "Shared infrastructure.",
+      "type": "text",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 49
+    },
+    {
+      "key": "platform.architecture.hero.drop",
+      "default": "Isolated environments.",
+      "type": "text",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 50
+    },
+    {
+      "key": "platform.architecture.hero.lead",
+      "default": "ApneDoctors serves many hospitals from one platform without any hospital inheriting another's setup — or seeing a row of their data. This page explains how that is arranged, without turning into engineering documentation.",
+      "type": "rich",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 51
+    },
+    {
+      "key": "platform.architecture.hero.cta_primary",
+      "default": "Talk to us",
+      "type": "text",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 57
+    },
+    {
+      "key": "platform.architecture.hero.cta_secondary",
+      "default": "Security overview",
+      "type": "text",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 58
+    },
+    {
+      "key": "platform.architecture.guarantees.eyebrow",
+      "default": "GUARANTEES",
+      "type": "text",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 109
+    },
+    {
+      "key": "platform.architecture.guarantees.title",
+      "default": "What the model",
+      "type": "text",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 110
+    },
+    {
+      "key": "platform.architecture.guarantees.drop",
+      "default": "commits to.",
+      "type": "text",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 111
+    },
+    {
+      "key": "platform.architecture.questions.eyebrow",
+      "default": "PROCUREMENT ASKS THESE",
+      "type": "text",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 125
+    },
+    {
+      "key": "platform.architecture.questions.title",
+      "default": "Straight answers,",
+      "type": "text",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 126
+    },
+    {
+      "key": "platform.architecture.questions.drop",
+      "default": "before you ask twice.",
+      "type": "text",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 127
+    },
+    {
+      "key": "platform.architecture.questions.note",
+      "default": "Nothing on this page is a compliance attestation. If a certification matters to your procurement, ask us directly and we will tell you exactly where we stand.",
+      "type": "rich",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 135
+    },
+    {
+      "key": "platform.architecture.cta.eyebrow",
+      "default": "ENTERPRISE",
+      "type": "text",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 147
+    },
+    {
+      "key": "platform.architecture.cta.title",
+      "default": "Bring your architecture",
+      "type": "text",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 148
+    },
+    {
+      "key": "platform.architecture.cta.drop",
+      "default": "team to the call.",
+      "type": "text",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 149
+    },
+    {
+      "key": "platform.architecture.cta.lead",
+      "default": "We would rather answer the hard questions early than discover them during implementation.",
+      "type": "rich",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 150
+    },
+    {
+      "key": "platform.architecture.cta.cta_primary",
+      "default": "Talk to ApneDoctors",
+      "type": "text",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 156
+    },
+    {
+      "key": "platform.architecture.cta.cta_secondary",
+      "default": "Security",
+      "type": "text",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 157
+    },
+    {
+      "key": "platform.doctor_console.console.items.1.code",
+      "default": "CONSOLE",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "platform.doctor_console.console.items.1.k",
+      "default": "Patient queue",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "platform.doctor_console.console.items.1.v",
+      "default": "Built from check-in order, not a list someone retypes. Who is now, who is next, who is waiting.",
+      "type": "rich",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "platform.doctor_console.console.items.2.code",
+      "default": "CONSOLE",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "platform.doctor_console.console.items.2.k",
+      "default": "Pre-consultation brief",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "platform.doctor_console.console.items.2.v",
+      "default": "Chief complaint, duration, severity and relevant history, assembled from the patient's own intake.",
+      "type": "rich",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "platform.doctor_console.console.items.3.code",
+      "default": "CONSOLE",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "platform.doctor_console.console.items.3.k",
+      "default": "Clinical history",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "platform.doctor_console.console.items.3.v",
+      "default": "Previous visits, diagnoses and prescriptions across the hospitals a patient has shared with.",
+      "type": "rich",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "platform.doctor_console.console.items.4.code",
+      "default": "CONSOLE",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 26
+    },
+    {
+      "key": "platform.doctor_console.console.items.4.k",
+      "default": "Allergy flags",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 26
+    },
+    {
+      "key": "platform.doctor_console.console.items.4.v",
+      "default": "Known allergies surface on the patient header and suppress the affected drug class while prescribing.",
+      "type": "rich",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 26
+    },
+    {
+      "key": "platform.doctor_console.console.items.5.code",
+      "default": "CONSOLE",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 27
+    },
+    {
+      "key": "platform.doctor_console.console.items.5.k",
+      "default": "Consultation",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 27
+    },
+    {
+      "key": "platform.doctor_console.console.items.5.v",
+      "default": "In-person or video, with notes and assessment recorded against the visit as it happens.",
+      "type": "rich",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 27
+    },
+    {
+      "key": "platform.doctor_console.console.items.6.code",
+      "default": "CONSOLE",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 28
+    },
+    {
+      "key": "platform.doctor_console.console.items.6.k",
+      "default": "Prescribing",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 28
+    },
+    {
+      "key": "platform.doctor_console.console.items.6.v",
+      "default": "Signed once and released to the patient and the counter at the same moment.",
+      "type": "rich",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 28
+    },
+    {
+      "key": "platform.doctor_console.console.items.7.code",
+      "default": "CONSOLE",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 29
+    },
+    {
+      "key": "platform.doctor_console.console.items.7.k",
+      "default": "Follow-up",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 29
+    },
+    {
+      "key": "platform.doctor_console.console.items.7.v",
+      "default": "Schedule the next visit from inside the consultation that decided it was needed.",
+      "type": "rich",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 29
+    },
+    {
+      "key": "platform.doctor_console.console.items.8.code",
+      "default": "CONSOLE",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 30
+    },
+    {
+      "key": "platform.doctor_console.console.items.8.k",
+      "default": "Availability",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 30
+    },
+    {
+      "key": "platform.doctor_console.console.items.8.v",
+      "default": "Your own hours, rooms and consultation types, so the queue never books what you cannot see.",
+      "type": "rich",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 30
+    },
+    {
+      "key": "platform.doctor_console.before.steps.1.k",
+      "default": "The patient checks in",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 34
+    },
+    {
+      "key": "platform.doctor_console.before.steps.1.v",
+      "default": "A QR scan at the hospital establishes the visit and puts the patient in your queue.",
+      "type": "rich",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 34
+    },
+    {
+      "key": "platform.doctor_console.before.steps.2.k",
+      "default": "Intake runs while they wait",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 35
+    },
+    {
+      "key": "platform.doctor_console.before.steps.2.v",
+      "default": "AI pre-screening asks structured questions in plain language and builds a brief.",
+      "type": "rich",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 35
+    },
+    {
+      "key": "platform.doctor_console.before.steps.3.k",
+      "default": "The brief reaches you",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 36
+    },
+    {
+      "key": "platform.doctor_console.before.steps.3.v",
+      "default": "It is attached to the patient before they sit down, alongside their history and vitals.",
+      "type": "rich",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 36
+    },
+    {
+      "key": "platform.doctor_console.before.steps.4.k",
+      "default": "You open a prepared patient",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 37
+    },
+    {
+      "key": "platform.doctor_console.before.steps.4.v",
+      "default": "The first four minutes of a consultation are already answered. What is left is clinical judgement.",
+      "type": "rich",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 37
+    },
+    {
+      "key": "platform.doctor_console.hero.eyebrow",
+      "default": "APNEDOC · DOCTORS",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 43
+    },
+    {
+      "key": "platform.doctor_console.hero.title",
+      "default": "Your patients",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 44
+    },
+    {
+      "key": "platform.doctor_console.hero.drop",
+      "default": "are ready.",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 45
+    },
+    {
+      "key": "platform.doctor_console.hero.lead",
+      "default": "ApneDoc is the clinical workstation. The queue is built from who actually walked in, the brief is written before they reach the room, and the prescription you sign is the one the counter fills.",
+      "type": "rich",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 46
+    },
+    {
+      "key": "platform.doctor_console.hero.cta_primary",
+      "default": "Join ApneDoctors",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 52
+    },
+    {
+      "key": "platform.doctor_console.hero.cta_secondary",
+      "default": "How pre-screening works",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 53
+    },
+    {
+      "key": "platform.doctor_console.before.eyebrow",
+      "default": "BEFORE YOU OPEN THE ROOM",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 64
+    },
+    {
+      "key": "platform.doctor_console.before.title",
+      "default": "Four things happen",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 65
+    },
+    {
+      "key": "platform.doctor_console.before.drop",
+      "default": "without you.",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 66
+    },
+    {
+      "key": "platform.doctor_console.before.lead",
+      "default": "The work a clinician should not be doing is done before the consultation starts — and none of it replaces the consultation.",
+      "type": "rich",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 68
+    },
+    {
+      "key": "platform.doctor_console.console.eyebrow",
+      "default": "IN THE CONSOLE",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 86
+    },
+    {
+      "key": "platform.doctor_console.console.title",
+      "default": "What the workstation",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 87
+    },
+    {
+      "key": "platform.doctor_console.console.drop",
+      "default": "actually holds.",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 88
+    },
+    {
+      "key": "platform.doctor_console.console.note",
+      "default": "ApneDoctors AI prepares context. Diagnosis, prescribing and every clinical decision remain the clinician’s, and the brief is presented as intake — never as an assessment.",
+      "type": "rich",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 96
+    },
+    {
+      "key": "platform.doctor_console.inflow.before",
+      "default": "PRE-SCREENING",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 109
+    },
+    {
+      "key": "platform.doctor_console.inflow.here",
+      "default": "CONSULTATION · PRESCRIPTION",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 110
+    },
+    {
+      "key": "platform.doctor_console.inflow.after",
+      "default": "DISPENSING",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 111
+    },
+    {
+      "key": "platform.doctor_console.cta.eyebrow",
+      "default": "FOR DOCTORS",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 118
+    },
+    {
+      "key": "platform.doctor_console.cta.title",
+      "default": "Start with the",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 119
+    },
+    {
+      "key": "platform.doctor_console.cta.drop",
+      "default": "full picture.",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 120
+    },
+    {
+      "key": "platform.doctor_console.cta.lead",
+      "default": "Practise inside a hospital already on ApneDoctors, or tell us where you practise and we will take it from there.",
+      "type": "rich",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 121
+    },
+    {
+      "key": "platform.doctor_console.cta.cta_primary",
+      "default": "Join ApneDoctors",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 127
+    },
+    {
+      "key": "platform.doctor_console.cta.cta_secondary",
+      "default": "For doctors",
+      "type": "text",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 128
+    },
+    {
+      "key": "platform.hq.inside.items.1.code",
+      "default": "HQ",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 22
+    },
+    {
+      "key": "platform.hq.inside.items.1.k",
+      "default": "Hospital network",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 22
+    },
+    {
+      "key": "platform.hq.inside.items.1.v",
+      "default": "Every tenant, its code, its enabled modules and its current state, in one list.",
+      "type": "rich",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 22
+    },
+    {
+      "key": "platform.hq.inside.items.2.code",
+      "default": "HQ",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "platform.hq.inside.items.2.k",
+      "default": "Provisioning",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "platform.hq.inside.items.2.v",
+      "default": "Requirements captured, modules selected, environment created, roles set, credentials issued.",
+      "type": "rich",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "platform.hq.inside.items.3.code",
+      "default": "HQ",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "platform.hq.inside.items.3.k",
+      "default": "Organisations",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "platform.hq.inside.items.3.v",
+      "default": "Hospital groups and their administrators, and which environments each one owns.",
+      "type": "rich",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "platform.hq.inside.items.4.code",
+      "default": "HQ",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "platform.hq.inside.items.4.k",
+      "default": "Subscriptions",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "platform.hq.inside.items.4.v",
+      "default": "What a hospital is running, and what that entitles its environment to.",
+      "type": "rich",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "platform.hq.inside.items.5.code",
+      "default": "HQ",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 26
+    },
+    {
+      "key": "platform.hq.inside.items.5.k",
+      "default": "Platform health",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 26
+    },
+    {
+      "key": "platform.hq.inside.items.5.v",
+      "default": "Availability, incidents and the operational state of the infrastructure underneath every tenant.",
+      "type": "rich",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 26
+    },
+    {
+      "key": "platform.hq.inside.items.6.code",
+      "default": "HQ",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 27
+    },
+    {
+      "key": "platform.hq.inside.items.6.k",
+      "default": "Security",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 27
+    },
+    {
+      "key": "platform.hq.inside.items.6.v",
+      "default": "Internal access grants, scoped and time-bound, with the reason recorded.",
+      "type": "rich",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 27
+    },
+    {
+      "key": "platform.hq.inside.items.7.code",
+      "default": "HQ",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 28
+    },
+    {
+      "key": "platform.hq.inside.items.7.k",
+      "default": "Audit log",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 28
+    },
+    {
+      "key": "platform.hq.inside.items.7.v",
+      "default": "Administrative actions with who performed them and when, so a question about a change has an answer.",
+      "type": "rich",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 28
+    },
+    {
+      "key": "platform.hq.inside.items.8.code",
+      "default": "HQ",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 29
+    },
+    {
+      "key": "platform.hq.inside.items.8.k",
+      "default": "Support",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 29
+    },
+    {
+      "key": "platform.hq.inside.items.8.v",
+      "default": "Requests raised from a hospital's environment, attached to the tenant they came from.",
+      "type": "rich",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 29
+    },
+    {
+      "key": "platform.hq.provisioning.steps.1.k",
+      "default": "Requirements captured",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 33
+    },
+    {
+      "key": "platform.hq.provisioning.steps.1.v",
+      "default": "Departments, roles, volumes, the systems already in use and what the hospital actually needs to run.",
+      "type": "rich",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 33
+    },
+    {
+      "key": "platform.hq.provisioning.steps.2.k",
+      "default": "Modules selected",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 34
+    },
+    {
+      "key": "platform.hq.provisioning.steps.2.v",
+      "default": "Only the modules that match. A single-speciality clinic does not get a theatre schedule it will never open.",
+      "type": "rich",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 34
+    },
+    {
+      "key": "platform.hq.provisioning.steps.3.k",
+      "default": "Tenant created",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 35
+    },
+    {
+      "key": "platform.hq.provisioning.steps.3.v",
+      "default": "A hospital identity and code, and an environment that holds nothing but this hospital's data.",
+      "type": "rich",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 35
+    },
+    {
+      "key": "platform.hq.provisioning.steps.4.k",
+      "default": "Roles and permissions",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 36
+    },
+    {
+      "key": "platform.hq.provisioning.steps.4.v",
+      "default": "Owner, admin, reception, doctor, pharmacy and billing, mapped to the people who will actually hold them.",
+      "type": "rich",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 36
+    },
+    {
+      "key": "platform.hq.provisioning.steps.5.k",
+      "default": "Credentials issued",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 37
+    },
+    {
+      "key": "platform.hq.provisioning.steps.5.v",
+      "default": "Access handed to the hospital's own administrators. From here the environment is theirs to run.",
+      "type": "rich",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 37
+    },
+    {
+      "key": "platform.hq.provisioning.steps.6.k",
+      "default": "Go live",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 38
+    },
+    {
+      "key": "platform.hq.provisioning.steps.6.v",
+      "default": "The QR code goes up at reception and the first patient scan opens the first visit.",
+      "type": "rich",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 38
+    },
+    {
+      "key": "platform.hq.hero.eyebrow",
+      "default": "APNEDOCTORS HQ · INTERNAL",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 46
+    },
+    {
+      "key": "platform.hq.hero.title",
+      "default": "The control plane.",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 47
+    },
+    {
+      "key": "platform.hq.hero.drop",
+      "default": "Ours, not yours.",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 48
+    },
+    {
+      "key": "platform.hq.hero.lead",
+      "default": "HQ is the surface a hospital never signs into. It is where a hospital becomes a tenant, and how we keep the network healthy afterwards — and it is deliberately separate from the environment a hospital operates.",
+      "type": "rich",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 49
+    },
+    {
+      "key": "platform.hq.hero.cta_primary",
+      "default": "Talk to us",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 55
+    },
+    {
+      "key": "platform.hq.hero.cta_secondary",
+      "default": "How isolation works",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 56
+    },
+    {
+      "key": "platform.hq.provisioning.eyebrow",
+      "default": "PROVISIONING",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 67
+    },
+    {
+      "key": "platform.hq.provisioning.title",
+      "default": "How a hospital",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 68
+    },
+    {
+      "key": "platform.hq.provisioning.drop",
+      "default": "becomes a tenant.",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 69
+    },
+    {
+      "key": "platform.hq.provisioning.lead",
+      "default": "Nothing is self-serve here, deliberately. A healthcare environment is configured against how a building actually runs, then handed over.",
+      "type": "rich",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 71
+    },
+    {
+      "key": "platform.hq.inside.eyebrow",
+      "default": "INSIDE HQ",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 89
+    },
+    {
+      "key": "platform.hq.inside.title",
+      "default": "What we operate",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 90
+    },
+    {
+      "key": "platform.hq.inside.drop",
+      "default": "from here.",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 91
+    },
+    {
+      "key": "platform.hq.inside.note",
+      "default": "Internal access to a hospital’s environment is scoped, recorded and granted for a stated reason rather than held permanently. HQ is an operations surface, not a window onto clinical records.",
+      "type": "rich",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 99
+    },
+    {
+      "key": "platform.hq.cta.eyebrow",
+      "default": "FOR HOSPITALS",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 111
+    },
+    {
+      "key": "platform.hq.cta.title",
+      "default": "Your environment",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 112
+    },
+    {
+      "key": "platform.hq.cta.drop",
+      "default": "is configured, not bought.",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 113
+    },
+    {
+      "key": "platform.hq.cta.lead",
+      "default": "Tell us how your hospital runs and we will provision what matches it.",
+      "type": "rich",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 114
+    },
+    {
+      "key": "platform.hq.cta.cta_primary",
+      "default": "Talk to ApneDoctors",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 120
+    },
+    {
+      "key": "platform.hq.cta.cta_secondary",
+      "default": "Onboarding",
+      "type": "text",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 121
+    },
+    {
+      "key": "platform.os.modules.items.1.code",
+      "default": "MODULE",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "platform.os.modules.items.1.k",
+      "default": "Reception",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "platform.os.modules.items.1.v",
+      "default": "Check-in, walk-ins, appointment desk and the live floor view.",
+      "type": "rich",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "platform.os.modules.items.2.code",
+      "default": "MODULE",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "platform.os.modules.items.2.k",
+      "default": "Queue",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "platform.os.modules.items.2.v",
+      "default": "Position, wait estimates and routing across departments and rooms.",
+      "type": "rich",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "platform.os.modules.items.3.code",
+      "default": "MODULE",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "platform.os.modules.items.3.k",
+      "default": "Doctors",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "platform.os.modules.items.3.v",
+      "default": "Rosters, availability, room assignment and consultation history.",
+      "type": "rich",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "platform.os.modules.items.4.code",
+      "default": "MODULE",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 26
+    },
+    {
+      "key": "platform.os.modules.items.4.k",
+      "default": "ApneMeds",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 26
+    },
+    {
+      "key": "platform.os.modules.items.4.v",
+      "default": "The in-house pharmacy counter, fed directly by signed prescriptions.",
+      "type": "rich",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 26
+    },
+    {
+      "key": "platform.os.modules.items.5.code",
+      "default": "MODULE",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 27
+    },
+    {
+      "key": "platform.os.modules.items.5.k",
+      "default": "Billing",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 27
+    },
+    {
+      "key": "platform.os.modules.items.5.v",
+      "default": "Charges assembled from the visit itself — consultation, dispensing, procedures.",
+      "type": "rich",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 27
+    },
+    {
+      "key": "platform.os.modules.items.6.code",
+      "default": "MODULE",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 28
+    },
+    {
+      "key": "platform.os.modules.items.6.k",
+      "default": "Wards & theatre",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 28
+    },
+    {
+      "key": "platform.os.modules.items.6.v",
+      "default": "Admissions, bed state and scheduled procedures for hospitals that run them.",
+      "type": "rich",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 28
+    },
+    {
+      "key": "platform.os.modules.items.7.code",
+      "default": "MODULE",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 29
+    },
+    {
+      "key": "platform.os.modules.items.7.k",
+      "default": "Analytics",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 29
+    },
+    {
+      "key": "platform.os.modules.items.7.v",
+      "default": "Flow, utilisation and revenue read from live operations, not a monthly export.",
+      "type": "rich",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 29
+    },
+    {
+      "key": "platform.os.modules.items.8.code",
+      "default": "MODULE",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 30
+    },
+    {
+      "key": "platform.os.modules.items.8.k",
+      "default": "Configuration",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 30
+    },
+    {
+      "key": "platform.os.modules.items.8.v",
+      "default": "Departments, roles, users and which modules this hospital runs at all.",
+      "type": "rich",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 30
+    },
+    {
+      "key": "platform.os.shape.specs.1.k",
+      "default": "Deployment",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 34
+    },
+    {
+      "key": "platform.os.shape.specs.1.v",
+      "default": "A provisioned tenant with its own hospital identity, code and environment. No shared operational data with any other hospital.",
+      "type": "rich",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 34
+    },
+    {
+      "key": "platform.os.shape.specs.2.k",
+      "default": "Roles",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 35
+    },
+    {
+      "key": "platform.os.shape.specs.2.v",
+      "default": "Owner, admin, reception, doctor, pharmacy and billing — granted per tenant, with the surface each role needs and nothing beyond it.",
+      "type": "rich",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 35
+    },
+    {
+      "key": "platform.os.shape.specs.3.k",
+      "default": "Configuration",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 36
+    },
+    {
+      "key": "platform.os.shape.specs.3.v",
+      "default": "Modules are enabled per hospital. A single-speciality clinic and a multi-speciality hospital do not run the same setup.",
+      "type": "rich",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 36
+    },
+    {
+      "key": "platform.os.shape.specs.4.k",
+      "default": "Devices",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 37
+    },
+    {
+      "key": "platform.os.shape.specs.4.v",
+      "default": "Desktop-first for the command bridge and counters; reception displays and kiosks run the check-in surface.",
+      "type": "rich",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 37
+    },
+    {
+      "key": "platform.os.shape.specs.5.k",
+      "default": "Data",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 38
+    },
+    {
+      "key": "platform.os.shape.specs.5.v",
+      "default": "Operational records belong to the hospital tenant. Patient health identity remains the patient's, shared into a visit by the QR scan.",
+      "type": "rich",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 38
+    },
+    {
+      "key": "platform.os.hero.eyebrow",
+      "default": "APNEDOCTORS OS · HOSPITALS",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 44
+    },
+    {
+      "key": "platform.os.hero.title",
+      "default": "The hospital,",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 45
+    },
+    {
+      "key": "platform.os.hero.drop",
+      "default": "running as one system.",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 46
+    },
+    {
+      "key": "platform.os.hero.lead",
+      "default": "Reception, doctors, pharmacy, billing and administration usually run as separate software with a person in between. ApneDoctors OS is one environment where the patient who checked in at the door is the same record the doctor opens, the counter dispenses against, and finance bills.",
+      "type": "rich",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 47
+    },
+    {
+      "key": "platform.os.hero.cta_primary",
+      "default": "Bring your hospital on",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 53
+    },
+    {
+      "key": "platform.os.hero.cta_secondary",
+      "default": "How onboarding works",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 54
+    },
+    {
+      "key": "platform.os.modules.eyebrow",
+      "default": "MODULES",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 64
+    },
+    {
+      "key": "platform.os.modules.title",
+      "default": "Only what",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 65
+    },
+    {
+      "key": "platform.os.modules.drop",
+      "default": "your floor runs.",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 66
+    },
+    {
+      "key": "platform.os.modules.lead",
+      "default": "A hospital tells us what it needs and we provision that. Nothing here is forced on an environment that has no use for it.",
+      "type": "rich",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 68
+    },
+    {
+      "key": "platform.os.shape.eyebrow",
+      "default": "THE SHAPE OF IT",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 86
+    },
+    {
+      "key": "platform.os.shape.title",
+      "default": "How it is",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 87
+    },
+    {
+      "key": "platform.os.shape.drop",
+      "default": "delivered.",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 88
+    },
+    {
+      "key": "platform.os.shape.note",
+      "default": "Figures shown on any ApneDoctors OS screen in these pages are illustrative interface values, not the operating results of a real hospital.",
+      "type": "rich",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 95
+    },
+    {
+      "key": "platform.os.inflow.before",
+      "default": "CHECK-IN",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 110
+    },
+    {
+      "key": "platform.os.inflow.here",
+      "default": "HOSPITAL OPERATIONS",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 111
+    },
+    {
+      "key": "platform.os.inflow.after",
+      "default": "CONSULTATION",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 112
+    },
+    {
+      "key": "platform.os.cta.eyebrow",
+      "default": "FOR HOSPITALS",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 119
+    },
+    {
+      "key": "platform.os.cta.title",
+      "default": "See it against",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 120
+    },
+    {
+      "key": "platform.os.cta.drop",
+      "default": "your own workflow.",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 121
+    },
+    {
+      "key": "platform.os.cta.lead",
+      "default": "We will walk your departments, your roles and the systems you already run, then show you the environment that fits them.",
+      "type": "rich",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 122
+    },
+    {
+      "key": "platform.os.cta.cta_primary",
+      "default": "Talk to ApneDoctors",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 128
+    },
+    {
+      "key": "platform.os.cta.cta_secondary",
+      "default": "Multi-tenant model",
+      "type": "text",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 129
+    },
+    {
+      "key": "platform.patient_app.app.items.1.code",
+      "default": "APP",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "platform.patient_app.app.items.1.k",
+      "default": "Health identity",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "platform.patient_app.app.items.1.v",
+      "default": "Name, age, blood group, allergies and history, held once and kept by the patient.",
+      "type": "rich",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "platform.patient_app.app.items.2.code",
+      "default": "APP",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "platform.patient_app.app.items.2.k",
+      "default": "Find a doctor",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "platform.patient_app.app.items.2.v",
+      "default": "By speciality, hospital and availability, across the hospitals on the network.",
+      "type": "rich",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "platform.patient_app.app.items.3.code",
+      "default": "APP",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "platform.patient_app.app.items.3.k",
+      "default": "Book or walk in",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "platform.patient_app.app.items.3.v",
+      "default": "Reserve a slot ahead, or scan the hospital code on arrival and join the queue.",
+      "type": "rich",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "platform.patient_app.app.items.4.code",
+      "default": "APP",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 26
+    },
+    {
+      "key": "platform.patient_app.app.items.4.k",
+      "default": "QR check-in",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 26
+    },
+    {
+      "key": "platform.patient_app.app.items.4.v",
+      "default": "One scan tells the system which hospital this visit belongs to and opens the visit.",
+      "type": "rich",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 26
+    },
+    {
+      "key": "platform.patient_app.app.items.5.code",
+      "default": "APP",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 27
+    },
+    {
+      "key": "platform.patient_app.app.items.5.k",
+      "default": "AI pre-screening",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 27
+    },
+    {
+      "key": "platform.patient_app.app.items.5.v",
+      "default": "Answer in your own words while you wait; the doctor receives a structured brief.",
+      "type": "rich",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 27
+    },
+    {
+      "key": "platform.patient_app.app.items.6.code",
+      "default": "APP",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 28
+    },
+    {
+      "key": "platform.patient_app.app.items.6.k",
+      "default": "Live queue",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 28
+    },
+    {
+      "key": "platform.patient_app.app.items.6.v",
+      "default": "How many are ahead, how long it should take, and what has already happened.",
+      "type": "rich",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 28
+    },
+    {
+      "key": "platform.patient_app.app.items.7.code",
+      "default": "APP",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 29
+    },
+    {
+      "key": "platform.patient_app.app.items.7.k",
+      "default": "Consultation",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 29
+    },
+    {
+      "key": "platform.patient_app.app.items.7.v",
+      "default": "In person or by video, with the doctor already holding your context.",
+      "type": "rich",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 29
+    },
+    {
+      "key": "platform.patient_app.app.items.8.code",
+      "default": "APP",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 30
+    },
+    {
+      "key": "platform.patient_app.app.items.8.k",
+      "default": "Prescriptions",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 30
+    },
+    {
+      "key": "platform.patient_app.app.items.8.v",
+      "default": "Delivered the moment the doctor signs, and sent to the counter at the same time.",
+      "type": "rich",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 30
+    },
+    {
+      "key": "platform.patient_app.app.items.9.code",
+      "default": "APP",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 31
+    },
+    {
+      "key": "platform.patient_app.app.items.9.k",
+      "default": "Health records",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 31
+    },
+    {
+      "key": "platform.patient_app.app.items.9.v",
+      "default": "Consultations, prescriptions, diagnoses and documents, in one timeline you own.",
+      "type": "rich",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 31
+    },
+    {
+      "key": "platform.patient_app.onboarding.steps.1.k",
+      "default": "Enter your mobile number",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 35
+    },
+    {
+      "key": "platform.patient_app.onboarding.steps.1.v",
+      "default": "The only thing needed to begin. No forms, no account creation, no email verification loop.",
+      "type": "rich",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 35
+    },
+    {
+      "key": "platform.patient_app.onboarding.steps.2.k",
+      "default": "Verify with a one-time code",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 36
+    },
+    {
+      "key": "platform.patient_app.onboarding.steps.2.v",
+      "default": "Six digits, auto-detected from the SMS. That is the whole sign-in for a patient, every time.",
+      "type": "rich",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 36
+    },
+    {
+      "key": "platform.patient_app.onboarding.steps.3.k",
+      "default": "Complete your clinical profile",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 37
+    },
+    {
+      "key": "platform.patient_app.onboarding.steps.3.v",
+      "default": "Name, age, gender, blood group and known allergies. It stays private until you choose to share it.",
+      "type": "rich",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 37
+    },
+    {
+      "key": "platform.patient_app.onboarding.steps.4.k",
+      "default": "Scan a hospital when you arrive",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 38
+    },
+    {
+      "key": "platform.patient_app.onboarding.steps.4.v",
+      "default": "The scan is the moment your profile reaches a hospital — and only the hospital you scanned.",
+      "type": "rich",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 38
+    },
+    {
+      "key": "platform.patient_app.hero.eyebrow",
+      "default": "APNEDOCTORS · PATIENTS",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 44
+    },
+    {
+      "key": "platform.patient_app.hero.title",
+      "default": "Your health identity,",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 45
+    },
+    {
+      "key": "platform.patient_app.hero.drop",
+      "default": "carried by you.",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 46
+    },
+    {
+      "key": "platform.patient_app.hero.lead",
+      "default": "Healthcare is already complicated. The app is the calm part: one identity, one queue you can actually see, one record that follows you between hospitals instead of restarting at each front desk.",
+      "type": "rich",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 47
+    },
+    {
+      "key": "platform.patient_app.hero.cta_primary",
+      "default": "How it works",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 53
+    },
+    {
+      "key": "platform.patient_app.hero.cta_secondary",
+      "default": "Scan to check in",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 54
+    },
+    {
+      "key": "platform.patient_app.onboarding.eyebrow",
+      "default": "GETTING STARTED",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 63
+    },
+    {
+      "key": "platform.patient_app.onboarding.title",
+      "default": "Four steps,",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 64
+    },
+    {
+      "key": "platform.patient_app.onboarding.drop",
+      "default": "then never again.",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 65
+    },
+    {
+      "key": "platform.patient_app.onboarding.lead",
+      "default": "Patient onboarding is deliberately short. Everything after it is the same account, wherever you are treated.",
+      "type": "rich",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 67
+    },
+    {
+      "key": "platform.patient_app.app.eyebrow",
+      "default": "IN THE APP",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 87
+    },
+    {
+      "key": "platform.patient_app.app.title",
+      "default": "What you can",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 88
+    },
+    {
+      "key": "platform.patient_app.app.drop",
+      "default": "actually do.",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 89
+    },
+    {
+      "key": "platform.patient_app.app.note",
+      "default": "Your profile is not shared with a hospital until you scan its code. Visiting a second hospital means scanning a second code — your record travels with you rather than living inside one building.",
+      "type": "rich",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 97
+    },
+    {
+      "key": "platform.patient_app.inflow.before",
+      "default": "IDENTITY",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 110
+    },
+    {
+      "key": "platform.patient_app.inflow.here",
+      "default": "THE PATIENT APP",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 111
+    },
+    {
+      "key": "platform.patient_app.inflow.after",
+      "default": "CHECK-IN",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 112
+    },
+    {
+      "key": "platform.patient_app.cta.eyebrow",
+      "default": "FOR PATIENTS",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 119
+    },
+    {
+      "key": "platform.patient_app.cta.title",
+      "default": "Start your",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 120
+    },
+    {
+      "key": "platform.patient_app.cta.drop",
+      "default": "healthcare journey.",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 121
+    },
+    {
+      "key": "platform.patient_app.cta.lead",
+      "default": "Sign in with your mobile number and complete your clinical profile once.",
+      "type": "rich",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 122
+    },
+    {
+      "key": "platform.patient_app.cta.cta_primary",
+      "default": "Patient sign in",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 128
+    },
+    {
+      "key": "platform.patient_app.cta.cta_secondary",
+      "default": "How it works",
+      "type": "text",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 129
+    },
+    {
       "key": "global.nav.signin",
       "default": "Sign in",
       "type": "text",
@@ -3004,6 +6508,234 @@
       "line": 57
     },
     {
+      "key": "platform.surfaces",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 106
+    },
+    {
+      "key": "platform.sequence",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 156
+    },
+    {
+      "key": "platform.layers",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 195
+    },
+    {
+      "key": "platform.cta",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 216
+    },
+    {
+      "key": "platform.ai.demo",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 57
+    },
+    {
+      "key": "platform.ai.gathers",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 59
+    },
+    {
+      "key": "platform.ai.line",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 82
+    },
+    {
+      "key": "platform.ai.inflow",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 114
+    },
+    {
+      "key": "platform.ai.cta",
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "line": 124
+    },
+    {
+      "key": "platform.apnemeds.demo",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 56
+    },
+    {
+      "key": "platform.apnemeds.counter",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 58
+    },
+    {
+      "key": "platform.apnemeds.shape",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 73
+    },
+    {
+      "key": "platform.apnemeds.inflow",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 90
+    },
+    {
+      "key": "platform.apnemeds.cta",
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "line": 100
+    },
+    {
+      "key": "platform.architecture.stack",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 62
+    },
+    {
+      "key": "platform.architecture.demo",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 102
+    },
+    {
+      "key": "platform.architecture.guarantees",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 104
+    },
+    {
+      "key": "platform.architecture.questions",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 121
+    },
+    {
+      "key": "platform.architecture.cta",
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "line": 145
+    },
+    {
+      "key": "platform.doctor_console.demo",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 57
+    },
+    {
+      "key": "platform.doctor_console.before",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 59
+    },
+    {
+      "key": "platform.doctor_console.console",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 82
+    },
+    {
+      "key": "platform.doctor_console.inflow",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 106
+    },
+    {
+      "key": "platform.doctor_console.cta",
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "line": 116
+    },
+    {
+      "key": "platform.hq.demo",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 60
+    },
+    {
+      "key": "platform.hq.provisioning",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 62
+    },
+    {
+      "key": "platform.hq.inside",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 85
+    },
+    {
+      "key": "platform.hq.cta",
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "line": 109
+    },
+    {
+      "key": "platform.os.demo",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 58
+    },
+    {
+      "key": "platform.os.modules",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 60
+    },
+    {
+      "key": "platform.os.shape",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 81
+    },
+    {
+      "key": "platform.os.inflow",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 107
+    },
+    {
+      "key": "platform.os.cta",
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "line": 117
+    },
+    {
+      "key": "platform.patient_app.onboarding",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 58
+    },
+    {
+      "key": "platform.patient_app.demo",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 81
+    },
+    {
+      "key": "platform.patient_app.app",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 83
+    },
+    {
+      "key": "platform.patient_app.inflow",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 107
+    },
+    {
+      "key": "platform.patient_app.cta",
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "line": 117
+    },
+    {
       "key": "global.announcement",
       "route": "global",
       "file": "app/layout.tsx",
@@ -3017,6 +6749,12 @@
     }
   ],
   "collections": [
+    {
+      "name": "careSequence",
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "line": 16
+    },
     {
       "name": "careSequence",
       "route": "global",
@@ -3066,5 +6804,54 @@
       "line": 17
     }
   ],
-  "routes": []
+  "routes": [
+    {
+      "route": "/platform",
+      "file": "app/platform/page.tsx",
+      "title": "Platform",
+      "description": "One multi-tenant platform with five role-specific surfaces: ApneDoctors OS, ApneDoc, ApneMeds, the patient app and ApneDoctors HQ."
+    },
+    {
+      "route": "/platform/ai",
+      "file": "app/platform/ai/page.tsx",
+      "title": "AI pre-screening",
+      "description": "Structured intake in the patient's own words, turned into a clinical brief the doctor reads before the consultation begins."
+    },
+    {
+      "route": "/platform/apnemeds",
+      "file": "app/platform/apnemeds/page.tsx",
+      "title": "ApneMeds",
+      "description": "The pharmacy counter. Prescriptions arrive verified, stock is resolved before the patient arrives, and dispensing closes the visit."
+    },
+    {
+      "route": "/platform/architecture",
+      "file": "app/platform/architecture/page.tsx",
+      "title": "Architecture",
+      "description": "Shared infrastructure, isolated environments. How ApneDoctors serves many hospitals without mixing any of them."
+    },
+    {
+      "route": "/platform/doctor-console",
+      "file": "app/platform/doctor-console/page.tsx",
+      "title": "ApneDoc",
+      "description": "The clinical workstation. Patient queue, AI-prepared brief, history, consultation and prescribing in one surface."
+    },
+    {
+      "route": "/platform/hq",
+      "file": "app/platform/hq/page.tsx",
+      "title": "ApneDoctors HQ",
+      "description": "Our internal control plane. Where hospitals are provisioned, configured and operated — separate from every hospital's own environment."
+    },
+    {
+      "route": "/platform/os",
+      "file": "app/platform/os/page.tsx",
+      "title": "ApneDoctors OS",
+      "description": "The hospital operating system. Reception, doctors, pharmacy, billing and administration in one configurable, isolated environment."
+    },
+    {
+      "route": "/platform/patient-app",
+      "file": "app/platform/patient-app/page.tsx",
+      "title": "Patient app",
+      "description": "Health identity, hospital QR check-in, AI pre-screening, live queue, consultation, prescriptions and records — held by the patient."
+    }
+  ]
 }
