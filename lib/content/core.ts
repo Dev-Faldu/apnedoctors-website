@@ -50,5 +50,11 @@ export function makeAccessors(snap: Snapshot) {
       noindex: typeof v.noindex === "boolean" ? v.noindex : fallback.noindex,
     };
   }
-  return { c, section, collection, meta };
+  /* A typed setting (announcement bar, redirects, …). Anything that does not
+     validate against the schema — missing, malformed, wrong shape — falls back. */
+  function setting<T>(key: string, schema: ZodType<T>, fallback: T): T {
+    const p = schema.safeParse(snap.settings[key]);
+    return p.success ? p.data : fallback;
+  }
+  return { c, section, collection, meta, setting };
 }

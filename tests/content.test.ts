@@ -28,9 +28,15 @@ describe("accessors", () => {
   const snap = {
     content: { "home.hero.title": "Changed", "home.hero.on": false, "x.num": 4 },
     collections: { partners: [{ name: "A", logo: "/a.png" }], broken: [{ name: 1 }] },
-    settings: { "meta./": { title: "T", description: "D" } },
+    settings: {
+      "meta./": { title: "T", description: "D" },
+      announcement: { on: true, text: "Now live", href: "/platform" },
+      brokenAnnouncement: { on: "yes", text: 3 },
+    },
   };
-  const { c, section, collection, meta } = makeAccessors(snap);
+  const { c, section, collection, meta, setting } = makeAccessors(snap);
+  const Announcement = z.object({ on: z.boolean(), text: z.string(), href: z.string().optional() });
+  const annOff = { on: false, text: "", href: undefined };
   const Partner = z.array(z.object({ name: z.string(), logo: z.string() }));
 
   it("c returns the override when it is a string", () => expect(c("home.hero.title", "Default")).toBe("Changed"));
@@ -45,5 +51,11 @@ describe("accessors", () => {
   it("meta merges the override over the default", () => {
     expect(meta("/", { title: "t0", description: "d0" })).toEqual({ title: "T", description: "D" });
     expect(meta("/x", { title: "t0", description: "d0" })).toEqual({ title: "t0", description: "d0" });
+  });
+  it("setting returns the override when it validates", () =>
+    expect(setting("announcement", Announcement, annOff)).toEqual({ on: true, text: "Now live", href: "/platform" }));
+  it("setting returns the fallback when the value is invalid or absent", () => {
+    expect(setting("brokenAnnouncement", Announcement, annOff)).toEqual(annOff);
+    expect(setting("missing", Announcement, annOff)).toEqual(annOff);
   });
 });
