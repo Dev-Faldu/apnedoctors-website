@@ -44,7 +44,16 @@ export function makeAccessors(snap: Snapshot) {
      projects the result onto the shape Next reads: `noindex` becomes a
      `robots` block, `ogImage` feeds both the Open Graph and Twitter cards.
      Keys are only added when set, so a plain { title, description } page
-     stays a plain { title, description } object. */
+     stays a plain { title, description } object and inherits the root
+     layout's cards.
+
+     Next merges `openGraph` and `twitter` as whole objects across segments
+     (shallow merge), so a page that sets either one replaces the layout's
+     entirely. When `ogImage` is set we therefore emit complete cards that
+     mirror app/layout.tsx: the site name is read from the same
+     `global.seo.site_name` key the layout uses, and og:title is composed
+     here because the layout's `%s · SiteName` template only applies to
+     <title>, never to the literal og:title. */
   function meta(route: string, fallback: RouteMeta): RouteMetadata {
     const v = snap.settings[`meta.${route}`];
     const merged: RouteMeta = isRecord(v)
@@ -58,8 +67,24 @@ export function makeAccessors(snap: Snapshot) {
     const out: RouteMetadata = { title: merged.title, description: merged.description };
     if (merged.noindex) out.robots = { index: false, follow: false };
     if (merged.ogImage) {
-      out.openGraph = { images: [merged.ogImage] };
-      out.twitter = { images: [merged.ogImage] };
+      const siteNameOverride = snap.content["global.seo.site_name"];
+      const siteName = typeof siteNameOverride === "string" ? siteNameOverride : "ApneDoctors";
+      const fullTitle = `${merged.title} · ${siteName}`;
+      out.openGraph = {
+        type: "website",
+        siteName,
+        locale: "en_IN",
+        url: route,
+        title: fullTitle,
+        description: merged.description,
+        images: [{ url: merged.ogImage, width: 1200, height: 630, alt: fullTitle }],
+      };
+      out.twitter = {
+        card: "summary_large_image",
+        title: fullTitle,
+        description: merged.description,
+        images: [merged.ogImage],
+      };
     }
     return out;
   }

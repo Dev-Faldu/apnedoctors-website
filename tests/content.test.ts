@@ -58,9 +58,29 @@ describe("accessors", () => {
     expect(m.title).toBe("t0");
     expect(m.description).toBe("d0");
     expect(m.robots).toEqual({ index: false, follow: false });
-    expect(m.openGraph?.images).toEqual(["/og-x.png"]);
+    /* Next replaces openGraph/twitter wholesale, so the cards must be complete */
+    expect(m.openGraph?.siteName).toBe("ApneDoctors");
+    expect(m.openGraph?.title).toBe("t0 · ApneDoctors");
+    expect(m.openGraph?.description).toBe("d0");
+    expect(m.openGraph?.url).toBe("/y");
+    expect(m.openGraph?.images[0].url).toBe("/og-x.png");
+    expect(m.openGraph?.images[0].alt).toBe("t0 · ApneDoctors");
+    expect(m.twitter?.card).toBe("summary_large_image");
+    expect(m.twitter?.title).toBe("t0 · ApneDoctors");
     expect(m.twitter?.images).toEqual(["/og-x.png"]);
     expect(Object.keys(meta("/x", { title: "t0", description: "d0" }))).toEqual(["title", "description"]);
+  });
+  it("meta composes og:title with the layout's site-name override", () => {
+    const { meta: m2 } = makeAccessors({
+      content: { "global.seo.site_name": "Acme" },
+      collections: {},
+      settings: { "meta./z": { ogImage: "/z.png" } },
+    });
+    const m = m2("/z", { title: "t", description: "d" });
+    expect(m.openGraph?.siteName).toBe("Acme");
+    expect(m.openGraph?.title).toBe("t · Acme");
+    expect(m.twitter?.title).toBe("t · Acme");
+    expect(m.robots).toBeUndefined();
   });
   it("setting returns the override when it validates", () =>
     expect(setting("announcement", Announcement, annOff)).toEqual({ on: true, text: "Now live", href: "/platform" }));

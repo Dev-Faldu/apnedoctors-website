@@ -15,13 +15,28 @@ export type RouteMeta = {
 
 /* What meta() hands to a page's `export const metadata`: RouteMeta projected
    onto the fields Next actually reads. Structurally assignable to Next's
-   `Metadata` without importing it here. */
+   `Metadata` without importing it here. Next merges `openGraph`, `twitter`
+   and `robots` as whole objects (shallow merge across segments), so when a
+   page sets one it must be complete — hence the full card shapes below. */
 export type RouteMetadata = {
   title: string;
   description: string;
   robots?: { index: boolean; follow: boolean };
-  openGraph?: { images: string[] };
-  twitter?: { images: string[] };
+  openGraph?: {
+    type: "website";
+    siteName: string;
+    locale: string;
+    url: string;
+    title: string;
+    description: string;
+    images: { url: string; width: number; height: number; alt: string }[];
+  };
+  twitter?: {
+    card: "summary_large_image";
+    title: string;
+    description: string;
+    images: string[];
+  };
 };
 
 export type ManifestField = {
