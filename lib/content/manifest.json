@@ -2908,7 +2908,7 @@
     {
       "key": "access.doctor.foot_note",
       "default": "A CLINICIAN ACCOUNT EXISTS INSIDE A HOSPITAL TENANT. YOUR ADMINISTRATOR GRANTS IT.",
-      "type": "text",
+      "type": "rich",
       "route": "/access/doctor",
       "file": "app/access/doctor/page.tsx",
       "line": 51
@@ -3092,7 +3092,7 @@
     {
       "key": "access.hospital.foot_note",
       "default": "ACCESS IS SCOPED TO YOUR TENANT. NO HOSPITAL CAN REACH ANOTHER HOSPITAL'S ENVIRONMENT.",
-      "type": "text",
+      "type": "rich",
       "route": "/access/hospital",
       "file": "app/access/hospital/page.tsx",
       "line": 52
@@ -3260,7 +3260,7 @@
     {
       "key": "access.patient.foot_note",
       "default": "YOUR PROFILE IS SHARED WITH A HOSPITAL ONLY WHEN YOU SCAN ITS CODE.",
-      "type": "text",
+      "type": "rich",
       "route": "/access/patient",
       "file": "app/access/patient/page.tsx",
       "line": 46
@@ -3460,7 +3460,7 @@
     {
       "key": "access.pharmacy.foot_note",
       "default": "YOU SEE PRESCRIPTIONS FOR THE TENANT YOUR COUNTER SERVES, AND NOTHING BEYOND IT.",
-      "type": "text",
+      "type": "rich",
       "route": "/access/pharmacy",
       "file": "app/access/pharmacy/page.tsx",
       "line": 57
@@ -3512,6 +3512,1886 @@
       "route": "/access/pharmacy",
       "file": "app/access/pharmacy/page.tsx",
       "line": 62
+    },
+    {
+      "key": "company.about.beliefs.items.1.code",
+      "default": "01",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 21
+    },
+    {
+      "key": "company.about.beliefs.items.1.k",
+      "default": "The gaps are between the systems",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 21
+    },
+    {
+      "key": "company.about.beliefs.items.1.v",
+      "default": "Almost nothing in a hospital fails inside a department. It fails in the space between two of them, where information is re-entered by a person.",
+      "type": "rich",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 21
+    },
+    {
+      "key": "company.about.beliefs.items.2.code",
+      "default": "02",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 22
+    },
+    {
+      "key": "company.about.beliefs.items.2.k",
+      "default": "A patient owns their health identity",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 22
+    },
+    {
+      "key": "company.about.beliefs.items.2.v",
+      "default": "A record that restarts at every front desk is not a record. Ownership sits with the patient; hospitals receive what a visit requires.",
+      "type": "rich",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 22
+    },
+    {
+      "key": "company.about.beliefs.items.3.code",
+      "default": "03",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "company.about.beliefs.items.3.k",
+      "default": "Software should match the building",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "company.about.beliefs.items.3.v",
+      "default": "A single-speciality clinic and a multi-speciality hospital do not run the same way, and should not be handed the same environment.",
+      "type": "rich",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "company.about.beliefs.items.4.code",
+      "default": "04",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "company.about.beliefs.items.4.k",
+      "default": "AI belongs before the clinician, not instead of one",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "company.about.beliefs.items.4.v",
+      "default": "Preparation is where it earns its place. Diagnosis and treatment are not, and we will not market them as if they were.",
+      "type": "rich",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "company.about.beliefs.items.5.code",
+      "default": "05",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "company.about.beliefs.items.5.k",
+      "default": "Infrastructure is judged on the bad day",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "company.about.beliefs.items.5.v",
+      "default": "Anything can look good in a demo. What matters is the shift when the queue is long and two people called in sick.",
+      "type": "rich",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "company.about.story.steps.1.k",
+      "default": "The visit is one thing",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 29
+    },
+    {
+      "key": "company.about.story.steps.1.v",
+      "default": "To a patient, a hospital visit is a single continuous experience. To the software behind it, that visit is six unrelated events in five systems.",
+      "type": "rich",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 29
+    },
+    {
+      "key": "company.about.story.steps.2.k",
+      "default": "So the work falls on people",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 30
+    },
+    {
+      "key": "company.about.story.steps.2.v",
+      "default": "Reception retypes, the doctor re-asks, the counter reads handwriting and finance reconciles. Everyone is filling a gap software left.",
+      "type": "rich",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 30
+    },
+    {
+      "key": "company.about.story.steps.3.k",
+      "default": "We are building the layer underneath",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 31
+    },
+    {
+      "key": "company.about.story.steps.3.v",
+      "default": "One platform where check-in, the clinical brief, the consultation, the prescription, the dispensing and the bill all attach to the same visit.",
+      "type": "rich",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 31
+    },
+    {
+      "key": "company.about.story.steps.4.k",
+      "default": "Hospital by hospital",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 32
+    },
+    {
+      "key": "company.about.story.steps.4.v",
+      "default": "Each hospital is provisioned as its own environment. The network grows one configured tenant at a time, not by asking everyone to adopt one shape.",
+      "type": "rich",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 32
+    },
+    {
+      "key": "company.about.honesty.list.1",
+      "default": "Hospital logos we have not signed",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 36
+    },
+    {
+      "key": "company.about.honesty.list.2",
+      "default": "Testimonials nobody gave us",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 37
+    },
+    {
+      "key": "company.about.honesty.list.3",
+      "default": "Compliance badges we have not been awarded",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 38
+    },
+    {
+      "key": "company.about.honesty.list.4",
+      "default": "Patient or revenue figures presented as ours",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 39
+    },
+    {
+      "key": "company.about.honesty.list.5",
+      "default": "Claims that our AI diagnoses or treats",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 40
+    },
+    {
+      "key": "company.about.hero.eyebrow",
+      "default": "COMPANY",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 46
+    },
+    {
+      "key": "company.about.hero.title",
+      "default": "Healthcare is fragmented.",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 47
+    },
+    {
+      "key": "company.about.hero.drop",
+      "default": "We are building the layer that connects it.",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 48
+    },
+    {
+      "key": "company.about.hero.lead",
+      "default": "ApneDoctors is a healthcare technology company building the operating layer beneath Indian healthcare: patients, doctors, hospitals and pharmacies working from one platform rather than five disconnected ones.",
+      "type": "rich",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 49
+    },
+    {
+      "key": "company.about.hero.cta_primary",
+      "default": "Talk to us",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 54
+    },
+    {
+      "key": "company.about.story.eyebrow",
+      "default": "THE PROBLEM",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 62
+    },
+    {
+      "key": "company.about.story.title",
+      "default": "Why this company",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 63
+    },
+    {
+      "key": "company.about.story.drop",
+      "default": "exists.",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 64
+    },
+    {
+      "key": "company.about.mission.label",
+      "default": "OUR MISSION",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 78
+    },
+    {
+      "key": "company.about.mission.title",
+      "default": "Make healthcare more connected, more intelligent and operationally seamless —",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 80
+    },
+    {
+      "key": "company.about.mission.drop",
+      "default": "without turning a patient’s health identity into a commodity.",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 82
+    },
+    {
+      "key": "company.about.beliefs.eyebrow",
+      "default": "WHAT WE HOLD TO",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 94
+    },
+    {
+      "key": "company.about.beliefs.title",
+      "default": "Five things we",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 95
+    },
+    {
+      "key": "company.about.beliefs.drop",
+      "default": "have decided.",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 96
+    },
+    {
+      "key": "company.about.honesty.eyebrow",
+      "default": "HOW WE TALK ABOUT OURSELVES",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 110
+    },
+    {
+      "key": "company.about.honesty.title",
+      "default": "No numbers we",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 111
+    },
+    {
+      "key": "company.about.honesty.drop",
+      "default": "have not earned.",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 112
+    },
+    {
+      "key": "company.about.honesty.lead",
+      "default": "This site shows product interfaces with demo values in them, clearly marked. We do not publish customer counts, patient volumes, hospital logos or certifications we do not hold. When we have them, they will appear here and not before.",
+      "type": "rich",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 114
+    },
+    {
+      "key": "company.about.honesty.list_label",
+      "default": "WHAT YOU WILL NOT FIND ON THIS SITE",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 129
+    },
+    {
+      "key": "company.about.cta.eyebrow",
+      "default": "WORK WITH US",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 146
+    },
+    {
+      "key": "company.about.cta.title",
+      "default": "Building something",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 147
+    },
+    {
+      "key": "company.about.cta.drop",
+      "default": "on the same problem?",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 148
+    },
+    {
+      "key": "company.about.cta.lead",
+      "default": "Hospitals, clinicians, pharmacies and technology partners — the conversation starts the same way.",
+      "type": "rich",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 149
+    },
+    {
+      "key": "company.about.cta.cta_primary",
+      "default": "Contact us",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 155
+    },
+    {
+      "key": "company.about.cta.cta_secondary",
+      "default": "Careers",
+      "type": "text",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 156
+    },
+    {
+      "key": "company.careers.areas.code",
+      "default": "AREA",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 18
+    },
+    {
+      "key": "company.careers.how.items.1.code",
+      "default": "01",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 21
+    },
+    {
+      "key": "company.careers.how.items.1.k",
+      "default": "We hire against the problem",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 21
+    },
+    {
+      "key": "company.careers.how.items.1.v",
+      "default": "There is no long list of open titles here. Tell us what you are good at and where you think it fits.",
+      "type": "rich",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 21
+    },
+    {
+      "key": "company.careers.how.items.2.code",
+      "default": "02",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 22
+    },
+    {
+      "key": "company.careers.how.items.2.k",
+      "default": "You will talk to people who use it",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 22
+    },
+    {
+      "key": "company.careers.how.items.2.v",
+      "default": "Interviews involve the real product and real hospital workflows, not puzzles unrelated to the work.",
+      "type": "rich",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 22
+    },
+    {
+      "key": "company.careers.how.items.3.code",
+      "default": "03",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "company.careers.how.items.3.k",
+      "default": "Healthcare has consequences",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "company.careers.how.items.3.v",
+      "default": "We move carefully in the places where being wrong matters, and quickly everywhere else.",
+      "type": "rich",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "company.careers.hero.eyebrow",
+      "default": "COMPANY · CAREERS",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 29
+    },
+    {
+      "key": "company.careers.hero.title",
+      "default": "Healthcare infrastructure",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 30
+    },
+    {
+      "key": "company.careers.hero.drop",
+      "default": "is a long build.",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 31
+    },
+    {
+      "key": "company.careers.hero.lead",
+      "default": "ApneDoctors is early, and the work is unglamorous in the right way: making a hospital floor run on one system, one building at a time. If that is the kind of problem you want, we should talk.",
+      "type": "rich",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 32
+    },
+    {
+      "key": "company.careers.areas.eyebrow",
+      "default": "WHERE WE NEED PEOPLE",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 43
+    },
+    {
+      "key": "company.careers.areas.title",
+      "default": "Areas, not",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 44
+    },
+    {
+      "key": "company.careers.areas.drop",
+      "default": "job titles.",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 45
+    },
+    {
+      "key": "company.careers.how.eyebrow",
+      "default": "HOW WE HIRE",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 58
+    },
+    {
+      "key": "company.careers.how.title",
+      "default": "Three things",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 59
+    },
+    {
+      "key": "company.careers.how.drop",
+      "default": "worth knowing.",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 60
+    },
+    {
+      "key": "company.careers.how.note",
+      "default": "We are not publishing headcount, funding or a list of perks. When there are specific roles open with specific teams behind them, they will be listed here.",
+      "type": "rich",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 68
+    },
+    {
+      "key": "company.careers.form.eyebrow",
+      "default": "INTRODUCE YOURSELF",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 83
+    },
+    {
+      "key": "company.careers.form.title",
+      "default": "Tell us what",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 84
+    },
+    {
+      "key": "company.careers.form.drop",
+      "default": "you would work on.",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 85
+    },
+    {
+      "key": "company.careers.form.subject",
+      "default": "Careers — introduction",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 91
+    },
+    {
+      "key": "company.careers.form.submit",
+      "default": "Send this introduction",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 92
+    },
+    {
+      "key": "company.careers.form.note",
+      "default": "THIS OPENS A MAIL DRAFT ADDRESSED TO CAREERS@APNEDOCTORS.IN. ATTACH YOUR CV TO THAT DRAFT — NOTHING IS UPLOADED HERE.",
+      "type": "rich",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 93
+    },
+    {
+      "key": "company.careers.form.name.label",
+      "default": "Full name",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 99
+    },
+    {
+      "key": "company.careers.form.name.placeholder",
+      "default": "Your name",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 99
+    },
+    {
+      "key": "company.careers.form.email.label",
+      "default": "Email",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 100
+    },
+    {
+      "key": "company.careers.form.email.placeholder",
+      "default": "you@example.com",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 100
+    },
+    {
+      "key": "company.careers.form.area.label",
+      "default": "Area",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 103
+    },
+    {
+      "key": "company.careers.form.area.placeholder",
+      "default": "Select one",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 105
+    },
+    {
+      "key": "company.careers.form.area.options.1",
+      "default": "Product engineering",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 107
+    },
+    {
+      "key": "company.careers.form.area.options.2",
+      "default": "Clinical product",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 108
+    },
+    {
+      "key": "company.careers.form.area.options.3",
+      "default": "Applied AI",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 109
+    },
+    {
+      "key": "company.careers.form.area.options.4",
+      "default": "Implementation",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 110
+    },
+    {
+      "key": "company.careers.form.area.options.5",
+      "default": "Design",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 111
+    },
+    {
+      "key": "company.careers.form.area.options.6",
+      "default": "Security & infrastructure",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 112
+    },
+    {
+      "key": "company.careers.form.area.options.7",
+      "default": "Something else",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 113
+    },
+    {
+      "key": "company.careers.form.links.label",
+      "default": "Links",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 118
+    },
+    {
+      "key": "company.careers.form.links.placeholder",
+      "default": "Portfolio, GitHub, LinkedIn",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 118
+    },
+    {
+      "key": "company.careers.form.message.label",
+      "default": "What would you work on here",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 119
+    },
+    {
+      "key": "company.careers.form.message.placeholder",
+      "default": "The part of this problem you find interesting, and what you have done that is relevant to it.",
+      "type": "text",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 119
+    },
+    {
+      "key": "company.contact.support.routes.1.code",
+      "default": "APP",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 18
+    },
+    {
+      "key": "company.contact.support.routes.1.k",
+      "default": "Patients",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 19
+    },
+    {
+      "key": "company.contact.support.routes.1.v",
+      "default": "Questions about your account, a booking or a record.",
+      "type": "rich",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 20
+    },
+    {
+      "key": "company.contact.support.routes.1.action",
+      "default": "Patient sign in",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 21
+    },
+    {
+      "key": "company.contact.support.routes.2.code",
+      "default": "DOC",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "company.contact.support.routes.2.k",
+      "default": "Doctors",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "company.contact.support.routes.2.v",
+      "default": "Practising on ApneDoc, or bringing your hospital with you.",
+      "type": "rich",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 26
+    },
+    {
+      "key": "company.contact.support.routes.2.action",
+      "default": "Join ApneDoctors",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 27
+    },
+    {
+      "key": "company.contact.support.routes.3.code",
+      "default": "RX",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 30
+    },
+    {
+      "key": "company.contact.support.routes.3.k",
+      "default": "Pharmacies",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 31
+    },
+    {
+      "key": "company.contact.support.routes.3.v",
+      "default": "Connecting a counter to a hospital already on the network.",
+      "type": "rich",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 32
+    },
+    {
+      "key": "company.contact.support.routes.3.action",
+      "default": "For pharmacies",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 33
+    },
+    {
+      "key": "company.contact.support.routes.4.code",
+      "default": "OS",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 36
+    },
+    {
+      "key": "company.contact.support.routes.4.k",
+      "default": "Live environments",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 37
+    },
+    {
+      "key": "company.contact.support.routes.4.v",
+      "default": "Support for a hospital already running ApneDoctors OS.",
+      "type": "rich",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 38
+    },
+    {
+      "key": "company.contact.support.routes.4.action",
+      "default": "Hospital sign in",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 39
+    },
+    {
+      "key": "company.contact.hero.eyebrow",
+      "default": "COMPANY · CONTACT",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 46
+    },
+    {
+      "key": "company.contact.hero.title",
+      "default": "Talk to",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 47
+    },
+    {
+      "key": "company.contact.hero.drop",
+      "default": "ApneDoctors.",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 48
+    },
+    {
+      "key": "company.contact.hero.lead",
+      "default": "The first conversation is about how your hospital, practice or counter actually runs today — not a walkthrough of features you may never enable.",
+      "type": "rich",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 49
+    },
+    {
+      "key": "company.contact.form.eyebrow",
+      "default": "HOSPITALS & ORGANISATIONS",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 61
+    },
+    {
+      "key": "company.contact.form.title",
+      "default": "Tell us about",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 62
+    },
+    {
+      "key": "company.contact.form.drop",
+      "default": "your organisation.",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 63
+    },
+    {
+      "key": "company.contact.form.lead",
+      "default": "This routes to the team that runs onboarding. The more you can say about departments and volumes, the more useful the first call is.",
+      "type": "rich",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 65
+    },
+    {
+      "key": "company.contact.form.aside_note",
+      "default": "This website has no form endpoint. Submitting composes a mail draft addressed to us — nothing is stored here.",
+      "type": "rich",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 73
+    },
+    {
+      "key": "company.contact.form.subject",
+      "default": "Hospital enquiry — ApneDoctors",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 85
+    },
+    {
+      "key": "company.contact.form.submit",
+      "default": "Send this enquiry",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 86
+    },
+    {
+      "key": "company.contact.form.note",
+      "default": "THIS OPENS A MAIL DRAFT ADDRESSED TO HELLO@APNEDOCTORS.IN. NOTHING IS STORED BY THIS WEBSITE.",
+      "type": "rich",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 87
+    },
+    {
+      "key": "company.contact.form.org.label",
+      "default": "Hospital or organisation",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 93
+    },
+    {
+      "key": "company.contact.form.org.placeholder",
+      "default": "City Hospital",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 93
+    },
+    {
+      "key": "company.contact.form.person.label",
+      "default": "Contact person",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 94
+    },
+    {
+      "key": "company.contact.form.person.placeholder",
+      "default": "Full name",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 94
+    },
+    {
+      "key": "company.contact.form.email.label",
+      "default": "Work email",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 95
+    },
+    {
+      "key": "company.contact.form.email.placeholder",
+      "default": "you@hospital.in",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 95
+    },
+    {
+      "key": "company.contact.form.phone.label",
+      "default": "Phone",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 96
+    },
+    {
+      "key": "company.contact.form.phone.placeholder",
+      "default": "+91",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 96
+    },
+    {
+      "key": "company.contact.form.city.label",
+      "default": "City",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 97
+    },
+    {
+      "key": "company.contact.form.city.placeholder",
+      "default": "Rajkot",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 97
+    },
+    {
+      "key": "company.contact.form.scale.label",
+      "default": "Scale",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 100
+    },
+    {
+      "key": "company.contact.form.scale.placeholder",
+      "default": "Select one",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 102
+    },
+    {
+      "key": "company.contact.form.scale.options.1",
+      "default": "Clinic — under 20 beds",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 104
+    },
+    {
+      "key": "company.contact.form.scale.options.2",
+      "default": "20–100 beds",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 105
+    },
+    {
+      "key": "company.contact.form.scale.options.3",
+      "default": "100–300 beds",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 106
+    },
+    {
+      "key": "company.contact.form.scale.options.4",
+      "default": "300+ beds",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 107
+    },
+    {
+      "key": "company.contact.form.scale.options.5",
+      "default": "Hospital group, multiple sites",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 108
+    },
+    {
+      "key": "company.contact.form.current.label",
+      "default": "Current systems",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 113
+    },
+    {
+      "key": "company.contact.form.current.placeholder",
+      "default": "What you run today for records, billing and pharmacy",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 113
+    },
+    {
+      "key": "company.contact.form.modules.label",
+      "default": "Where you would start",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 116
+    },
+    {
+      "key": "company.contact.form.modules.placeholder",
+      "default": "Select one",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 118
+    },
+    {
+      "key": "company.contact.form.modules.options.1",
+      "default": "Reception and patient flow",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 120
+    },
+    {
+      "key": "company.contact.form.modules.options.2",
+      "default": "Doctor console",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 121
+    },
+    {
+      "key": "company.contact.form.modules.options.3",
+      "default": "Pharmacy",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 122
+    },
+    {
+      "key": "company.contact.form.modules.options.4",
+      "default": "Billing",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 123
+    },
+    {
+      "key": "company.contact.form.modules.options.5",
+      "default": "The whole floor",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 124
+    },
+    {
+      "key": "company.contact.form.modules.options.6",
+      "default": "Not sure yet",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 125
+    },
+    {
+      "key": "company.contact.form.message.label",
+      "default": "What you are trying to fix",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 129
+    },
+    {
+      "key": "company.contact.form.message.placeholder",
+      "default": "The handoffs that break today, the departments involved, and anything specific to how your hospital runs.",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 129
+    },
+    {
+      "key": "company.contact.support.eyebrow",
+      "default": "EVERYONE ELSE",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 141
+    },
+    {
+      "key": "company.contact.support.title",
+      "default": "Other ways",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 142
+    },
+    {
+      "key": "company.contact.support.drop",
+      "default": "in.",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 143
+    },
+    {
+      "key": "company.contact.support.general_label",
+      "default": "GENERAL",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 182
+    },
+    {
+      "key": "company.contact.support.general_href",
+      "default": "mailto:hello@apnedoctors.in",
+      "type": "url",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 183
+    },
+    {
+      "key": "company.contact.support.general_email",
+      "default": "hello@apnedoctors.in",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 184
+    },
+    {
+      "key": "company.contact.support.support_label",
+      "default": "SUPPORT",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 186
+    },
+    {
+      "key": "company.contact.support.support_href",
+      "default": "mailto:support@apnedoctors.in",
+      "type": "url",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 187
+    },
+    {
+      "key": "company.contact.support.support_email",
+      "default": "support@apnedoctors.in",
+      "type": "text",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 188
+    },
+    {
+      "key": "company.security.principles.specs.1.k",
+      "default": "Tenant isolation",
+      "type": "text",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 21
+    },
+    {
+      "key": "company.security.principles.specs.1.v",
+      "default": "A hospital's operational data is scoped to that hospital's environment. Access is granted inside a tenant and does not reach across one.",
+      "type": "rich",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 21
+    },
+    {
+      "key": "company.security.principles.specs.2.k",
+      "default": "Role-based access",
+      "type": "text",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 22
+    },
+    {
+      "key": "company.security.principles.specs.2.v",
+      "default": "Owner, admin, reception, doctor, pharmacy and billing. Each role sees the surface its work requires, and a role has no meaning outside the tenant it was granted in.",
+      "type": "rich",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 22
+    },
+    {
+      "key": "company.security.principles.specs.3.k",
+      "default": "Auditability",
+      "type": "text",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "company.security.principles.specs.3.v",
+      "default": "Administrative and clinical actions are recorded with the actor and the time, so a question about a record or a change has an answer.",
+      "type": "rich",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "company.security.principles.specs.4.k",
+      "default": "Encryption",
+      "type": "text",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "company.security.principles.specs.4.v",
+      "default": "Standard transport security across the platform, with credentials and clinical data handled as sensitive by default.",
+      "type": "rich",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "company.security.principles.specs.5.k",
+      "default": "Least-privilege operations",
+      "type": "text",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "company.security.principles.specs.5.v",
+      "default": "Internal access to a hospital's environment is scoped, logged and granted for a stated reason rather than held permanently.",
+      "type": "rich",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "company.security.principles.specs.6.k",
+      "default": "Separation of HQ",
+      "type": "text",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 26
+    },
+    {
+      "key": "company.security.principles.specs.6.v",
+      "default": "ApneDoctors HQ is an operations surface for provisioning and platform health. It is deliberately not a window onto clinical records.",
+      "type": "rich",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 26
+    },
+    {
+      "key": "company.security.patient_data.items.1.code",
+      "default": "PATIENT",
+      "type": "text",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 30
+    },
+    {
+      "key": "company.security.patient_data.items.1.k",
+      "default": "The profile is the patient's",
+      "type": "text",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 30
+    },
+    {
+      "key": "company.security.patient_data.items.1.v",
+      "default": "Health identity is held by the patient, not stored as one hospital's copy of them.",
+      "type": "rich",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 30
+    },
+    {
+      "key": "company.security.patient_data.items.2.code",
+      "default": "PATIENT",
+      "type": "text",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 31
+    },
+    {
+      "key": "company.security.patient_data.items.2.k",
+      "default": "Sharing is an action",
+      "type": "text",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 31
+    },
+    {
+      "key": "company.security.patient_data.items.2.v",
+      "default": "A hospital receives what a visit requires when the patient scans that hospital's code. Nothing is shared before it.",
+      "type": "rich",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 31
+    },
+    {
+      "key": "company.security.patient_data.items.3.code",
+      "default": "PATIENT",
+      "type": "text",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 32
+    },
+    {
+      "key": "company.security.patient_data.items.3.k",
+      "default": "Per hospital, not blanket",
+      "type": "text",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 32
+    },
+    {
+      "key": "company.security.patient_data.items.3.v",
+      "default": "Visiting a second hospital means scanning there. Sharing with one is not sharing with the network.",
+      "type": "rich",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 32
+    },
+    {
+      "key": "company.security.patient_data.items.4.code",
+      "default": "PATIENT",
+      "type": "text",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 33
+    },
+    {
+      "key": "company.security.patient_data.items.4.k",
+      "default": "Not a commodity",
+      "type": "text",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 33
+    },
+    {
+      "key": "company.security.patient_data.items.4.v",
+      "default": "We do not sell, broker or monetise patient health data. The business is the platform hospitals run on.",
+      "type": "rich",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 33
+    },
+    {
+      "key": "company.security.hero.eyebrow",
+      "default": "COMPANY · SECURITY",
+      "type": "text",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 39
+    },
+    {
+      "key": "company.security.hero.title",
+      "default": "Built with privacy",
+      "type": "text",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 40
+    },
+    {
+      "key": "company.security.hero.drop",
+      "default": "and security at the core.",
+      "type": "text",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 41
+    },
+    {
+      "key": "company.security.hero.lead",
+      "default": "Healthcare software is judged on what it does with data it was trusted with. This page states how ApneDoctors is arranged — and is careful to claim nothing we have not been awarded.",
+      "type": "rich",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 42
+    },
+    {
+      "key": "company.security.hero.cta_primary",
+      "default": "Talk to our team",
+      "type": "text",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 47
+    },
+    {
+      "key": "company.security.principles.eyebrow",
+      "default": "PRINCIPLES",
+      "type": "text",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 55
+    },
+    {
+      "key": "company.security.principles.title",
+      "default": "How the platform",
+      "type": "text",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 56
+    },
+    {
+      "key": "company.security.principles.drop",
+      "default": "is arranged.",
+      "type": "text",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 57
+    },
+    {
+      "key": "company.security.patient_data.eyebrow",
+      "default": "PATIENT DATA",
+      "type": "text",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 71
+    },
+    {
+      "key": "company.security.patient_data.title",
+      "default": "A health record is not",
+      "type": "text",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 72
+    },
+    {
+      "key": "company.security.patient_data.drop",
+      "default": "a growth asset.",
+      "type": "text",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 73
+    },
+    {
+      "key": "company.security.patient_data.lead",
+      "default": "The most important thing on this page is the smallest to say: the patient owns their health identity, and sharing it is something they do, not something that happens to them.",
+      "type": "rich",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 75
+    },
+    {
+      "key": "company.security.claims.eyebrow",
+      "default": "WHAT WE DO NOT CLAIM",
+      "type": "text",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 93
+    },
+    {
+      "key": "company.security.claims.title",
+      "default": "No badges",
+      "type": "text",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 95
+    },
+    {
+      "key": "company.security.claims.drop",
+      "default": "we have not been given.",
+      "type": "text",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 96
+    },
+    {
+      "key": "company.security.claims.lead",
+      "default": "Plenty of healthcare software carries compliance logos it has not earned. We would rather answer the question directly.",
+      "type": "rich",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 98
+    },
+    {
+      "key": "company.security.claims.note_1",
+      "default": "Nothing on this site is a compliance attestation. We do not advertise certifications we have not been awarded, and the architecture is designed to support formal assessment rather than to imply one has happened.",
+      "type": "rich",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 108
+    },
+    {
+      "key": "company.security.claims.note_2",
+      "default": "If a specific certification or assessment matters to your procurement, ask us directly. We will tell you exactly where we stand, including where the answer is “not yet”.",
+      "type": "rich",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 115
+    },
+    {
+      "key": "company.security.claims.note_3",
+      "default": "ApneDoctors AI prepares clinical context for a clinician. It is not a diagnostic device, is not offered as one, and does not act without a clinician.",
+      "type": "rich",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 122
+    },
+    {
+      "key": "company.security.cta.eyebrow",
+      "default": "SECURITY REVIEW",
+      "type": "text",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 136
+    },
+    {
+      "key": "company.security.cta.title",
+      "default": "Bring your",
+      "type": "text",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 137
+    },
+    {
+      "key": "company.security.cta.drop",
+      "default": "hardest questions.",
+      "type": "text",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 138
+    },
+    {
+      "key": "company.security.cta.lead",
+      "default": "We would rather answer them before implementation than during it.",
+      "type": "rich",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 139
+    },
+    {
+      "key": "company.security.cta.cta_primary",
+      "default": "Contact us",
+      "type": "text",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 145
+    },
+    {
+      "key": "company.security.cta.cta_secondary",
+      "default": "The architecture",
+      "type": "text",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 146
+    },
+    {
+      "key": "company.team.how.items.1.k",
+      "default": "We build against real hospitals",
+      "type": "text",
+      "route": "/company/team",
+      "file": "app/company/team/page.tsx",
+      "line": 21
+    },
+    {
+      "key": "company.team.how.items.1.v",
+      "default": "Workflows are scoped by walking the departments that will run them, not by guessing at them.",
+      "type": "rich",
+      "route": "/company/team",
+      "file": "app/company/team/page.tsx",
+      "line": 21
+    },
+    {
+      "key": "company.team.how.items.2.k",
+      "default": "We are careful where it counts",
+      "type": "text",
+      "route": "/company/team",
+      "file": "app/company/team/page.tsx",
+      "line": 22
+    },
+    {
+      "key": "company.team.how.items.2.v",
+      "default": "Anything touching a clinical decision or a patient record moves slowly and deliberately. Everything else moves fast.",
+      "type": "rich",
+      "route": "/company/team",
+      "file": "app/company/team/page.tsx",
+      "line": 22
+    },
+    {
+      "key": "company.team.how.items.3.k",
+      "default": "We say what is true",
+      "type": "text",
+      "route": "/company/team",
+      "file": "app/company/team/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "company.team.how.items.3.v",
+      "default": "No invented metrics, no certifications we have not been awarded, no claiming our AI does more than prepare context.",
+      "type": "rich",
+      "route": "/company/team",
+      "file": "app/company/team/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "company.team.hero.eyebrow",
+      "default": "COMPANY · TEAM",
+      "type": "text",
+      "route": "/company/team",
+      "file": "app/company/team/page.tsx",
+      "line": 29
+    },
+    {
+      "key": "company.team.hero.title",
+      "default": "A small team.",
+      "type": "text",
+      "route": "/company/team",
+      "file": "app/company/team/page.tsx",
+      "line": 30
+    },
+    {
+      "key": "company.team.hero.drop",
+      "default": "A long build.",
+      "type": "text",
+      "route": "/company/team",
+      "file": "app/company/team/page.tsx",
+      "line": 31
+    },
+    {
+      "key": "company.team.hero.lead",
+      "default": "Healthcare infrastructure is not built in a sprint. It is built one hospital floor at a time, by people who are willing to stand in the corridor and watch how the work actually happens.",
+      "type": "rich",
+      "route": "/company/team",
+      "file": "app/company/team/page.tsx",
+      "line": 32
+    },
+    {
+      "key": "company.team.hero.cta_primary",
+      "default": "Work with us",
+      "type": "text",
+      "route": "/company/team",
+      "file": "app/company/team/page.tsx",
+      "line": 38
+    },
+    {
+      "key": "company.team.hero.cta_secondary",
+      "default": "About ApneDoctors",
+      "type": "text",
+      "route": "/company/team",
+      "file": "app/company/team/page.tsx",
+      "line": 39
+    },
+    {
+      "key": "company.team.people.location",
+      "default": "RAJKOT, GUJARAT · INDIA",
+      "type": "text",
+      "route": "/company/team",
+      "file": "app/company/team/page.tsx",
+      "line": 58
+    },
+    {
+      "key": "company.team.how.eyebrow",
+      "default": "HOW WE WORK",
+      "type": "text",
+      "route": "/company/team",
+      "file": "app/company/team/page.tsx",
+      "line": 69
+    },
+    {
+      "key": "company.team.how.title",
+      "default": "Close to the floor,",
+      "type": "text",
+      "route": "/company/team",
+      "file": "app/company/team/page.tsx",
+      "line": 70
+    },
+    {
+      "key": "company.team.how.drop",
+      "default": "not to the slide deck.",
+      "type": "text",
+      "route": "/company/team",
+      "file": "app/company/team/page.tsx",
+      "line": 71
+    },
+    {
+      "key": "company.team.how.lead",
+      "default": "Every part of this platform exists because something broke in a real corridor — a form filled in twice, a prescription read off a photograph, a patient with no idea how long the wait would be.",
+      "type": "rich",
+      "route": "/company/team",
+      "file": "app/company/team/page.tsx",
+      "line": 73
+    },
+    {
+      "key": "company.team.cta.eyebrow",
+      "default": "CAREERS",
+      "type": "text",
+      "route": "/company/team",
+      "file": "app/company/team/page.tsx",
+      "line": 107
+    },
+    {
+      "key": "company.team.cta.title",
+      "default": "The rest of this team",
+      "type": "text",
+      "route": "/company/team",
+      "file": "app/company/team/page.tsx",
+      "line": 108
+    },
+    {
+      "key": "company.team.cta.drop",
+      "default": "is still being built.",
+      "type": "text",
+      "route": "/company/team",
+      "file": "app/company/team/page.tsx",
+      "line": 109
+    },
+    {
+      "key": "company.team.cta.lead",
+      "default": "We hire against the problem rather than against a list of open titles. If it is the kind of problem you want, tell us what you would work on.",
+      "type": "rich",
+      "route": "/company/team",
+      "file": "app/company/team/page.tsx",
+      "line": 110
+    },
+    {
+      "key": "company.team.cta.cta_primary",
+      "default": "Work with us",
+      "type": "text",
+      "route": "/company/team",
+      "file": "app/company/team/page.tsx",
+      "line": 116
+    },
+    {
+      "key": "company.team.cta.cta_secondary",
+      "default": "Contact",
+      "type": "text",
+      "route": "/company/team",
+      "file": "app/company/team/page.tsx",
+      "line": 117
     },
     {
       "key": "doctors.consultation.steps.1.k",
@@ -5384,6 +7264,254 @@
       "route": "/hospitals/onboarding",
       "file": "app/hospitals/onboarding/page.tsx",
       "line": 140
+    },
+    {
+      "key": "legal.privacy.hero.eyebrow",
+      "default": "LEGAL · PRIVACY",
+      "type": "text",
+      "route": "/legal/privacy",
+      "file": "app/legal/privacy/page.tsx",
+      "line": 22
+    },
+    {
+      "key": "legal.privacy.hero.title",
+      "default": "What we hold,",
+      "type": "text",
+      "route": "/legal/privacy",
+      "file": "app/legal/privacy/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "legal.privacy.hero.drop",
+      "default": "and what we do not.",
+      "type": "text",
+      "route": "/legal/privacy",
+      "file": "app/legal/privacy/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "legal.privacy.hero.lead",
+      "default": "This page covers two separate things: what this website does, and how the ApneDoctors product treats health data. They are not the same, so they are stated separately.",
+      "type": "rich",
+      "route": "/legal/privacy",
+      "file": "app/legal/privacy/page.tsx",
+      "line": 25
+    },
+    {
+      "key": "legal.privacy.site.eyebrow",
+      "default": "THIS WEBSITE",
+      "type": "text",
+      "route": "/legal/privacy",
+      "file": "app/legal/privacy/page.tsx",
+      "line": 37
+    },
+    {
+      "key": "legal.privacy.site.title",
+      "default": "What apnedoctors.in",
+      "type": "text",
+      "route": "/legal/privacy",
+      "file": "app/legal/privacy/page.tsx",
+      "line": 38
+    },
+    {
+      "key": "legal.privacy.site.drop",
+      "default": "collects.",
+      "type": "text",
+      "route": "/legal/privacy",
+      "file": "app/legal/privacy/page.tsx",
+      "line": 39
+    },
+    {
+      "key": "legal.privacy.product.eyebrow",
+      "default": "THE PRODUCT",
+      "type": "text",
+      "route": "/legal/privacy",
+      "file": "app/legal/privacy/page.tsx",
+      "line": 54
+    },
+    {
+      "key": "legal.privacy.product.title",
+      "default": "How health data",
+      "type": "text",
+      "route": "/legal/privacy",
+      "file": "app/legal/privacy/page.tsx",
+      "line": 55
+    },
+    {
+      "key": "legal.privacy.product.drop",
+      "default": "is treated.",
+      "type": "text",
+      "route": "/legal/privacy",
+      "file": "app/legal/privacy/page.tsx",
+      "line": 56
+    },
+    {
+      "key": "legal.privacy.product.note_1",
+      "default": "This page describes principles, not a completed legal privacy policy. The formal policy is being prepared with counsel and will be published here — this notice will be replaced by it, not quietly supplemented.",
+      "type": "rich",
+      "route": "/legal/privacy",
+      "file": "app/legal/privacy/page.tsx",
+      "line": 63
+    },
+    {
+      "key": "legal.privacy.product.note_2",
+      "default": "Questions about data, including a request about your own record, go to",
+      "type": "text",
+      "route": "/legal/privacy",
+      "file": "app/legal/privacy/page.tsx",
+      "line": 70
+    },
+    {
+      "key": "legal.privacy.product.note_2_href",
+      "default": "mailto:privacy@apnedoctors.in",
+      "type": "url",
+      "route": "/legal/privacy",
+      "file": "app/legal/privacy/page.tsx",
+      "line": 71
+    },
+    {
+      "key": "legal.privacy.product.note_2_link",
+      "default": "privacy@apnedoctors.in",
+      "type": "text",
+      "route": "/legal/privacy",
+      "file": "app/legal/privacy/page.tsx",
+      "line": 72
+    },
+    {
+      "key": "legal.terms.hero.eyebrow",
+      "default": "LEGAL · TERMS",
+      "type": "text",
+      "route": "/legal/terms",
+      "file": "app/legal/terms/page.tsx",
+      "line": 21
+    },
+    {
+      "key": "legal.terms.hero.title",
+      "default": "How to read",
+      "type": "text",
+      "route": "/legal/terms",
+      "file": "app/legal/terms/page.tsx",
+      "line": 22
+    },
+    {
+      "key": "legal.terms.hero.drop",
+      "default": "this website.",
+      "type": "text",
+      "route": "/legal/terms",
+      "file": "app/legal/terms/page.tsx",
+      "line": 23
+    },
+    {
+      "key": "legal.terms.hero.lead",
+      "default": "Healthcare software attracts claims it cannot support. These are the limits of what is being shown here, stated in plain language.",
+      "type": "rich",
+      "route": "/legal/terms",
+      "file": "app/legal/terms/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "legal.terms.terms.eyebrow",
+      "default": "TERMS",
+      "type": "text",
+      "route": "/legal/terms",
+      "file": "app/legal/terms/page.tsx",
+      "line": 36
+    },
+    {
+      "key": "legal.terms.terms.title",
+      "default": "What is shown,",
+      "type": "text",
+      "route": "/legal/terms",
+      "file": "app/legal/terms/page.tsx",
+      "line": 37
+    },
+    {
+      "key": "legal.terms.terms.drop",
+      "default": "and what it means.",
+      "type": "text",
+      "route": "/legal/terms",
+      "file": "app/legal/terms/page.tsx",
+      "line": 38
+    },
+    {
+      "key": "legal.terms.terms.note_1",
+      "default": "This page is a plain-language notice, not a completed terms of service. Formal terms are being prepared with counsel and will be published here.",
+      "type": "rich",
+      "route": "/legal/terms",
+      "file": "app/legal/terms/page.tsx",
+      "line": 45
+    },
+    {
+      "key": "legal.terms.terms.note_2",
+      "default": "Questions go to",
+      "type": "text",
+      "route": "/legal/terms",
+      "file": "app/legal/terms/page.tsx",
+      "line": 52
+    },
+    {
+      "key": "legal.terms.terms.note_2_href",
+      "default": "mailto:legal@apnedoctors.in",
+      "type": "url",
+      "route": "/legal/terms",
+      "file": "app/legal/terms/page.tsx",
+      "line": 53
+    },
+    {
+      "key": "legal.terms.terms.note_2_link",
+      "default": "legal@apnedoctors.in",
+      "type": "text",
+      "route": "/legal/terms",
+      "file": "app/legal/terms/page.tsx",
+      "line": 54
+    },
+    {
+      "key": "offline.eyebrow",
+      "default": "NO CONNECTION",
+      "type": "text",
+      "route": "/offline",
+      "file": "app/offline/page.tsx",
+      "line": 24
+    },
+    {
+      "key": "offline.title",
+      "default": "You are offline.",
+      "type": "text",
+      "route": "/offline",
+      "file": "app/offline/page.tsx",
+      "line": 27
+    },
+    {
+      "key": "offline.drop",
+      "default": "This page needs the network.",
+      "type": "text",
+      "route": "/offline",
+      "file": "app/offline/page.tsx",
+      "line": 29
+    },
+    {
+      "key": "offline.lead",
+      "default": "Pages you have already opened are still available. This one has not been loaded on this device yet, so there is nothing held for it.",
+      "type": "rich",
+      "route": "/offline",
+      "file": "app/offline/page.tsx",
+      "line": 32
+    },
+    {
+      "key": "offline.cta_primary",
+      "default": "Go to the homepage",
+      "type": "text",
+      "route": "/offline",
+      "file": "app/offline/page.tsx",
+      "line": 40
+    },
+    {
+      "key": "offline.footnote",
+      "default": "THIS PAGE WILL LOAD AS SOON AS THE CONNECTION RETURNS",
+      "type": "text",
+      "route": "/offline",
+      "file": "app/offline/page.tsx",
+      "line": 44
     },
     {
       "key": "patients.how.steps.1.k",
@@ -10306,6 +12434,14 @@
       "line": 14
     },
     {
+      "key": "not_found.eyebrow",
+      "default": "404 · NO ROUTE",
+      "type": "text",
+      "route": "global",
+      "file": "app/not-found.tsx",
+      "line": 15
+    },
+    {
       "key": "platform.hq.demo.provisioning_1",
       "default": "Requirements captured",
       "type": "text",
@@ -10450,6 +12586,14 @@
       "line": 17
     },
     {
+      "key": "not_found.title",
+      "default": "This page is not",
+      "type": "text",
+      "route": "global",
+      "file": "app/not-found.tsx",
+      "line": 18
+    },
+    {
       "key": "global.closing.access_title_drop",
       "default": "through their own door.",
       "type": "text",
@@ -10504,6 +12648,14 @@
       "route": "global",
       "file": "components/NavServer.tsx",
       "line": 19
+    },
+    {
+      "key": "not_found.drop",
+      "default": "on the platform.",
+      "type": "text",
+      "route": "global",
+      "file": "app/not-found.tsx",
+      "line": 20
     },
     {
       "key": "platform.hq.demo.provisioning_6",
@@ -10592,6 +12744,14 @@
       "route": "global",
       "file": "components/home/HospitalOS.tsx",
       "line": 22
+    },
+    {
+      "key": "not_found.lead",
+      "default": "The address does not resolve to anything we serve. It may have moved, or it may not have been built yet.",
+      "type": "rich",
+      "route": "global",
+      "file": "app/not-found.tsx",
+      "line": 23
     },
     {
       "key": "global.footer.legal_privacy",
@@ -10818,6 +12978,14 @@
       "line": 31
     },
     {
+      "key": "not_found.cta_primary",
+      "default": "Back to the homepage",
+      "type": "text",
+      "route": "global",
+      "file": "app/not-found.tsx",
+      "line": 31
+    },
+    {
       "key": "platform.os.demo.decision_3.k",
       "default": "Access",
       "type": "text",
@@ -10856,6 +13024,14 @@
       "route": "global",
       "file": "components/home/Roles.tsx",
       "line": 33
+    },
+    {
+      "key": "not_found.cta_secondary",
+      "default": "Tell us what you were looking for",
+      "type": "text",
+      "route": "global",
+      "file": "app/not-found.tsx",
+      "line": 34
     },
     {
       "key": "global.seo.description",
@@ -11408,6 +13584,108 @@
       "line": 70
     },
     {
+      "key": "company.about.story",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 57
+    },
+    {
+      "key": "company.about.mission",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 74
+    },
+    {
+      "key": "company.about.beliefs",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 90
+    },
+    {
+      "key": "company.about.honesty",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 105
+    },
+    {
+      "key": "company.about.cta",
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "line": 144
+    },
+    {
+      "key": "company.careers.areas",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 39
+    },
+    {
+      "key": "company.careers.how",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 54
+    },
+    {
+      "key": "company.careers.form",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 78
+    },
+    {
+      "key": "company.contact.form",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 56
+    },
+    {
+      "key": "company.contact.support",
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "line": 137
+    },
+    {
+      "key": "company.security.principles",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 50
+    },
+    {
+      "key": "company.security.patient_data",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 67
+    },
+    {
+      "key": "company.security.claims",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 88
+    },
+    {
+      "key": "company.security.cta",
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "line": 134
+    },
+    {
+      "key": "company.team.people",
+      "route": "/company/team",
+      "file": "app/company/team/page.tsx",
+      "line": 43
+    },
+    {
+      "key": "company.team.how",
+      "route": "/company/team",
+      "file": "app/company/team/page.tsx",
+      "line": 64
+    },
+    {
+      "key": "company.team.cta",
+      "route": "/company/team",
+      "file": "app/company/team/page.tsx",
+      "line": 105
+    },
+    {
       "key": "doctors.queue",
       "route": "/doctors",
       "file": "app/doctors/page.tsx",
@@ -11526,6 +13804,24 @@
       "route": "/hospitals/onboarding",
       "file": "app/hospitals/onboarding/page.tsx",
       "line": 128
+    },
+    {
+      "key": "legal.privacy.site",
+      "route": "/legal/privacy",
+      "file": "app/legal/privacy/page.tsx",
+      "line": 32
+    },
+    {
+      "key": "legal.privacy.product",
+      "route": "/legal/privacy",
+      "file": "app/legal/privacy/page.tsx",
+      "line": 49
+    },
+    {
+      "key": "legal.terms.terms",
+      "route": "/legal/terms",
+      "file": "app/legal/terms/page.tsx",
+      "line": 31
     },
     {
       "key": "patients.how",
@@ -11872,6 +14168,30 @@
       "line": 16
     },
     {
+      "name": "careers",
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "line": 16
+    },
+    {
+      "name": "team",
+      "route": "/company/team",
+      "file": "app/company/team/page.tsx",
+      "line": 18
+    },
+    {
+      "name": "legal",
+      "route": "/legal/privacy",
+      "file": "app/legal/privacy/page.tsx",
+      "line": 14
+    },
+    {
+      "name": "legal",
+      "route": "/legal/terms",
+      "file": "app/legal/terms/page.tsx",
+      "line": 14
+    },
+    {
       "name": "careSequence",
       "route": "/platform",
       "file": "app/platform/page.tsx",
@@ -11958,6 +14278,36 @@
       "description": "ApneDoctors is healthcare infrastructure: one multi-tenant platform connecting patients, doctors, hospitals and pharmacies through a single operating layer."
     },
     {
+      "route": "/company/about",
+      "file": "app/company/about/page.tsx",
+      "title": "About",
+      "description": "ApneDoctors is building the connected operating layer for Indian healthcare — infrastructure beneath patients, doctors, hospitals and pharmacies."
+    },
+    {
+      "route": "/company/careers",
+      "file": "app/company/careers/page.tsx",
+      "title": "Careers",
+      "description": "Work on healthcare infrastructure at ApneDoctors. We hire against the problem rather than against a list of open titles."
+    },
+    {
+      "route": "/company/contact",
+      "file": "app/company/contact/page.tsx",
+      "title": "Contact",
+      "description": "Bring your hospital, practice or pharmacy onto ApneDoctors, or reach support for an environment already running."
+    },
+    {
+      "route": "/company/security",
+      "file": "app/company/security/page.tsx",
+      "title": "Security",
+      "description": "How ApneDoctors handles isolation, access, auditability and patient data ownership — stated plainly, with no certifications claimed that we do not hold."
+    },
+    {
+      "route": "/company/team",
+      "file": "app/company/team/page.tsx",
+      "title": "Team",
+      "description": "The people building ApneDoctors — the connected operating layer for healthcare, from Rajkot, Gujarat."
+    },
+    {
       "route": "/doctors",
       "file": "app/doctors/page.tsx",
       "title": "For doctors",
@@ -11980,6 +14330,24 @@
       "file": "app/hospitals/onboarding/page.tsx",
       "title": "Onboarding",
       "description": "How a hospital is provisioned on ApneDoctors: requirements, module selection, tenant creation, roles, credentials and go-live."
+    },
+    {
+      "route": "/legal/privacy",
+      "file": "app/legal/privacy/page.tsx",
+      "title": "Privacy",
+      "description": "What this website collects, and the principles ApneDoctors applies to health data in the product."
+    },
+    {
+      "route": "/legal/terms",
+      "file": "app/legal/terms/page.tsx",
+      "title": "Terms",
+      "description": "How this website should be read, and the limits of what is shown on it."
+    },
+    {
+      "route": "/offline",
+      "file": "app/offline/page.tsx",
+      "title": "Offline",
+      "description": "ApneDoctors is healthcare infrastructure: one multi-tenant platform connecting patients, doctors, hospitals and pharmacies through a single operating layer."
     },
     {
       "route": "/patients",

@@ -49,7 +49,7 @@ export default function HospitalAccessPage() {
       ]}
       submitLabel={c("access.hospital.submit", "Enter command bridge")}
       alternate={{ label: c("access.hospital.alternate", "Hospital not provisioned yet?"), href: "/hospitals/onboarding" }}
-      footNote={c("access.hospital.foot_note", "ACCESS IS SCOPED TO YOUR TENANT. NO HOSPITAL CAN REACH ANOTHER HOSPITAL'S ENVIRONMENT.")}
+      footNote={c("access.hospital.foot_note", "ACCESS IS SCOPED TO YOUR TENANT. NO HOSPITAL CAN REACH ANOTHER HOSPITAL'S ENVIRONMENT.", { type: "rich" })}
       panel={
         <div className="grid grid-cols-3 gap-2.5">
           <Stat value={c("access.hospital.panel.1.value", "127")} label={c("access.hospital.panel.1.label", "ADMITTED")} />

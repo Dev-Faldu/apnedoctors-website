@@ -19,10 +19,12 @@ export function PersonCard({
   name: string;
   role: string;
   focus: string[];
-  portrait: string;
+  /* Optional so a team entry without a photograph yet renders the monogram
+     from the first paint, the same way a missing file does. */
+  portrait?: string;
   monogram: string;
 }) {
-  const [failed, setFailed] = useState(false);
+  const [failed, setFailed] = useState(!portrait);
   const imgRef = useRef<HTMLImageElement>(null);
 
   /* The markup is server-rendered, so the browser starts fetching the portrait

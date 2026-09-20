@@ -48,7 +48,7 @@ export default function DoctorAccessPage() {
       ]}
       submitLabel={c("access.doctor.submit", "Enter console")}
       alternate={{ label: c("access.doctor.alternate", "Not on ApneDoctors yet?"), href: "/doctors/join" }}
-      footNote={c("access.doctor.foot_note", "A CLINICIAN ACCOUNT EXISTS INSIDE A HOSPITAL TENANT. YOUR ADMINISTRATOR GRANTS IT.")}
+      footNote={c("access.doctor.foot_note", "A CLINICIAN ACCOUNT EXISTS INSIDE A HOSPITAL TENANT. YOUR ADMINISTRATOR GRANTS IT.", { type: "rich" })}
       panel={
         <div className="grid grid-cols-3 gap-2.5">
           <Stat value={c("access.doctor.panel.1.value", "3")} label={c("access.doctor.panel.1.label", "IN QUEUE")} tone="live" />

@@ -54,7 +54,7 @@ export default function PharmacyAccessPage() {
       ]}
       submitLabel={c("access.pharmacy.submit", "Open counter")}
       alternate={{ label: c("access.pharmacy.alternate", "Counter not connected yet?"), href: "/pharmacy" }}
-      footNote={c("access.pharmacy.foot_note", "YOU SEE PRESCRIPTIONS FOR THE TENANT YOUR COUNTER SERVES, AND NOTHING BEYOND IT.")}
+      footNote={c("access.pharmacy.foot_note", "YOU SEE PRESCRIPTIONS FOR THE TENANT YOUR COUNTER SERVES, AND NOTHING BEYOND IT.", { type: "rich" })}
       panel={
         <div className="grid grid-cols-3 gap-2.5">
           <Stat value={c("access.pharmacy.panel.1.value", "12")} label={c("access.pharmacy.panel.1.label", "TO PULL")} tone="live" />

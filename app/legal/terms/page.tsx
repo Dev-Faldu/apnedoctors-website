@@ -1,56 +1,65 @@
 import type { Metadata } from "next";
 import { PageHero } from "@/components/page/PageHero";
 import { Band, SectionHead, SpecList, Note } from "@/components/page/Blocks";
+import { c, section, collection, meta } from "@/lib/content";
+import { COLLECTIONS } from "@/lib/content/schemas";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = meta("/legal/terms", {
   title: "Terms",
   description:
     "How this website should be read, and the limits of what is shown on it.",
-};
-
-const terms = [
-  { k: "What this site is", v: "Marketing and product information for ApneDoctors. It is not the product, and signing in here does not currently reach an ApneDoctors environment." },
-  { k: "Interface values", v: "Every figure shown inside a product screenshot on this site — hospitals, doctors, patients, revenue, uptime — is illustrative demo data, not a company metric or a customer's result." },
-  { k: "Named examples", v: "Hospital names, hospital codes, patient names, doctors and prescriptions shown in interfaces are fictional examples used to demonstrate the product." },
-  { k: "The QR illustration", v: "Codes shown on this site are graphics, not working hospital codes. Scanning one will not check anyone in anywhere." },
-  { k: "Clinical scope", v: "ApneDoctors AI prepares clinical context for a clinician. It is not a diagnostic device, does not provide medical advice to patients, and nothing on this site should be treated as medical advice." },
-  { k: "Service commitments", v: "Availability, support and commercial terms are set in the agreement with a hospital, not by this website." },
-];
+});
 
 export default function TermsPage() {
+  const terms = collection("legal", COLLECTIONS.legal.schema, COLLECTIONS.legal.defaults)
+    .filter((r) => r.doc === "terms" && r.group === "terms")
+    .map(({ k, v }) => ({ k, v }));
+
   return (
     <>
       <PageHero
-        eyebrow="LEGAL · TERMS"
-        title="How to read"
-        drop="this website."
-        lead="Healthcare software attracts claims it cannot support. These are the limits of what is being shown here, stated in plain language."
+        eyebrow={c("legal.terms.hero.eyebrow", "LEGAL · TERMS")}
+        title={c("legal.terms.hero.title", "How to read")}
+        drop={c("legal.terms.hero.drop", "this website.")}
+        lead={c(
+          "legal.terms.hero.lead",
+          "Healthcare software attracts claims it cannot support. These are the limits of what is being shown here, stated in plain language.",
+          { type: "rich" },
+        )}
       />
 
-      <Band tone="warm">
-        <div className="grid gap-14 lg:grid-cols-12 lg:gap-16">
-          <div className="lg:col-span-4">
-            <SectionHead eyebrow="TERMS" title="What is shown," drop="and what it means." />
-          </div>
-          <div className="lg:col-span-8">
-            <SpecList items={terms} />
-            <div className="mt-10 space-y-4">
-              <Note>
-                This page is a plain-language notice, not a completed terms of
-                service. Formal terms are being prepared with counsel and will
-                be published here.
-              </Note>
-              <Note>
-                Questions go to{" "}
-                <a href="mailto:legal@apnedoctors.in" className="mono underline underline-offset-4">
-                  legal@apnedoctors.in
-                </a>
-                .
-              </Note>
+      {section("legal.terms.terms") && (
+        <Band tone="warm">
+          <div className="grid gap-14 lg:grid-cols-12 lg:gap-16">
+            <div className="lg:col-span-4">
+              <SectionHead
+                eyebrow={c("legal.terms.terms.eyebrow", "TERMS")}
+                title={c("legal.terms.terms.title", "What is shown,")}
+                drop={c("legal.terms.terms.drop", "and what it means.")}
+              />
+            </div>
+            <div className="lg:col-span-8">
+              <SpecList items={terms} />
+              <div className="mt-10 space-y-4">
+                <Note>
+                  {c(
+                    "legal.terms.terms.note_1",
+                    "This page is a plain-language notice, not a completed terms of service. Formal terms are being prepared with counsel and will be published here.",
+                    { type: "rich" },
+                  )}
+                </Note>
+                <Note>
+                  {c("legal.terms.terms.note_2", "Questions go to")}{" "}
+                  <a href={c("legal.terms.terms.note_2_href", "mailto:legal@apnedoctors.in", { type: "url" })} className="mono underline underline-offset-4">
+                    {c("legal.terms.terms.note_2_link", "legal@apnedoctors.in")}
+                  </a>
+                  .
+                </Note>
+              </div>
             </div>
           </div>
-        </div>
-      </Band>
+        </Band>
+      )}
     </>
   );
 }

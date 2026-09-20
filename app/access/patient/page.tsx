@@ -43,7 +43,7 @@ export default function PatientAccessPage() {
       ]}
       submitLabel={c("access.patient.submit", "Verify and continue")}
       alternate={{ label: c("access.patient.alternate", "Trouble signing in?"), href: "/company/contact" }}
-      footNote={c("access.patient.foot_note", "YOUR PROFILE IS SHARED WITH A HOSPITAL ONLY WHEN YOU SCAN ITS CODE.")}
+      footNote={c("access.patient.foot_note", "YOUR PROFILE IS SHARED WITH A HOSPITAL ONLY WHEN YOU SCAN ITS CODE.", { type: "rich" })}
       panel={
         <div className="grid grid-cols-3 gap-2.5">
           <Stat value={c("access.patient.panel.1.value", "1")} label={c("access.patient.panel.1.label", "IDENTITY")} />
