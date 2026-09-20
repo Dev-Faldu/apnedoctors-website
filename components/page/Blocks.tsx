@@ -2,6 +2,7 @@ import { Link } from "@/components/Link";
 import type { ReactNode } from "react";
 import { Reveal } from "@/components/Reveal";
 import { SectionHead } from "@/components/SectionHead";
+import { Text } from "@/components/page/Text";
 
 /* The vocabulary every sub-page is written in. Each block answers one of the
    questions the brief insists on: what it does, who uses it, what comes before
@@ -72,7 +73,7 @@ export function Steps({
                 className="mt-2 block max-w-[62ch] text-[15px] leading-relaxed"
                 style={{ color: invert ? "#8494a6" : "var(--color-muted)" }}
               >
-                {it.v}
+                <Text s={it.v} />
               </span>
             </span>
           </div>
@@ -105,7 +106,7 @@ export function SpecList({
               className="max-w-[62ch] text-[15.5px] leading-relaxed"
               style={{ color: invert ? "#c3ced9" : "var(--color-ink)" }}
             >
-              {it.v}
+              <Text s={it.v} />
             </dd>
           </div>
         </Reveal>
@@ -135,7 +136,7 @@ export function FeatureGrid({
           >
             {it.code && <p className="label-sm mb-3">{it.code}</p>}
             <p className="text-[16.5px] tracking-[-0.025em]">{it.k}</p>
-            <p className="t-small mt-2.5 max-w-[40ch]">{it.v}</p>
+            <p className="t-small mt-2.5 max-w-[40ch]"><Text s={it.v} /></p>
           </div>
         </Reveal>
       ))}
@@ -225,7 +226,7 @@ export function CTABand({
                   </>
                 )}
               </h2>
-              {lead && <p className="t-lead mx-auto mt-6 max-w-[48ch]">{lead}</p>}
+              {lead && <p className="t-lead mx-auto mt-6 max-w-[48ch]"><Text s={lead} /></p>}
               <div className="mt-9 flex flex-wrap items-center justify-center gap-3">
                 {actions.map((a) => (
                   <Link
@@ -261,7 +262,7 @@ export function Note({ children }: { children: ReactNode }) {
         }}
       >
         <span className="dot dot-idle mt-2.5" aria-hidden="true" />
-        <p className="t-small">{children}</p>
+        <p className="t-small">{typeof children === "string" ? <Text s={children} /> : children}</p>
       </div>
     </Reveal>
   );

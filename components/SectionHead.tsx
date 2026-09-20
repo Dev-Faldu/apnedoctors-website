@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { Reveal } from "./Reveal";
+import { Text } from "./page/Text";
 
 /* Every chapter opens the same way: a mono eyebrow that names the node in the
    care sequence, a two-tone headline, then one paragraph of plain copy. */
@@ -50,7 +51,7 @@ export function SectionHead({
             className={`t-lead mt-6 max-w-[54ch] ${align === "center" ? "mx-auto" : ""}`}
             style={invert ? { color: "#9aa8b8" } : undefined}
           >
-            {children}
+            {typeof children === "string" ? <Text s={children} /> : children}
           </div>
         </Reveal>
       )}

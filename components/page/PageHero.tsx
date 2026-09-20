@@ -1,4 +1,5 @@
 import { Link } from "@/components/Link";
+import { Text } from "@/components/page/Text";
 import type { ReactNode } from "react";
 
 /* The opening of every page below the homepage. Light by default so the dark
@@ -78,7 +79,7 @@ export function PageHero({
                 className="t-lead mt-7 max-w-[54ch]"
                 style={deep ? { color: "#93a2b4" } : undefined}
               >
-                {lead}
+                {typeof lead === "string" ? <Text s={lead} /> : lead}
               </div>
             )}
             {actions && actions.length > 0 && (
