@@ -10074,6 +10074,278 @@
       "line": 129
     },
     {
+      "key": "platform.hq.demo.tenant_1.n",
+      "default": "City Hospital",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 8
+    },
+    {
+      "key": "platform.hq.demo.tenant_1.c",
+      "default": "HOSP-RJK-04421",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 8
+    },
+    {
+      "key": "platform.hq.demo.tenant_1.s",
+      "default": "Live",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 8
+    },
+    {
+      "key": "platform.hq.demo.tenant_1.m",
+      "default": "6 modules",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 8
+    },
+    {
+      "key": "platform.hq.demo.tenant_2.n",
+      "default": "Sterling Multispeciality",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 9
+    },
+    {
+      "key": "platform.hq.demo.tenant_2.c",
+      "default": "HOSP-AMD-01188",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 9
+    },
+    {
+      "key": "platform.hq.demo.tenant_2.s",
+      "default": "Live",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 9
+    },
+    {
+      "key": "platform.hq.demo.tenant_2.m",
+      "default": "8 modules",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 9
+    },
+    {
+      "key": "platform.roles.surface_1.code",
+      "default": "APP",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/Roles.tsx",
+      "line": 9
+    },
+    {
+      "key": "platform.hq.demo.tenant_3.n",
+      "default": "Aarogya Clinic Network",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 10
+    },
+    {
+      "key": "platform.hq.demo.tenant_3.c",
+      "default": "HOSP-SUR-07734",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 10
+    },
+    {
+      "key": "platform.hq.demo.tenant_3.s",
+      "default": "Provisioning",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 10
+    },
+    {
+      "key": "platform.hq.demo.tenant_3.m",
+      "default": "4 modules",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 10
+    },
+    {
+      "key": "platform.roles.surface_1.name",
+      "default": "ApneDoctors",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/Roles.tsx",
+      "line": 10
+    },
+    {
+      "key": "platform.hq.demo.tenant_4.n",
+      "default": "Vatsalya Womens",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 11
+    },
+    {
+      "key": "platform.hq.demo.tenant_4.c",
+      "default": "HOSP-BRD-02290",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 11
+    },
+    {
+      "key": "platform.hq.demo.tenant_4.s",
+      "default": "Config review",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 11
+    },
+    {
+      "key": "platform.hq.demo.tenant_4.m",
+      "default": "5 modules",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 11
+    },
+    {
+      "key": "platform.roles.surface_1.who",
+      "default": "Patients",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/Roles.tsx",
+      "line": 11
+    },
+    {
+      "key": "platform.roles.surface_1.line",
+      "default": "Identity, check-in, queue, consultation, prescriptions and a record that stays theirs.",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/Roles.tsx",
+      "line": 12
+    },
+    {
+      "key": "platform.os.demo.sidebar_1.g",
+      "default": "FLOOR",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 13
+    },
+    {
+      "key": "platform.os.demo.sidebar_1.item_1",
+      "default": "Overview",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 13
+    },
+    {
+      "key": "platform.os.demo.sidebar_1.item_2",
+      "default": "Live map",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 13
+    },
+    {
+      "key": "platform.os.demo.sidebar_1.item_3",
+      "default": "Queue",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 13
+    },
+    {
+      "key": "platform.os.demo.sidebar_1.item_4",
+      "default": "Admissions",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 13
+    },
+    {
+      "key": "platform.os.demo.sidebar_2.g",
+      "default": "PEOPLE",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 14
+    },
+    {
+      "key": "platform.os.demo.sidebar_2.item_1",
+      "default": "Doctors",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 14
+    },
+    {
+      "key": "platform.os.demo.sidebar_2.item_2",
+      "default": "Staff",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 14
+    },
+    {
+      "key": "platform.os.demo.sidebar_2.item_3",
+      "default": "Departments",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 14
+    },
+    {
+      "key": "platform.hq.demo.provisioning_1",
+      "default": "Requirements captured",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 15
+    },
+    {
+      "key": "platform.os.demo.sidebar_3.g",
+      "default": "REVENUE",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 15
+    },
+    {
+      "key": "platform.os.demo.sidebar_3.item_1",
+      "default": "Billing",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 15
+    },
+    {
+      "key": "platform.os.demo.sidebar_3.item_2",
+      "default": "Invoices",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 15
+    },
+    {
+      "key": "platform.os.demo.sidebar_3.item_3",
+      "default": "Claims",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 15
+    },
+    {
       "key": "global.nav.signin",
       "default": "Sign in",
       "type": "text",
@@ -10087,6 +10359,54 @@
       "type": "text",
       "route": "global",
       "file": "components/home/Closing.tsx",
+      "line": 16
+    },
+    {
+      "key": "platform.hq.demo.provisioning_2",
+      "default": "Modules selected",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 16
+    },
+    {
+      "key": "platform.os.demo.sidebar_4.g",
+      "default": "MODULES",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 16
+    },
+    {
+      "key": "platform.os.demo.sidebar_4.item_1",
+      "default": "ApneMeds",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 16
+    },
+    {
+      "key": "platform.os.demo.sidebar_4.item_2",
+      "default": "Reception",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 16
+    },
+    {
+      "key": "platform.os.demo.sidebar_4.item_3",
+      "default": "Configuration",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 16
+    },
+    {
+      "key": "platform.roles.surface_2.code",
+      "default": "DOC",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/Roles.tsx",
       "line": 16
     },
     {
@@ -10106,6 +10426,22 @@
       "line": 17
     },
     {
+      "key": "platform.hq.demo.provisioning_3",
+      "default": "Tenant created",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 17
+    },
+    {
+      "key": "platform.roles.surface_2.name",
+      "default": "ApneDoc",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/Roles.tsx",
+      "line": 17
+    },
+    {
       "key": "global.nav.menu",
       "default": "Menu",
       "type": "text",
@@ -10122,12 +10458,44 @@
       "line": 18
     },
     {
+      "key": "platform.hq.demo.provisioning_4",
+      "default": "Roles & permissions",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 18
+    },
+    {
+      "key": "platform.roles.surface_2.who",
+      "default": "Doctors",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/Roles.tsx",
+      "line": 18
+    },
+    {
       "key": "global.nav.overview",
       "default": "Overview",
       "type": "text",
       "route": "global",
       "file": "components/NavServer.tsx",
       "line": 18
+    },
+    {
+      "key": "platform.hq.demo.provisioning_5",
+      "default": "Credentials issued",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 19
+    },
+    {
+      "key": "platform.roles.surface_2.line",
+      "default": "The clinical workstation. Queue, prepared brief, history, consultation, prescription.",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/Roles.tsx",
+      "line": 19
     },
     {
       "key": "global.nav.access_heading",
@@ -10138,11 +10506,91 @@
       "line": 19
     },
     {
+      "key": "platform.hq.demo.provisioning_6",
+      "default": "Go live",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 20
+    },
+    {
+      "key": "platform.os.demo.kpi_1.v",
+      "default": "127",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 20
+    },
+    {
+      "key": "platform.os.demo.kpi_1.k",
+      "default": "ADMITTED",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 20
+    },
+    {
+      "key": "platform.os.demo.kpi_1.d",
+      "default": "+8 today",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 20
+    },
+    {
+      "key": "platform.os.demo.kpi_2.v",
+      "default": "23",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 21
+    },
+    {
+      "key": "platform.os.demo.kpi_2.k",
+      "default": "IN QUEUE",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 21
+    },
+    {
+      "key": "platform.os.demo.kpi_2.d",
+      "default": "avg 14 min",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 21
+    },
+    {
       "key": "global.closing.access_cta",
       "default": "All access routes",
       "type": "text",
       "route": "global",
       "file": "components/home/Closing.tsx",
+      "line": 22
+    },
+    {
+      "key": "platform.os.demo.kpi_3.v",
+      "default": "8",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 22
+    },
+    {
+      "key": "platform.os.demo.kpi_3.k",
+      "default": "IN SURGERY",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 22
+    },
+    {
+      "key": "platform.os.demo.kpi_3.d",
+      "default": "2 theatres",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
       "line": 22
     },
     {
@@ -10154,11 +10602,91 @@
       "line": 23
     },
     {
+      "key": "platform.os.demo.kpi_4.v",
+      "default": "94%",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 23
+    },
+    {
+      "key": "platform.os.demo.kpi_4.k",
+      "default": "SLOT USE",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 23
+    },
+    {
+      "key": "platform.os.demo.kpi_4.d",
+      "default": "+3.1% wk",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 23
+    },
+    {
+      "key": "platform.roles.surface_3.code",
+      "default": "OS",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/Roles.tsx",
+      "line": 23
+    },
+    {
       "key": "global.footer.legal_terms",
       "default": "Terms",
       "type": "text",
       "route": "global",
       "file": "components/Footer.tsx",
+      "line": 24
+    },
+    {
+      "key": "platform.hq.demo.stat_1.v",
+      "default": "99.9%",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 24
+    },
+    {
+      "key": "platform.hq.demo.stat_1.k",
+      "default": "PLATFORM UPTIME",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 24
+    },
+    {
+      "key": "platform.os.demo.kpi_5.v",
+      "default": "₹47K",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 24
+    },
+    {
+      "key": "platform.os.demo.kpi_5.k",
+      "default": "BILLED TODAY",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 24
+    },
+    {
+      "key": "platform.os.demo.kpi_5.d",
+      "default": "demo value",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 24
+    },
+    {
+      "key": "platform.roles.surface_3.name",
+      "default": "ApneDoctors OS",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/Roles.tsx",
       "line": 24
     },
     {
@@ -10170,12 +10698,164 @@
       "line": 25
     },
     {
+      "key": "platform.hq.demo.stat_2.v",
+      "default": "02",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 25
+    },
+    {
+      "key": "platform.hq.demo.stat_2.k",
+      "default": "OPEN INCIDENTS",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 25
+    },
+    {
+      "key": "platform.os.demo.kpi_6.v",
+      "default": "02",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 25
+    },
+    {
+      "key": "platform.os.demo.kpi_6.k",
+      "default": "NEEDS ATTENTION",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 25
+    },
+    {
+      "key": "platform.os.demo.kpi_6.d",
+      "default": "stock + one no-show",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 25
+    },
+    {
+      "key": "platform.roles.surface_3.who",
+      "default": "Hospitals",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/Roles.tsx",
+      "line": 25
+    },
+    {
+      "key": "platform.hq.demo.stat_3.v",
+      "default": "1.2M",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 26
+    },
+    {
+      "key": "platform.hq.demo.stat_3.k",
+      "default": "EVENTS TODAY",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 26
+    },
+    {
+      "key": "platform.roles.surface_3.line",
+      "default": "The command bridge for the building — patient flow, staff, pharmacy, billing, operations.",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/Roles.tsx",
+      "line": 26
+    },
+    {
+      "key": "platform.os.demo.decision_1.k",
+      "default": "Stock",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 29
+    },
+    {
+      "key": "platform.os.demo.decision_1.v",
+      "default": "Insulin below reorder point",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 29
+    },
+    {
+      "key": "platform.os.demo.decision_2.k",
+      "default": "Rostering",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 30
+    },
+    {
+      "key": "platform.os.demo.decision_2.v",
+      "default": "Cardiology unstaffed 16:00–18:00",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 30
+    },
+    {
+      "key": "platform.roles.surface_4.code",
+      "default": "RX",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/Roles.tsx",
+      "line": 30
+    },
+    {
       "key": "global.seo.title",
       "default": "ApneDoctors — The connected operating layer for healthcare",
       "type": "text",
       "route": "global",
       "file": "app/layout.tsx",
       "line": 31
+    },
+    {
+      "key": "platform.os.demo.decision_3.k",
+      "default": "Access",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 31
+    },
+    {
+      "key": "platform.os.demo.decision_3.v",
+      "default": "2 pending staff invitations",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 31
+    },
+    {
+      "key": "platform.roles.surface_4.name",
+      "default": "ApneMeds",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/Roles.tsx",
+      "line": 31
+    },
+    {
+      "key": "platform.roles.surface_4.who",
+      "default": "Pharmacies",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/Roles.tsx",
+      "line": 32
+    },
+    {
+      "key": "platform.roles.surface_4.line",
+      "default": "The counter. Prescriptions arrive verified, stock is checked, dispensing is logged.",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/Roles.tsx",
+      "line": 33
     },
     {
       "key": "global.seo.description",
@@ -10186,12 +10866,228 @@
       "line": 35
     },
     {
+      "key": "platform.roles.surface_5.code",
+      "default": "HQ",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/Roles.tsx",
+      "line": 37
+    },
+    {
+      "key": "platform.roles.surface_5.name",
+      "default": "ApneDoctors HQ",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/Roles.tsx",
+      "line": 38
+    },
+    {
       "key": "global.seo.site_name",
       "default": "ApneDoctors",
       "type": "text",
       "route": "global",
       "file": "app/layout.tsx",
       "line": 39
+    },
+    {
+      "key": "platform.roles.surface_5.who",
+      "default": "ApneDoctors",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/Roles.tsx",
+      "line": 39
+    },
+    {
+      "key": "platform.os.demo.eyebrow",
+      "default": "APNEDOCTORS OS · HOSPITALS",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 40
+    },
+    {
+      "key": "platform.roles.surface_5.line",
+      "default": "Our own control plane. Hospitals are provisioned, configured and operated from here.",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/Roles.tsx",
+      "line": 40
+    },
+    {
+      "key": "platform.os.demo.title",
+      "default": "Your hospital,",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 42
+    },
+    {
+      "key": "platform.os.demo.drop",
+      "default": "running as one system.",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 43
+    },
+    {
+      "key": "platform.os.demo.lead",
+      "default": "Reception, doctors, pharmacy, billing and administration usually run as separate software with a person in between. ApneDoctors OS is one environment where the patient who checked in at the door is the same record the doctor opens, the counter dispenses against, and finance bills.",
+      "type": "rich",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 45
+    },
+    {
+      "key": "platform.roles.eyebrow",
+      "default": "ONE PLATFORM · FIVE SURFACES",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/Roles.tsx",
+      "line": 51
+    },
+    {
+      "key": "platform.hq.demo.eyebrow",
+      "default": "APNEDOCTORS HQ · INTERNAL",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 52
+    },
+    {
+      "key": "platform.roles.title",
+      "default": "Not five products.",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/Roles.tsx",
+      "line": 52
+    },
+    {
+      "key": "platform.roles.drop",
+      "default": "Five ways in.",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/Roles.tsx",
+      "line": 53
+    },
+    {
+      "key": "platform.hq.demo.title",
+      "default": "One control plane.",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 54
+    },
+    {
+      "key": "platform.os.demo.cta",
+      "default": "For hospitals",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 54
+    },
+    {
+      "key": "platform.hq.demo.drop",
+      "default": "Every hospital.",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 55
+    },
+    {
+      "key": "platform.roles.lead",
+      "default": "A pharmacist and a hospital administrator are looking at the same prescription from two ends of the same system. What changes between them is the surface, the permissions and the work — never the underlying record.",
+      "type": "rich",
+      "route": "global",
+      "file": "components/home/Roles.tsx",
+      "line": 55
+    },
+    {
+      "key": "platform.hq.demo.lead",
+      "default": "HQ is ours, not the hospital’s. It is where a hospital becomes a tenant: requirements captured, modules chosen, environment provisioned, roles set, credentials issued. Once a hospital is live, HQ is how we keep the network healthy — and nothing more than that.",
+      "type": "rich",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 58
+    },
+    {
+      "key": "platform.os.demo.context",
+      "default": "CITY HOSPITAL · RAJKOT · COMMAND BRIDGE",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 67
+    },
+    {
+      "key": "platform.hq.demo.fact_1.k",
+      "default": "Operates",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 68
+    },
+    {
+      "key": "platform.hq.demo.fact_1.v",
+      "default": "Provisioning, configuration, platform health",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 68
+    },
+    {
+      "key": "platform.hq.demo.fact_2.k",
+      "default": "Separate from",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 69
+    },
+    {
+      "key": "platform.hq.demo.fact_2.v",
+      "default": "Every hospital's own environment",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 69
+    },
+    {
+      "key": "platform.os.demo.status",
+      "default": "Tenant active",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 69
+    },
+    {
+      "key": "platform.hq.demo.fact_3.k",
+      "default": "Records",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 70
+    },
+    {
+      "key": "platform.hq.demo.fact_3.v",
+      "default": "Administrative action, with an audit trail",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 70
+    },
+    {
+      "key": "platform.os.demo.tenant_code",
+      "default": "HOSP-RJK-04421",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 71
+    },
+    {
+      "key": "platform.hq.demo.cta",
+      "default": "Inside the control plane",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 76
     },
     {
       "key": "global.closing.eyebrow",
@@ -10258,6 +11154,14 @@
       "line": 96
     },
     {
+      "key": "platform.hq.demo.context",
+      "default": "MISSION CONTROL · TIER 0",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 97
+    },
+    {
       "key": "global.closing.footnote",
       "default": "DOCTORS AND PHARMACIES CAN JOIN DIRECTLY · SEE ACCESS ABOVE",
       "type": "text",
@@ -10272,6 +11176,14 @@
       "route": "global",
       "file": "components/Footer.tsx",
       "line": 102
+    },
+    {
+      "key": "platform.hq.demo.status",
+      "default": "Network stable",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 104
     },
     {
       "key": "global.skip_link",
@@ -10290,12 +11202,60 @@
       "line": 112
     },
     {
+      "key": "platform.hq.demo.network_label",
+      "default": "HOSPITAL NETWORK",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 114
+    },
+    {
+      "key": "platform.os.demo.vitals_label",
+      "default": "HOSPITAL VITALS · REAL-TIME",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 115
+    },
+    {
+      "key": "platform.hq.demo.network_footnote",
+      "default": "ILLUSTRATIVE TENANTS · NOT CUSTOMERS",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 158
+    },
+    {
       "key": "global.footer.copyright_name",
       "default": "APNEDOCTORS",
       "type": "text",
       "route": "global",
       "file": "components/Footer.tsx",
       "line": 159
+    },
+    {
+      "key": "platform.os.demo.flow_title",
+      "default": "Patient flow",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 162
+    },
+    {
+      "key": "platform.os.demo.flow_range",
+      "default": "08:00 → 20:00",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 163
+    },
+    {
+      "key": "platform.hq.demo.provisioning_label",
+      "default": "PROVISIONING · SUR-07734",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 164
     },
     {
       "key": "global.footer.disclaimer",
@@ -10312,6 +11272,54 @@
       "route": "global",
       "file": "components/Footer.tsx",
       "line": 197
+    },
+    {
+      "key": "platform.os.demo.flow_peak",
+      "default": "PEAK 11:20 · 41 WAITING",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 204
+    },
+    {
+      "key": "platform.os.demo.flow_footnote",
+      "default": "DEMO VALUES",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 208
+    },
+    {
+      "key": "platform.os.demo.decisions_label",
+      "default": "NEEDS A DECISION",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 214
+    },
+    {
+      "key": "platform.os.demo.decision_act",
+      "default": "Act",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 221
+    },
+    {
+      "key": "platform.os.demo.decision_review",
+      "default": "Review",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/HospitalOS.tsx",
+      "line": 221
+    },
+    {
+      "key": "platform.hq.demo.footnote",
+      "default": "ALL FIGURES ON THIS SURFACE ARE DEMO INTERFACE VALUES.",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 239
     }
   ],
   "sections": [

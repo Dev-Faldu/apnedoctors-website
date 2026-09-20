@@ -1,60 +1,62 @@
 import { Link } from "@/components/Link";
 import { Reveal } from "@/components/Reveal";
 import { SectionHead } from "@/components/SectionHead";
-
-const surfaces = [
-  {
-    code: "APP",
-    name: "ApneDoctors",
-    who: "Patients",
-    line: "Identity, check-in, queue, consultation, prescriptions and a record that stays theirs.",
-    href: "/platform/patient-app",
-  },
-  {
-    code: "DOC",
-    name: "ApneDoc",
-    who: "Doctors",
-    line: "The clinical workstation. Queue, prepared brief, history, consultation, prescription.",
-    href: "/platform/doctor-console",
-  },
-  {
-    code: "OS",
-    name: "ApneDoctors OS",
-    who: "Hospitals",
-    line: "The command bridge for the building — patient flow, staff, pharmacy, billing, operations.",
-    href: "/platform/os",
-  },
-  {
-    code: "RX",
-    name: "ApneMeds",
-    who: "Pharmacies",
-    line: "The counter. Prescriptions arrive verified, stock is checked, dispensing is logged.",
-    href: "/platform/apnemeds",
-  },
-  {
-    code: "HQ",
-    name: "ApneDoctors HQ",
-    who: "ApneDoctors",
-    line: "Our own control plane. Hospitals are provisioned, configured and operated from here.",
-    href: "/platform/hq",
-  },
-];
+import { c } from "@/lib/content";
 
 export function Roles() {
+  const surfaces = [
+    {
+      code: c("platform.roles.surface_1.code", "APP"),
+      name: c("platform.roles.surface_1.name", "ApneDoctors"),
+      who: c("platform.roles.surface_1.who", "Patients"),
+      line: c("platform.roles.surface_1.line", "Identity, check-in, queue, consultation, prescriptions and a record that stays theirs."),
+      href: "/platform/patient-app",
+    },
+    {
+      code: c("platform.roles.surface_2.code", "DOC"),
+      name: c("platform.roles.surface_2.name", "ApneDoc"),
+      who: c("platform.roles.surface_2.who", "Doctors"),
+      line: c("platform.roles.surface_2.line", "The clinical workstation. Queue, prepared brief, history, consultation, prescription."),
+      href: "/platform/doctor-console",
+    },
+    {
+      code: c("platform.roles.surface_3.code", "OS"),
+      name: c("platform.roles.surface_3.name", "ApneDoctors OS"),
+      who: c("platform.roles.surface_3.who", "Hospitals"),
+      line: c("platform.roles.surface_3.line", "The command bridge for the building — patient flow, staff, pharmacy, billing, operations."),
+      href: "/platform/os",
+    },
+    {
+      code: c("platform.roles.surface_4.code", "RX"),
+      name: c("platform.roles.surface_4.name", "ApneMeds"),
+      who: c("platform.roles.surface_4.who", "Pharmacies"),
+      line: c("platform.roles.surface_4.line", "The counter. Prescriptions arrive verified, stock is checked, dispensing is logged."),
+      href: "/platform/apnemeds",
+    },
+    {
+      code: c("platform.roles.surface_5.code", "HQ"),
+      name: c("platform.roles.surface_5.name", "ApneDoctors HQ"),
+      who: c("platform.roles.surface_5.who", "ApneDoctors"),
+      line: c("platform.roles.surface_5.line", "Our own control plane. Hospitals are provisioned, configured and operated from here."),
+      href: "/platform/hq",
+    },
+  ];
+
   return (
     <section className="section" style={{ background: "var(--color-warm)" }}>
       <div className="container-ad">
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-5">
             <SectionHead
-              eyebrow="ONE PLATFORM · FIVE SURFACES"
-              title="Not five products."
-              drop="Five ways in."
+              eyebrow={c("platform.roles.eyebrow", "ONE PLATFORM · FIVE SURFACES")}
+              title={c("platform.roles.title", "Not five products.")}
+              drop={c("platform.roles.drop", "Five ways in.")}
             >
-              A pharmacist and a hospital administrator are looking at the same
-              prescription from two ends of the same system. What changes
-              between them is the surface, the permissions and the work —
-              never the underlying record.
+              {c(
+                "platform.roles.lead",
+                "A pharmacist and a hospital administrator are looking at the same prescription from two ends of the same system. What changes between them is the surface, the permissions and the work — never the underlying record.",
+                { type: "rich" },
+              )}
             </SectionHead>
           </div>
 

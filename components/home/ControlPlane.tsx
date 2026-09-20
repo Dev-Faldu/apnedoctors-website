@@ -1,24 +1,31 @@
 import { Link } from "@/components/Link";
 import { Reveal } from "@/components/Reveal";
 import { SectionHead, FactRow } from "@/components/SectionHead";
-
-const tenants = [
-  { n: "City Hospital", c: "HOSP-RJK-04421", s: "Live", tone: "vital", m: "6 modules" },
-  { n: "Sterling Multispeciality", c: "HOSP-AMD-01188", s: "Live", tone: "vital", m: "8 modules" },
-  { n: "Aarogya Clinic Network", c: "HOSP-SUR-07734", s: "Provisioning", tone: "live", m: "4 modules" },
-  { n: "Vatsalya Womens", c: "HOSP-BRD-02290", s: "Config review", tone: "alert", m: "5 modules" },
-];
-
-const provisioning = [
-  ["Requirements captured", "done"],
-  ["Modules selected", "done"],
-  ["Tenant created", "done"],
-  ["Roles & permissions", "active"],
-  ["Credentials issued", "idle"],
-  ["Go live", "idle"],
-];
+import { c } from "@/lib/content";
 
 export function ControlPlane() {
+  const tenants = [
+    { n: c("platform.hq.demo.tenant_1.n", "City Hospital"), c: c("platform.hq.demo.tenant_1.c", "HOSP-RJK-04421"), s: c("platform.hq.demo.tenant_1.s", "Live"), tone: "vital", m: c("platform.hq.demo.tenant_1.m", "6 modules") },
+    { n: c("platform.hq.demo.tenant_2.n", "Sterling Multispeciality"), c: c("platform.hq.demo.tenant_2.c", "HOSP-AMD-01188"), s: c("platform.hq.demo.tenant_2.s", "Live"), tone: "vital", m: c("platform.hq.demo.tenant_2.m", "8 modules") },
+    { n: c("platform.hq.demo.tenant_3.n", "Aarogya Clinic Network"), c: c("platform.hq.demo.tenant_3.c", "HOSP-SUR-07734"), s: c("platform.hq.demo.tenant_3.s", "Provisioning"), tone: "live", m: c("platform.hq.demo.tenant_3.m", "4 modules") },
+    { n: c("platform.hq.demo.tenant_4.n", "Vatsalya Womens"), c: c("platform.hq.demo.tenant_4.c", "HOSP-BRD-02290"), s: c("platform.hq.demo.tenant_4.s", "Config review"), tone: "alert", m: c("platform.hq.demo.tenant_4.m", "5 modules") },
+  ];
+
+  const provisioning = [
+    [c("platform.hq.demo.provisioning_1", "Requirements captured"), "done"],
+    [c("platform.hq.demo.provisioning_2", "Modules selected"), "done"],
+    [c("platform.hq.demo.provisioning_3", "Tenant created"), "done"],
+    [c("platform.hq.demo.provisioning_4", "Roles & permissions"), "active"],
+    [c("platform.hq.demo.provisioning_5", "Credentials issued"), "idle"],
+    [c("platform.hq.demo.provisioning_6", "Go live"), "idle"],
+  ];
+
+  const stats = [
+    [c("platform.hq.demo.stat_1.v", "99.9%"), c("platform.hq.demo.stat_1.k", "PLATFORM UPTIME")],
+    [c("platform.hq.demo.stat_2.v", "02"), c("platform.hq.demo.stat_2.k", "OPEN INCIDENTS")],
+    [c("platform.hq.demo.stat_3.v", "1.2M"), c("platform.hq.demo.stat_3.k", "EVENTS TODAY")],
+  ];
+
   return (
     <section
       id="hq"
@@ -42,31 +49,31 @@ export function ControlPlane() {
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-5">
             <SectionHead
-              eyebrow="APNEDOCTORS HQ · INTERNAL"
+              eyebrow={c("platform.hq.demo.eyebrow", "APNEDOCTORS HQ · INTERNAL")}
               dot="live"
-              title="One control plane."
-              drop="Every hospital."
+              title={c("platform.hq.demo.title", "One control plane.")}
+              drop={c("platform.hq.demo.drop", "Every hospital.")}
               invert
             >
-              HQ is ours, not the hospital&rsquo;s. It is where a hospital
-              becomes a tenant: requirements captured, modules chosen,
-              environment provisioned, roles set, credentials issued. Once a
-              hospital is live, HQ is how we keep the network healthy — and
-              nothing more than that.
+              {c(
+                "platform.hq.demo.lead",
+                "HQ is ours, not the hospital’s. It is where a hospital becomes a tenant: requirements captured, modules chosen, environment provisioned, roles set, credentials issued. Once a hospital is live, HQ is how we keep the network healthy — and nothing more than that.",
+                { type: "rich" },
+              )}
             </SectionHead>
 
             <FactRow
               invert
               items={[
-                { k: "Operates", v: "Provisioning, configuration, platform health" },
-                { k: "Separate from", v: "Every hospital's own environment" },
-                { k: "Records", v: "Administrative action, with an audit trail" },
+                { k: c("platform.hq.demo.fact_1.k", "Operates"), v: c("platform.hq.demo.fact_1.v", "Provisioning, configuration, platform health") },
+                { k: c("platform.hq.demo.fact_2.k", "Separate from"), v: c("platform.hq.demo.fact_2.v", "Every hospital's own environment") },
+                { k: c("platform.hq.demo.fact_3.k", "Records"), v: c("platform.hq.demo.fact_3.v", "Administrative action, with an audit trail") },
               ]}
             />
 
             <Reveal delay={220}>
               <Link href="/platform/hq" className="btn btn-invert-ghost mt-10">
-                Inside the control plane
+                {c("platform.hq.demo.cta", "Inside the control plane")}
                 <span aria-hidden="true" style={{ color: "#68788c" }}>→</span>
               </Link>
             </Reveal>
@@ -87,14 +94,14 @@ export function ControlPlane() {
                   style={{ borderColor: "rgba(255,255,255,0.08)" }}
                 >
                   <p className="label" style={{ color: "#68788c" }}>
-                    MISSION CONTROL · TIER 0
+                    {c("platform.hq.demo.context", "MISSION CONTROL · TIER 0")}
                   </p>
                   <span
                     className="badge"
                     style={{ background: "rgba(23,176,200,0.12)", color: "#4fc9dd" }}
                   >
                     <span className="dot dot-live" aria-hidden="true" />
-                    Network stable
+                    {c("platform.hq.demo.status", "Network stable")}
                   </span>
                 </div>
 
@@ -104,7 +111,7 @@ export function ControlPlane() {
                     style={{ borderRight: "1px solid rgba(255,255,255,0.08)" }}
                   >
                     <p className="label mb-5" style={{ color: "#5d6d80" }}>
-                      HOSPITAL NETWORK
+                      {c("platform.hq.demo.network_label", "HOSPITAL NETWORK")}
                     </p>
                     <ul className="space-y-2">
                       {tenants.map((t) => (
@@ -148,13 +155,13 @@ export function ControlPlane() {
                       ))}
                     </ul>
                     <p className="mono mt-5 text-[11px]" style={{ color: "#4a5868" }}>
-                      ILLUSTRATIVE TENANTS · NOT CUSTOMERS
+                      {c("platform.hq.demo.network_footnote", "ILLUSTRATIVE TENANTS · NOT CUSTOMERS")}
                     </p>
                   </div>
 
                   <div className="px-5 py-6 sm:col-span-2">
                     <p className="label mb-5" style={{ color: "#5d6d80" }}>
-                      PROVISIONING · SUR-07734
+                      {c("platform.hq.demo.provisioning_label", "PROVISIONING · SUR-07734")}
                     </p>
                     <ol className="space-y-0">
                       {provisioning.map(([k, s], i) => (
@@ -203,11 +210,7 @@ export function ControlPlane() {
                   className="grid grid-cols-3 border-t"
                   style={{ borderColor: "rgba(255,255,255,0.08)" }}
                 >
-                  {[
-                    ["99.9%", "PLATFORM UPTIME"],
-                    ["02", "OPEN INCIDENTS"],
-                    ["1.2M", "EVENTS TODAY"],
-                  ].map(([v, k], i) => (
+                  {stats.map(([v, k], i) => (
                     <div
                       key={k}
                       className="px-5 py-5"
@@ -233,7 +236,7 @@ export function ControlPlane() {
 
             <Reveal delay={160}>
               <p className="mono mt-5 text-[11px]" style={{ color: "#4a5868" }}>
-                ALL FIGURES ON THIS SURFACE ARE DEMO INTERFACE VALUES.
+                {c("platform.hq.demo.footnote", "ALL FIGURES ON THIS SURFACE ARE DEMO INTERFACE VALUES.")}
               </p>
             </Reveal>
           </div>
