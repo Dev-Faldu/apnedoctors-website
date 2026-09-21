@@ -74,6 +74,17 @@ for (const page of pages) {
   }
 }
 
+/* 4. The admin is hidden: never in the sitemap, and every exported admin
+      page carries noindex. */
+const sitemap = readFileSync(join(ROOT, "sitemap.xml"), "utf8");
+if (/\/admin\//.test(sitemap)) failures.push("sitemap.xml lists /admin/");
+if (existsSync(join(ROOT, "admin", "index.html"))) {
+  const admin = readFileSync(join(ROOT, "admin", "index.html"), "utf8");
+  if (!/name="robots" content="noindex/.test(admin)) failures.push("admin/index.html lacks noindex");
+}
+/* 5. No form falls back to mailto. */
+for (const p of pages) if (/action="mailto:|href="mailto:[^"]*\?subject=/.test(readFileSync(p, "utf8"))) failures.push(`${p}: mailto form`);
+
 console.log(`Checked ${pages.length} pages in ${ROOT}/`);
 
 if (failures.length) {
