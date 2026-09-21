@@ -3,6 +3,7 @@ import { PageHero } from "@/components/page/PageHero";
 import { Band, SectionHead, CTABand } from "@/components/page/Blocks";
 import { PersonCard } from "@/components/page/PersonCard";
 import { Reveal } from "@/components/Reveal";
+import { Text } from "@/components/page/Text";
 import { c, section, collection, meta } from "@/lib/content";
 import { COLLECTIONS } from "@/lib/content/schemas";
 
@@ -91,7 +92,7 @@ export default function TeamPage() {
                       </span>
                       <span>
                         <span className="block text-[17px] tracking-[-0.025em]">{k}</span>
-                        <span className="t-small mt-2 block max-w-[54ch]">{v}</span>
+                        <span className="t-small mt-2 block max-w-[54ch]"><Text s={v} /></span>
                       </span>
                     </div>
                   </Reveal>

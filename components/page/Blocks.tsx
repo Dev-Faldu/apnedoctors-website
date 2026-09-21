@@ -136,7 +136,9 @@ export function FeatureGrid({
           >
             {it.code && <p className="label-sm mb-3">{it.code}</p>}
             <p className="text-[16.5px] tracking-[-0.025em]">{it.k}</p>
-            <p className="t-small mt-2.5 max-w-[40ch]"><Text s={it.v} /></p>
+            {/* A <div>, not a <p>: the body is a rich field and <Rich> emits
+                block children, which the HTML parser would split a <p> around. */}
+            <div className="t-small mt-2.5 max-w-[40ch]"><Text s={it.v} /></div>
           </div>
         </Reveal>
       ))}
@@ -226,7 +228,7 @@ export function CTABand({
                   </>
                 )}
               </h2>
-              {lead && <p className="t-lead mx-auto mt-6 max-w-[48ch]"><Text s={lead} /></p>}
+              {lead && <div className="t-lead mx-auto mt-6 max-w-[48ch]"><Text s={lead} /></div>}
               <div className="mt-9 flex flex-wrap items-center justify-center gap-3">
                 {actions.map((a) => (
                   <Link
@@ -262,7 +264,7 @@ export function Note({ children }: { children: ReactNode }) {
         }}
       >
         <span className="dot dot-idle mt-2.5" aria-hidden="true" />
-        <p className="t-small">{typeof children === "string" ? <Text s={children} /> : children}</p>
+        <div className="t-small">{typeof children === "string" ? <Text s={children} /> : children}</div>
       </div>
     </Reveal>
   );

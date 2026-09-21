@@ -1,4 +1,5 @@
 import { Link } from "@/components/Link";
+import { Text } from "@/components/page/Text";
 import { c } from "@/lib/content";
 
 export default function NotFound() {
@@ -19,13 +20,15 @@ export default function NotFound() {
             <br />
             <span className="t-drop">{c("not_found.drop", "on the platform.")}</span>
           </h1>
-          <p className="t-lead mx-auto mt-6 max-w-[42ch]">
-            {c(
-              "not_found.lead",
-              "The address does not resolve to anything we serve. It may have moved, or it may not have been built yet.",
-              { type: "rich" },
-            )}
-          </p>
+          <div className="t-lead mx-auto mt-6 max-w-[42ch]">
+            <Text
+              s={c(
+                "not_found.lead",
+                "The address does not resolve to anything we serve. It may have moved, or it may not have been built yet.",
+                { type: "rich" },
+              )}
+            />
+          </div>
           <div className="mt-9 flex flex-wrap items-center justify-center gap-3">
             <Link href="/" className="btn btn-primary">
               {c("not_found.cta_primary", "Back to the homepage")}

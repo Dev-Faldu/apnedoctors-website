@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Link } from "@/components/Link";
+import { Text } from "@/components/page/Text";
 import { c, meta } from "@/lib/content";
 
 /* The offline route never carried its own description: the fallback below
@@ -28,13 +29,15 @@ export default function OfflinePage() {
             <br />
             <span className="t-drop">{c("offline.drop", "This page needs the network.")}</span>
           </h1>
-          <p className="t-lead mx-auto mt-6 max-w-[44ch]">
-            {c(
-              "offline.lead",
-              "Pages you have already opened are still available. This one has not been loaded on this device yet, so there is nothing held for it.",
-              { type: "rich" },
-            )}
-          </p>
+          <div className="t-lead mx-auto mt-6 max-w-[44ch]">
+            <Text
+              s={c(
+                "offline.lead",
+                "Pages you have already opened are still available. This one has not been loaded on this device yet, so there is nothing held for it.",
+                { type: "rich" },
+              )}
+            />
+          </div>
           <div className="mt-9 flex flex-wrap items-center justify-center gap-3">
             <Link href="/" className="btn btn-primary">
               {c("offline.cta_primary", "Go to the homepage")}

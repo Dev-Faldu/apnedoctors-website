@@ -4,6 +4,7 @@ import { PageHero } from "@/components/page/PageHero";
 import { Band, SectionHead, Note } from "@/components/page/Blocks";
 import { InquiryForm } from "@/components/page/InquiryForm";
 import { Reveal } from "@/components/Reveal";
+import { Text } from "@/components/page/Text";
 import { c, section, meta } from "@/lib/content";
 
 export const metadata: Metadata = meta("/company/contact", {
@@ -162,7 +163,7 @@ export default function ContactPage() {
                       {r.code}
                     </span>
                     <p className="t-h3 mt-5">{r.k}</p>
-                    <p className="t-small mt-2.5">{r.v}</p>
+                    <div className="t-small mt-2.5"><Text s={r.v} /></div>
                   </div>
                   <Link
                     href={r.action.href}
