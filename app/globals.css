@@ -686,6 +686,30 @@ label:hover .tenant-pencil {
   }
 }
 
+/* ============================================================================
+   CONTROL ROOM — the /admin/ surface borrows the tokens and nothing else
+   ==========================================================================*/
+
+/* The admin layout marks its root with `data-admin`; the root layout renders
+   the public header (which carries the announcement strip) and footer as
+   siblings of <main>. Hiding them from CSS keeps it a pure render concern —
+   no pathname check in a client component, so nothing flashes before
+   hydration and the public chrome is never even laid out. */
+body:has([data-admin]) > header,
+body:has([data-admin]) > footer {
+  display: none;
+}
+
+/* <main> inherits the banner offset and the page background. The control room
+   owns the whole viewport instead. */
+body:has([data-admin]) {
+  background: var(--color-deep);
+}
+
+body[data-banner]:has([data-admin]) main {
+  padding-top: 0;
+}
+
 /* Hide scrollbars on horizontal rails without losing the scroll */
 .rail {
   scrollbar-width: none;

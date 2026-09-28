@@ -5,7 +5,13 @@ export const dynamic = "force-static";
 const SITE = "https://apnedoctors.in";
 
 /* Priority reflects what we actually want ranked: the homepage, then the
-   audience entry points, then the product detail behind them. */
+   audience entry points, then the product detail behind them.
+
+   Two routes are deliberately absent and must stay absent: `/admin/`, the
+   control room, which is unlinked and noindex at both the meta tag and the
+   X-Robots-Tag header; and `/thanks/`, a post-submit landing that says
+   nothing to anyone who arrives at it cold. `scripts/check-links.mjs` fails
+   the build if `/admin/` ever appears here. */
 const routes: { path: string; priority: number; changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"] }[] = [
   { path: "/", priority: 1.0, changeFrequency: "weekly" },
 
