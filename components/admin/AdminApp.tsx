@@ -17,6 +17,8 @@ import { Inbox } from "./modules/Inbox";
 import { Media } from "./modules/Media";
 import { Pages } from "./modules/Pages";
 import { Publish } from "./modules/Publish";
+import { Overview } from "./modules/Overview";
+import { Settings } from "./modules/Settings";
 import { Shell } from "./Shell";
 import { useSession, type AdminRow } from "./useSession";
 import { AuthFrame } from "./auth/AuthFrame";
@@ -36,17 +38,24 @@ import { Button, Card, Eyebrow, HAIRLINE, INK, Toaster } from "./ui";
    using `p.go`, `p.route.id` and `p.admin.role` without this signature
    moving. The client is non-null here: the gate above returns NotConfigured
    before this renders. */
-function ModuleView(p: { route: Route; go: (r: Route) => void; admin: AdminRow }) {
+function ModuleView(p: {
+  route: Route;
+  go: (r: Route) => void;
+  admin: AdminRow;
+  /* Settings needs the signed-in address to refuse "remove yourself"; the
+     admins row carries only the role, so it comes from the session user. */
+  email: string;
+}) {
   const sb = getSupabase()!;
   const view: Record<Module, React.ReactNode> = {
-    overview: <Placeholder name="Overview" />,
+    overview: <Overview sb={sb} go={p.go} />,
     pages: <Pages id={p.route.id} go={p.go} sb={sb} />,
     collections: <Collections id={p.route.id} go={p.go} sb={sb} />,
     inbox: <Inbox id={p.route.id} sb={sb} />,
     media: <Media sb={sb} />,
     seo: <Placeholder name="SEO" />,
     publish: <Publish sb={sb} />,
-    settings: <Placeholder name="Settings" />,
+    settings: <Settings sb={sb} role={p.admin.role} email={p.email} />,
   };
   return <>{view[p.route.module]}</>;
 }
@@ -154,7 +163,7 @@ function AdminRoom() {
            the badges stay off rather than showing an invented count. */
         counts={undefined}
       >
-        <ModuleView route={route} go={go} admin={admin} />
+        <ModuleView route={route} go={go} admin={admin} email={user?.email ?? ""} />
       </Shell>
     </Frame>
   );
