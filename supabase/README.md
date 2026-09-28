@@ -44,8 +44,13 @@ Run these once, from the repo root, to stand up the hosted project:
      VERCEL_DEPLOY_HOOK_PREVIEW=... \
      VERCEL_TOKEN=... \
      VERCEL_PROJECT_ID=... \
-     IP_HASH_SALT=$(openssl rand -hex 16)
+     IP_HASH_SALT=$(openssl rand -hex 16) \
+     SITE_URL=https://apnedoctors.in
    ```
+
+   `SITE_URL` is where the `enquiry` function redirects form posts (`${SITE_URL}/thanks/`,
+   `/thanks/rate/`, `/thanks/invalid/`); it defaults to `https://apnedoctors.in` when unset,
+   so only set it explicitly for a different environment (e.g. a preview deployment).
 
 5. **Deploy the Edge Functions:**
 
@@ -74,6 +79,23 @@ npx supabase start      # boots the local stack in Docker
 npx supabase db reset   # (re)applies supabase/migrations/*.sql from scratch
 npx supabase stop       # tears the local stack down
 ```
+
+`supabase/config.toml` sets `[functions.enquiry] verify_jwt = false` — the `enquiry`
+function is the public form endpoint (plain HTML `<form>` posts and anonymous JSON
+callers with no `Authorization` header), so the CLI's default JWT check is disabled for
+it. Every other function (`publish`, `preview`, `deploy-status`, `invite`) keeps the
+default `verify_jwt = true` and additionally calls `requireAdmin()`, which re-verifies the
+JWT via Auth and requires an `aal2` (MFA) session.
+
+### Edge Functions: type-check and tests
+
+```sh
+npx deno check supabase/functions/*/index.ts
+npx deno test --allow-env --allow-net supabase/functions/enquiry/
+```
+
+The tsconfig at the repo root excludes `supabase/functions` so `npm run typecheck` (tsc)
+never sees the Deno-flavoured imports (`npm:`/`jsr:` specifiers, `Deno.*` globals).
 
 `supabase/config.toml` disables self-serve sign-up (`[auth] enable_signup = false`) —
 admins are only ever created by inserting into `public.admins`, never by the public

@@ -217,7 +217,8 @@ web3 = 30
 
 [auth.email]
 # Allow/disallow new user signups via email to your project.
-enable_signup = true
+# Defence in depth: the global [auth] enable_signup gate above is already false.
+enable_signup = false
 # If enabled, a user will be required to confirm any email change on both the old, and new email
 # addresses. If disabled, only the new email is required to confirm.
 double_confirm_changes = true
@@ -383,6 +384,10 @@ deno_version = 2
 
 # [edge_runtime.secrets]
 # secret_key = "env(SECRET_VALUE)"
+
+# The public form endpoint: plain HTML forms post here with no Authorization header.
+[functions.enquiry]
+verify_jwt = false
 
 [analytics]
 enabled = true
