@@ -12,6 +12,11 @@ import { getSupabase, isConfigured } from "@/lib/supabase/browser";
 import { type Module, type Route, useRoute } from "@/lib/admin/router";
 import { NotConfigured } from "./NotConfigured";
 import { Placeholder } from "./Placeholder";
+import { Collections } from "./Collections";
+import { Inbox } from "./modules/Inbox";
+import { Media } from "./modules/Media";
+import { Pages } from "./modules/Pages";
+import { Publish } from "./modules/Publish";
 import { Shell } from "./Shell";
 import { useSession, type AdminRow } from "./useSession";
 import { AuthFrame } from "./auth/AuthFrame";
@@ -23,22 +28,24 @@ import { Button, Card, Eyebrow, HAIRLINE, INK, Toaster } from "./ui";
 
 /* ------------------------------------------------------------ module views */
 
-/* One entry per module, in rail order. Each is a placeholder until its own
-   task lands; swapping one in is a single import plus a single line here —
+/* One entry per module, in rail order. Overview, SEO and Settings are still
+   placeholders; swapping one in is a single import plus a single line here —
    nothing else in the shell or the gate needs to change.
 
    Props are read off `p` rather than destructured so the entries can start
    using `p.go`, `p.route.id` and `p.admin.role` without this signature
-   moving. */
+   moving. The client is non-null here: the gate above returns NotConfigured
+   before this renders. */
 function ModuleView(p: { route: Route; go: (r: Route) => void; admin: AdminRow }) {
+  const sb = getSupabase()!;
   const view: Record<Module, React.ReactNode> = {
     overview: <Placeholder name="Overview" />,
-    pages: <Placeholder name="Pages" />,
-    collections: <Placeholder name="Collections" />,
-    inbox: <Placeholder name="Inbox" />,
-    media: <Placeholder name="Media" />,
+    pages: <Pages id={p.route.id} go={p.go} sb={sb} />,
+    collections: <Collections id={p.route.id} go={p.go} sb={sb} />,
+    inbox: <Inbox id={p.route.id} sb={sb} />,
+    media: <Media sb={sb} />,
     seo: <Placeholder name="SEO" />,
-    publish: <Placeholder name="Publish" />,
+    publish: <Publish sb={sb} />,
     settings: <Placeholder name="Settings" />,
   };
   return <>{view[p.route.module]}</>;
