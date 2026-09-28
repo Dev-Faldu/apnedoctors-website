@@ -318,7 +318,7 @@ export const careersDefault: CareerArea[] = [
 
 /* ---- legal — app/legal/privacy/page.tsx `site` + `product`, app/legal/terms/page.tsx `terms` ---- */
 export const legalDefault: LegalRow[] = [
-  { id: "privacy-site-1", doc: "privacy", group: "site", k: "This website", v: "It has no form endpoint and no account system. Enquiry forms compose a mail draft in your own mail app; nothing you type is stored here." },
+  { id: "privacy-site-1", doc: "privacy", group: "site", k: "This website", v: "An enquiry form sends what you type to ApneDoctors, where it is stored so the team can read it and reply. Nothing else you do on this site is stored, and no third-party analytics or advertising trackers are loaded." },
   { id: "privacy-site-2", doc: "privacy", group: "site", k: "Analytics", v: "No third-party analytics or advertising trackers are loaded by this site." },
   { id: "privacy-site-3", doc: "privacy", group: "site", k: "Service worker", v: "Pages you have opened are cached in your own browser so the site works offline. That cache is on your device and is not readable by us." },
   { id: "privacy-site-4", doc: "privacy", group: "site", k: "Email you send us", v: "If you write to us, we hold that correspondence in order to reply to it and to run the conversation it starts." },

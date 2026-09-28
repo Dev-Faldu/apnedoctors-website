@@ -73,7 +73,7 @@ export default function ContactPage() {
                 <Note>
                   {c(
                     "company.contact.form.aside_note",
-                    "This website has no form endpoint. Submitting composes a mail draft addressed to us — nothing is stored here.",
+                    "Sending this puts the enquiry in front of the onboarding team, who hold it so they can reply. Nothing else on this site is stored.",
                     { type: "rich" },
                   )}
                 </Note>
@@ -82,12 +82,11 @@ export default function ContactPage() {
 
             <div className="lg:col-span-8">
               <InquiryForm
-                to="hello@apnedoctors.in"
-                subject={c("company.contact.form.subject", "Hospital enquiry — ApneDoctors")}
+                source="contact"
                 submitLabel={c("company.contact.form.submit", "Send this enquiry")}
                 note={c(
                   "company.contact.form.note",
-                  "THIS OPENS A MAIL DRAFT ADDRESSED TO HELLO@APNEDOCTORS.IN. NOTHING IS STORED BY THIS WEBSITE.",
+                  "SENT TO APNEDOCTORS. WE REPLY WITHIN ONE WORKING DAY.",
                   { type: "rich" },
                 )}
                 fields={[

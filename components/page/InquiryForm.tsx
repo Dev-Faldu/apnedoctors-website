@@ -1,10 +1,19 @@
 "use client";
 
 import { useState } from "react";
+import { FUNCTIONS_URL } from "@/lib/supabase/browser";
 
-/* No form endpoint exists yet, so rather than pretending to submit, the form
-   composes the enquiry into a mail draft. It genuinely reaches us, and nothing
-   is silently swallowed. */
+/* Enquiries post to the `enquiry` Edge Function, which stores them in the
+   control-room inbox.
+
+   The `action`/`method` pair is real markup, so with JavaScript switched off
+   the browser posts the form itself and the function redirects to /thanks/
+   (or /thanks/rate/, /thanks/invalid/). With JavaScript the same endpoint is
+   called as JSON and the confirmation stays inline, so nobody loses the page
+   they were reading.
+
+   This is a client component: it must never import `@/lib/content`, which is
+   server-only. Every string a page owns arrives as a prop. */
 
 export type InquiryField = {
   name: string;
@@ -16,45 +25,97 @@ export type InquiryField = {
   half?: boolean;
 };
 
+export type InquirySource = "contact" | "hospital-onboarding" | "doctor-join" | "careers";
+
+/* One of four outcomes is shown after a submit. `off` is the build with no
+   Supabase environment: saying so is the honest answer, and it is never a
+   silent no-op or a mailto: fallback. */
+type Outcome = "sent" | "rate" | "failed" | "off";
+
+const MESSAGES: Record<Outcome, string> = {
+  sent: "Received. We reply within one working day.",
+  rate: "Too many enquiries from this connection — try again in an hour.",
+  failed: "Could not send. Email hello@apnedoctors.in.",
+  off: "Enquiries are not switched on for this build.",
+};
+
 export function InquiryForm({
   fields,
-  subject,
-  to,
+  source,
   submitLabel,
   note,
 }: {
   fields: InquiryField[];
-  subject: string;
-  to: string;
+  source: InquirySource;
   submitLabel: string;
   note: string;
 }) {
-  const [sent, setSent] = useState(false);
+  const [outcome, setOutcome] = useState<Outcome | null>(null);
   const [missing, setMissing] = useState<string[]>([]);
+  const [busy, setBusy] = useState(false);
 
-  const onSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+  const action = `${FUNCTIONS_URL}/enquiry`;
+
+  const onSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    const data = new FormData(e.currentTarget);
+
+    if (!FUNCTIONS_URL) {
+      setMissing([]);
+      setOutcome("off");
+      return;
+    }
+
+    const form = e.currentTarget;
+    const data = new FormData(form);
 
     const empty = fields
       .filter((f) => f.required && !String(data.get(f.name) ?? "").trim())
       .map((f) => f.label);
 
     setMissing(empty);
-    if (empty.length) return;
+    if (empty.length) {
+      setOutcome(null);
+      return;
+    }
 
-    const body = fields
-      .map((f) => `${f.label}: ${String(data.get(f.name) ?? "").trim() || "—"}`)
-      .join("\n");
-
-    window.location.href = `mailto:${to}?subject=${encodeURIComponent(
-      subject,
-    )}&body=${encodeURIComponent(body)}`;
-    setSent(true);
+    setBusy(true);
+    setOutcome(null);
+    try {
+      const res = await fetch(action, {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify(Object.fromEntries(data)),
+      });
+      if (res.ok) {
+        setOutcome("sent");
+        form.reset();
+      } else {
+        setOutcome(res.status === 429 ? "rate" : "failed");
+      }
+    } catch {
+      setOutcome("failed");
+    } finally {
+      setBusy(false);
+    }
   };
 
+  const good = outcome === "sent";
+
   return (
-    <form onSubmit={onSubmit} noValidate>
+    <form action={action} method="post" onSubmit={onSubmit} noValidate>
+      <input type="hidden" name="source" value={source} />
+
+      {/* Honeypot. Off-screen rather than display:none — bots skip inputs a
+          browser would never render, and fill the ones they can see. */}
+      <input
+        type="text"
+        name="website"
+        tabIndex={-1}
+        autoComplete="off"
+        aria-hidden="true"
+        style={{ position: "absolute", left: "-9999px" }}
+      />
+
       <div className="grid gap-5 sm:grid-cols-2">
         {fields.map((f) => (
           <div key={f.name} className={f.half ? "" : "sm:col-span-2"}>
@@ -118,22 +179,29 @@ export function InquiryForm({
         </div>
       )}
 
-      {sent && (
+      {outcome && (
         <div
           role="status"
           className="mt-6 flex items-start gap-3 rounded-[var(--radius-inner)] px-4 py-3.5"
-          style={{ background: "var(--color-vital-soft)" }}
+          style={{
+            background: good ? "var(--color-vital-soft)" : "var(--color-alert-soft)",
+          }}
         >
-          <span className="dot dot-vital mt-2" aria-hidden="true" />
-          <p className="text-[14px] leading-snug" style={{ color: "var(--color-vital)" }}>
-            Your mail app should have opened with this enquiry ready to send. If
-            it did not, write to {to} directly.
+          <span
+            className={`dot ${good ? "dot-vital" : "dot-alert"} mt-2`}
+            aria-hidden="true"
+          />
+          <p
+            className="text-[14px] leading-snug"
+            style={{ color: good ? "var(--color-vital)" : "var(--color-alert)" }}
+          >
+            {MESSAGES[outcome]}
           </p>
         </div>
       )}
 
-      <button type="submit" className="btn btn-primary mt-8">
-        {submitLabel}
+      <button type="submit" className="btn btn-primary mt-8" disabled={busy}>
+        {busy ? "Sending…" : submitLabel}
         <span aria-hidden="true">→</span>
       </button>
 

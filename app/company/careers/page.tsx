@@ -87,12 +87,11 @@ export default function CareersPage() {
             </div>
             <div className="lg:col-span-8">
               <InquiryForm
-                to="careers@apnedoctors.in"
-                subject={c("company.careers.form.subject", "Careers — introduction")}
+                source="careers"
                 submitLabel={c("company.careers.form.submit", "Send this introduction")}
                 note={c(
                   "company.careers.form.note",
-                  "THIS OPENS A MAIL DRAFT ADDRESSED TO CAREERS@APNEDOCTORS.IN. ATTACH YOUR CV TO THAT DRAFT — NOTHING IS UPLOADED HERE.",
+                  "SENT TO APNEDOCTORS. WE REPLY WITHIN ONE WORKING DAY. THIS FORM TAKES NO ATTACHMENTS — EMAIL A CV TO CAREERS@APNEDOCTORS.IN IF YOU HAVE ONE.",
                   { type: "rich" },
                 )}
                 fields={[

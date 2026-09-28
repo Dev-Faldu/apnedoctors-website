@@ -69,12 +69,11 @@ export default function JoinPage() {
             </div>
             <div className="lg:col-span-8">
               <InquiryForm
-                to="doctors@apnedoctors.in"
-                subject={c("doctors.join.form.subject", "Doctor — request to join ApneDoctors")}
+                source="doctor-join"
                 submitLabel={c("doctors.join.form.submit", "Send this to ApneDoctors")}
                 note={c(
                   "doctors.join.form.note",
-                  "THIS OPENS A MAIL DRAFT ADDRESSED TO OUR CLINICIAN TEAM. NOTHING IS STORED BY THIS WEBSITE.",
+                  "SENT TO APNEDOCTORS. WE REPLY WITHIN ONE WORKING DAY.",
                   { type: "rich" },
                 )}
                 fields={[
