@@ -11,7 +11,6 @@ import { useEffect, useState } from "react";
 import { getSupabase, isConfigured } from "@/lib/supabase/browser";
 import { type Module, type Route, useRoute } from "@/lib/admin/router";
 import { NotConfigured } from "./NotConfigured";
-import { Placeholder } from "./Placeholder";
 import { Collections } from "./Collections";
 import { Inbox } from "./modules/Inbox";
 import { Media } from "./modules/Media";
@@ -19,6 +18,7 @@ import { Pages } from "./modules/Pages";
 import { Publish } from "./modules/Publish";
 import { Overview } from "./modules/Overview";
 import { Settings } from "./modules/Settings";
+import { Seo } from "./modules/Seo";
 import { Shell } from "./Shell";
 import { useSession, type AdminRow } from "./useSession";
 import { AuthFrame } from "./auth/AuthFrame";
@@ -30,9 +30,8 @@ import { Button, Card, Eyebrow, HAIRLINE, INK, Toaster } from "./ui";
 
 /* ------------------------------------------------------------ module views */
 
-/* One entry per module, in rail order. Overview, SEO and Settings are still
-   placeholders; swapping one in is a single import plus a single line here —
-   nothing else in the shell or the gate needs to change.
+/* One entry per module, in rail order. Every module is live; the shell and
+   the gate never need to know which one is showing.
 
    Props are read off `p` rather than destructured so the entries can start
    using `p.go`, `p.route.id` and `p.admin.role` without this signature
@@ -53,7 +52,7 @@ function ModuleView(p: {
     collections: <Collections id={p.route.id} go={p.go} sb={sb} />,
     inbox: <Inbox id={p.route.id} sb={sb} />,
     media: <Media sb={sb} />,
-    seo: <Placeholder name="SEO" />,
+    seo: <Seo sb={sb} />,
     publish: <Publish sb={sb} />,
     settings: <Settings sb={sb} role={p.admin.role} email={p.email} />,
   };
