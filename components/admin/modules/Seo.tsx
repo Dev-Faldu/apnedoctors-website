@@ -1,15 +1,25 @@
 "use client";
 
-/* Task 22 — the SEO & redirects module: global metadata, a redirects table,
-   and a robots disallow list. All three write to `settings` and are picked up
-   at build time — global metadata and robots by app code, redirects by
-   `scripts/vercel-config.mjs`, which folds `settings.redirects` into the
-   generated `vercel.json` after the committed redirects.
+/* Task 22 — the SEO & redirects module: a redirects table and a robots
+   disallow list, plus a read-only pointer to where global metadata actually
+   lives.
 
-   Three independent cards, each with its own local edit state and its own
-   Save — a draft in one card is not lost if another card's save fails.
-   Nothing here fails silently: every await ends in a toast or an inline
-   error, the same discipline Publish.tsx and Media.tsx use. */
+   Only what the build really reads is editable here:
+     - `settings.redirects` -> `scripts/vercel-config.mjs` folds it into
+       `vercel.json` after the committed redirects.
+     - `settings.robots`    -> `app/robots.ts` appends it to the committed
+       Disallow defaults.
+   The global title / description / share image are NOT settings: they are the
+   `global.seo.*` content keys that app/layout.tsx reads, edited through Pages.
+   This module used to offer a Global Metadata card that wrote a
+   `settings.seo` key nothing on the site has ever read — it has been replaced
+   by GlobalMetadataNote, which says where those fields are instead of
+   pretending to own them.
+
+   Each card has its own local edit state and its own Save — a draft in one is
+   not lost if another card's save fails. Nothing here fails silently: every
+   await ends in a toast or an inline error, the same discipline Publish.tsx
+   and Media.tsx use. */
 
 import { useCallback, useEffect, useState } from "react";
 import type { SupabaseClient } from "@supabase/supabase-js";
@@ -18,7 +28,6 @@ import rawManifest from "@/lib/content/manifest.json";
 import committedVercelConfig from "@/vercel.json";
 import { RedirectSchema, SettingsSchema, validateRedirects, type Redirect } from "@/lib/content/schemas";
 import { getDrafts, setSetting } from "@/lib/admin/api";
-import { MediaPicker } from "@/components/admin/MediaPicker";
 import {
   Button,
   Card,
@@ -31,7 +40,6 @@ import {
   Input,
   Spinner,
   Switch,
-  Textarea,
   useToast,
 } from "@/components/admin/ui";
 
@@ -39,11 +47,12 @@ const manifest = rawManifest as Manifest;
 
 /* The redirects `scripts/vercel-config.mjs` never removes or reorders —
    read straight from the committed file (allowed to read, never to edit)
-   so this list can't drift from what actually ships. */
-type CommittedVercelConfig = { redirects?: { source: string; destination: string; permanent: boolean }[] };
-const COMMITTED_REDIRECT_SOURCES = (
-  (committedVercelConfig as CommittedVercelConfig).redirects ?? []
-).map((r) => r.source);
+   so this list can't drift from what actually ships. The whole rows, not just
+   the sources: validateRedirects traces hops through them, so a draft that
+   loops back via a committed redirect is caught before it can be saved. */
+type CommittedVercelConfig = { redirects?: Redirect[] };
+const COMMITTED_REDIRECTS: Redirect[] = (committedVercelConfig as CommittedVercelConfig).redirects ?? [];
+const COMMITTED_REDIRECT_SOURCES = COMMITTED_REDIRECTS.map((r) => r.source);
 
 /* The two paths app/robots.ts already disallows by default — restated here
    only as a note to the editor, not read from that file (it's off limits to
@@ -64,25 +73,18 @@ function ErrorLine({ message }: { message: string }) {
 
 /* --------------------------------------------------------------- parsing */
 
-type SeoSettings = { titleTemplate: string; defaultDescription: string; ogImage: string };
 type RobotsSettings = { disallow: string[] };
-
-function parseSeo(raw: unknown): SeoSettings {
-  const parsed = SettingsSchema.shape.seo.safeParse(raw);
-  if (parsed.success && parsed.data) return parsed.data;
-  return { titleTemplate: "", defaultDescription: "", ogImage: "" };
-}
 
 function parseRedirects(raw: unknown): Redirect[] {
   const parsed = RedirectSchema.array().safeParse(raw);
   return parsed.success ? parsed.data : [];
 }
 
+/* Parsed through the same schema app/robots.ts reads with, so what this card
+   shows and what the build applies cannot disagree. */
 function parseRobots(raw: unknown): string[] {
-  if (raw && typeof raw === "object" && Array.isArray((raw as { disallow?: unknown }).disallow)) {
-    return (raw as { disallow: unknown[] }).disallow.filter((x): x is string => typeof x === "string");
-  }
-  return [];
+  const parsed = SettingsSchema.shape.robots.safeParse(raw);
+  return parsed.success && parsed.data ? parsed.data.disallow : [];
 }
 
 /* ------------------------------------------------------------------- main */
@@ -111,8 +113,9 @@ export function Seo({ sb }: { sb: SupabaseClient }) {
         Search, sharing, and old links.
       </h1>
       <p className="mt-4 max-w-[60ch] text-[15px] leading-relaxed" style={{ color: INK.dim }}>
-        Global defaults for title, description and share image; redirects for paths that moved;
-        extra rules for what search engines should skip. Each card saves on its own.
+        Redirects for paths that moved, and extra rules for what search engines should skip.
+        Each card saves on its own. Titles, descriptions and share images are not here — they are
+        page content, edited in Pages.
       </p>
 
       {loadError ? (
@@ -127,7 +130,7 @@ export function Seo({ sb }: { sb: SupabaseClient }) {
         </div>
       ) : (
         <>
-          <GlobalMetadataCard sb={sb} initial={parseSeo(drafts.settings.seo)} />
+          <GlobalMetadataNote />
           <RedirectsCard sb={sb} initial={parseRedirects(drafts.settings.redirects)} />
           <RobotsCard sb={sb} initial={parseRobots(drafts.settings.robots)} />
         </>
@@ -138,93 +141,33 @@ export function Seo({ sb }: { sb: SupabaseClient }) {
 
 /* ------------------------------------------------------- global metadata */
 
-function GlobalMetadataCard({ sb, initial }: { sb: SupabaseClient; initial: SeoSettings }) {
-  const toast = useToast();
-  const [values, setValues] = useState<SeoSettings>(initial);
-  const [saving, setSaving] = useState(false);
-  const [error, setError] = useState<string | null>(null);
-  const [pickerOpen, setPickerOpen] = useState(false);
-
-  async function handleSave() {
-    setSaving(true);
-    setError(null);
-    try {
-      await setSetting(sb, "seo", values);
-      toast("Saved global metadata.");
-    } catch (e) {
-      setError(errMessage(e));
-    } finally {
-      setSaving(false);
-    }
-  }
-
+/* This card used to write a `settings.seo` key (title template, default
+   description, OG image) that nothing in the build ever read: the global title,
+   description and site name come from the `global.seo.*` content keys in
+   app/layout.tsx, and the share image is the committed /og.png. A control that
+   accepts an edit, toasts "Saved" and changes nothing on the live site is worse
+   than no control, so it is gone. What is left states where those fields really
+   are, and keeps the read-only per-route overview that was always accurate. */
+function GlobalMetadataNote() {
   return (
     <Card className="mt-8 px-6 py-6">
       <p className="label" style={{ color: INK.fainter }}>
-        GLOBAL METADATA
+        GLOBAL METADATA · EDITED IN PAGES
       </p>
       <p className="mt-3 max-w-[64ch] text-[13.5px] leading-relaxed" style={{ color: INK.faint }}>
-        Applies to every page that doesn&apos;t set its own title, description or share image.
-        Per-page overrides live in Pages — open a route there to replace any of these three fields
-        for just that page.
+        The site-wide title, description and site name are page content, not settings — they are
+        the <span className="mono">global.seo.title</span>,{" "}
+        <span className="mono">global.seo.description</span> and{" "}
+        <span className="mono">global.seo.site_name</span> fields under Pages → Global. Edit them
+        there and they apply to every page that doesn&apos;t set its own.
+      </p>
+      <p className="mt-2 max-w-[64ch] text-[13.5px] leading-relaxed" style={{ color: INK.faint }}>
+        A page&apos;s own title, description, share image and noindex flag are set on that route in
+        Pages. The default share card is the committed{" "}
+        <span className="mono">/og.png</span>, which is replaced in the repository rather than here.
       </p>
 
-      <div className="mt-5 grid gap-5 sm:grid-cols-2">
-        <Field label="Title template" hint={`Use %s for the page's own title, e.g. "%s · ApneDoctors".`}>
-          <Input
-            value={values.titleTemplate}
-            onChange={(e) => setValues((v) => ({ ...v, titleTemplate: e.currentTarget.value }))}
-            placeholder="%s · ApneDoctors"
-            disabled={saving}
-          />
-        </Field>
-        <Field label="OG image" hint="A URL — pick an existing upload or paste one in.">
-          <div className="flex gap-2">
-            <Input
-              value={values.ogImage}
-              onChange={(e) => setValues((v) => ({ ...v, ogImage: e.currentTarget.value }))}
-              placeholder="https://…"
-              disabled={saving}
-            />
-            <Button variant="ghost" onClick={() => setPickerOpen(true)} disabled={saving}>
-              Choose
-            </Button>
-          </div>
-        </Field>
-      </div>
-
-      <div className="mt-5">
-        <Field label="Default description">
-          <Textarea
-            value={values.defaultDescription}
-            onChange={(e) => setValues((v) => ({ ...v, defaultDescription: e.currentTarget.value }))}
-            disabled={saving}
-            style={{ minHeight: 80 }}
-          />
-        </Field>
-      </div>
-
-      {error ? <ErrorLine message={error} /> : null}
-
-      <div className="mt-5">
-        <Button variant="primary" disabled={saving} onClick={() => void handleSave()}>
-          {saving ? (
-            <>
-              <Spinner /> Saving…
-            </>
-          ) : (
-            "Save"
-          )}
-        </Button>
-      </div>
-
       <RouteOverview />
-
-      <MediaPicker
-        open={pickerOpen}
-        onClose={() => setPickerOpen(false)}
-        onPick={(url) => setValues((v) => ({ ...v, ogImage: url }))}
-      />
     </Card>
   );
 }
@@ -283,7 +226,11 @@ function RedirectsCard({ sb, initial }: { sb: SupabaseClient; initial: Redirect[
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
-  const problems = validateRedirects(rows);
+  /* Validated against the committed redirects as well as each other: a draft
+     whose destination hops into a committed redirect that comes back again is
+     a real loop in the generated vercel.json, and checking `rows` alone would
+     let it through the Save button. */
+  const problems = validateRedirects(rows, COMMITTED_REDIRECTS);
 
   function updateRow(i: number, patch: Partial<Redirect>) {
     setRows((rs) => rs.map((r, idx) => (idx === i ? { ...r, ...patch } : r)));
@@ -314,14 +261,21 @@ function RedirectsCard({ sb, initial }: { sb: SupabaseClient; initial: Redirect[
         REDIRECTS
       </p>
       <p className="mt-3 max-w-[64ch] text-[13.5px] leading-relaxed" style={{ color: INK.faint }}>
-        {`The redirects committed in vercel.json (${COMMITTED_REDIRECT_SOURCES.join(", ")}) always apply first, in that order, and can't be removed here. Anything added below is appended after them the next time the site builds — never in place of them.`}
+        {`The redirects committed in vercel.json (${COMMITTED_REDIRECT_SOURCES.join(", ")}) always apply first, in that order, and can't be removed here. Anything added below is appended after them — never in place of them.`}
+      </p>
+      <p className="mt-2 max-w-[64ch] text-[13.5px] leading-relaxed" style={{ color: "#e0964f" }}>
+        Redirects do not take effect on Publish. Vercel reads vercel.json from the uploaded source
+        before a build runs, so these rows only go live on the next deploy made from the
+        maintainer&apos;s machine (<span className="mono">npm run vercel:config</span> then{" "}
+        <span className="mono">vercel --prod</span>). Saving here records what the next such deploy
+        will apply — nothing more.
       </p>
 
       <div className="mt-5 flex flex-col gap-3">
         {rows.length === 0 ? (
           <EmptyState
             title="No draft redirects."
-            line="Add one below — it's appended after the committed redirects at build."
+            line="Add one below — it's appended after the committed redirects on the next deploy from the maintainer's machine."
           />
         ) : (
           <>
@@ -443,6 +397,11 @@ function RobotsCard({ sb, initial }: { sb: SupabaseClient; initial: string[] }) 
       </p>
       <p className="mt-3 max-w-[64ch] text-[13.5px] leading-relaxed" style={{ color: INK.faint }}>
         {`Extra paths to keep out of search results, on top of the committed defaults. ${COMMITTED_ROBOTS_DISALLOW.join(" and ")} are already disallowed and don't need to be added here.`}
+      </p>
+      <p className="mt-2 max-w-[64ch] text-[13.5px] leading-relaxed" style={{ color: INK.faint }}>
+        app/robots.ts appends these to the committed defaults when the site builds, so they appear
+        in robots.txt from the next Publish onwards. An entry that does not start with a slash is
+        ignored. Removing a path here cannot remove a committed default.
       </p>
       <p className="mt-2 max-w-[64ch] text-[13.5px] leading-relaxed" style={{ color: INK.faint }}>
         /admin is deliberately not listed, here or in the committed file — publishing a

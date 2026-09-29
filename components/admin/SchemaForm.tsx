@@ -13,7 +13,7 @@
    a single top-level safeParse in CollectionEditor lights up the exact field
    at any depth without this component knowing about validation itself. */
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { z } from "zod";
 import { MediaPicker } from "@/components/admin/MediaPicker";
 import { Button, Card, Field, HAIRLINE, INK, Input, Select, Switch, Textarea } from "./ui";
@@ -311,6 +311,27 @@ function ChipsField({
 
 /* --------------------------------------------------------- ObjectArrayField */
 
+/* Row identity for nested arrays.
+
+   A nested row's React key used to be its array index, so UI state that lives
+   inside a row — MediaField's `open` picker, a focused input, a ChipsField
+   draft — stayed attached to the position rather than to the row: delete link
+   #1 and link #2's open picker appears to belong to what is now row #1.
+
+   Rows whose schema has an `id` (nav's links[]) key by it. Rows whose schema
+   has none (nav's columns[], footerColumns' links[]) get a generated key held
+   in a ref, reordered and spliced by the same handlers that reorder and splice
+   the data, so a key follows its row through a move or a delete. The ref is
+   reconciled during render only when the array's length changed underneath us
+   (first render, or the parent loading a different item) — after our own
+   handlers the lengths already agree, so nothing is re-minted and nothing
+   remounts. */
+let rowKeySeq = 0;
+function nextRowKey(): string {
+  rowKeySeq += 1;
+  return `row-${rowKeySeq}`;
+}
+
 function ObjectArrayField({
   label,
   shape,
@@ -326,6 +347,13 @@ function ObjectArrayField({
   errors: FieldErrors;
   path: (string | number)[];
 }) {
+  const rowKeys = useRef<string[]>([]);
+  if (rowKeys.current.length !== items.length) {
+    rowKeys.current = items.map((_, i) => rowKeys.current[i] ?? nextRowKey());
+  }
+  const keyFor = (item: Item, i: number): string =>
+    typeof item.id === "string" && item.id ? item.id : rowKeys.current[i];
+
   const move = (i: number, dir: -1 | 1) => {
     const j = i + dir;
     if (j < 0 || j >= items.length) return;
@@ -333,13 +361,22 @@ function ObjectArrayField({
     const tmp = next[i];
     next[i] = next[j];
     next[j] = tmp;
+    const keys = rowKeys.current.slice();
+    const kt = keys[i];
+    keys[i] = keys[j];
+    keys[j] = kt;
+    rowKeys.current = keys;
     onChange(next);
   };
   const remove = (i: number) => {
     if (!window.confirm(`Remove this ${label.toLowerCase()} entry?`)) return;
+    rowKeys.current = rowKeys.current.filter((_, idx) => idx !== i);
     onChange(items.filter((_, idx) => idx !== i));
   };
-  const add = () => onChange([...items, defaultForShape(shape)]);
+  const add = () => {
+    rowKeys.current = [...rowKeys.current, nextRowKey()];
+    onChange([...items, defaultForShape(shape)]);
+  };
 
   return (
     <div>
@@ -354,7 +391,7 @@ function ObjectArrayField({
 
       <div className="mt-3 space-y-3">
         {items.map((item, i) => (
-          <Card key={i} className="p-4">
+          <Card key={keyFor(item, i)} className="p-4">
             <div className="mb-3 flex items-center justify-between gap-2">
               <span className="mono text-[11px]" style={{ color: INK.faint }}>
                 #{i + 1}

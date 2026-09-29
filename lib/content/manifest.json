@@ -12195,7 +12195,7 @@
     },
     {
       "key": "thanks.drop",
-      "default": "We reply within one working day.",
+      "default": "We usually reply within one working day.",
       "type": "text",
       "route": "/thanks",
       "file": "app/thanks/page.tsx",
@@ -14571,7 +14571,7 @@
       "route": "/thanks",
       "file": "app/thanks/page.tsx",
       "title": "Enquiry received",
-      "description": "Your enquiry has reached ApneDoctors. We reply within one working day."
+      "description": "Your enquiry has reached ApneDoctors. We usually reply within one working day."
     },
     {
       "route": "/thanks/invalid",

@@ -111,7 +111,14 @@ function Editor({ name, sb, go }: { name: CollectionName; sb: SupabaseClient; go
     return map;
   }, [parsed]);
 
-  /* ---- debounced autosave: never writes while invalid ---- */
+  /* ---- debounced autosave: never writes while the schema rejects the array ----
+
+     `valid` is the whole-array safeParse, so this gate blocks anything the
+     schema refuses — including an empty array for a collection whose schema
+     carries `.min(1)` (careSequence, which the home page indexes
+     positionally). Nothing is written, the indicator reads
+     "INVALID · NOT SAVED", and the last saved draft is left exactly as it
+     was, so a publish can never ship a shape the site cannot render. */
   useEffect(() => {
     if (items === null) return;
     if (!didInitRef.current) {
@@ -240,7 +247,10 @@ function Editor({ name, sb, go }: { name: CollectionName; sb: SupabaseClient; go
     );
   }
 
-  const isCareSequence = name === "careSequence";
+  /* Does this collection's own schema refuse an empty array? If so the empty
+     state is blocking, not advisory, and must say so rather than imply the
+     save went through. */
+  const emptyRejected = !config.schema.safeParse([]).success;
 
   return (
     <div className="py-4">
@@ -273,8 +283,8 @@ function Editor({ name, sb, go }: { name: CollectionName; sb: SupabaseClient; go
       {items.length === 0 ? (
         <Card className="mt-6 p-4">
           <p className="text-[13.5px]" style={{ color: "#e0964f" }}>
-            {isCareSequence
-              ? "This collection is empty. The care sequence renders the home page's process diagram — saving it empty will leave that section with nothing to show."
+            {emptyRejected
+              ? `${config.label} cannot be empty, so nothing has been saved and the last saved version is still live. Add an item, or use "Reset to defaults" to put the published list back.`
               : "This collection is empty. Saving it empty will remove it from every page that renders it."}
           </p>
         </Card>

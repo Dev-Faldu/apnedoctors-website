@@ -11,7 +11,7 @@ import { c, meta } from "@/lib/content";
 
 export const metadata: Metadata = meta("/thanks", {
   title: "Enquiry received",
-  description: "Your enquiry has reached ApneDoctors. We reply within one working day.",
+  description: "Your enquiry has reached ApneDoctors. We usually reply within one working day.",
   noindex: true,
 });
 
@@ -32,7 +32,7 @@ export default function ThanksPage() {
             {c("thanks.title", "Received.")}
             <br />
             <span className="t-drop">
-              {c("thanks.drop", "We reply within one working day.")}
+              {c("thanks.drop", "We usually reply within one working day.")}
             </span>
           </h1>
           <div className="t-lead mx-auto mt-6 max-w-[46ch]">

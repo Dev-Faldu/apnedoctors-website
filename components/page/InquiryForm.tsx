@@ -33,7 +33,7 @@ export type InquirySource = "contact" | "hospital-onboarding" | "doctor-join" | 
 type Outcome = "sent" | "rate" | "failed" | "off";
 
 const MESSAGES: Record<Outcome, string> = {
-  sent: "Received. We reply within one working day.",
+  sent: "Received. We usually reply within one working day.",
   rate: "Too many enquiries from this connection — try again in an hour.",
   failed: "Could not send. Email hello@apnedoctors.in.",
   off: "Enquiries are not switched on for this build.",

@@ -257,7 +257,7 @@ export async function uploadMedia(sb: SupabaseClient, file: File, alt: string): 
     height = bitmap.height;
     bitmap.close();
   } catch {
-    // e.g. SVG — no raster dimensions to read
+    // a file the browser cannot decode as a bitmap — no dimensions to record
     width = null;
     height = null;
   }

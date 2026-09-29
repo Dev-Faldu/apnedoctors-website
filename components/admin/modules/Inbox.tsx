@@ -151,10 +151,21 @@ function todayStamp(): string {
   return `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())}`;
 }
 
-/* RFC 4180-ish: quote a field only when it needs it, doubling embedded quotes. */
+/* RFC 4180-ish: quote a field only when it needs it, doubling embedded quotes.
+
+   Before that, neutralise formula injection. Excel, LibreOffice and Sheets all
+   evaluate a cell whose first character is =, +, - or @ (or a leading tab or
+   carriage return that they strip before looking), so a contact-form value of
+   `=HYPERLINK(...)` or `=cmd|...` becomes live code the moment the founder
+   opens the export. Quoting does not stop it — the quotes are consumed by the
+   CSV parser. A leading apostrophe does: the spreadsheet reads the rest as
+   literal text and does not display the apostrophe itself. */
+const FORMULA_LEAD = /^[=+\-@\t\r]/;
+
 function csvCell(value: string): string {
-  if (/[",\r\n]/.test(value)) return `"${value.replace(/"/g, '""')}"`;
-  return value;
+  const safe = FORMULA_LEAD.test(value) ? `'${value}` : value;
+  if (/[",\r\n]/.test(safe)) return `"${safe.replace(/"/g, '""')}"`;
+  return safe;
 }
 
 function buildCsv(rows: EnquiryRow[]): string {

@@ -39,6 +39,8 @@ export function CareFlow({ steps, copy }: { steps: CareStep[]; copy: CareFlowCop
 
   useEffect(() => {
     if (!inView) return;
+    /* `% 0` is NaN — never start the cycle on an empty sequence. */
+    if (careSequence.length === 0) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       setRunning(false);
       setI(2);
@@ -48,8 +50,20 @@ export function CareFlow({ steps, copy }: { steps: CareStep[]; copy: CareFlowCop
     return () => clearInterval(t);
   }, [inView, careSequence.length]);
 
-  const current = careSequence[i];
+  /* Belt and braces. `careSequence` is schema-validated with `.min(1)`, so a
+     published empty list is rejected at the editor and, if one ever reaches a
+     build, `collection()` falls back to the in-code defaults — this component
+     should never see an empty array. If it somehow does, the section drops out
+     of the page instead of throwing on `careSequence[i].id` and taking the
+     whole home page's static generation down with it. The index is clamped for
+     the same reason: a sequence that shrank under a running interval must not
+     read past its end. */
+  if (careSequence.length === 0) return null;
+
+  const at = Math.min(i, careSequence.length - 1);
+  const current = careSequence[at];
   const detail = copy.details[current.id] ?? EMPTY_DETAIL;
+  const progress = careSequence.length > 1 ? (at / (careSequence.length - 1)) * 100 : 100;
 
   return (
     <section className="section" style={{ background: "var(--color-warm)" }}>
@@ -80,7 +94,7 @@ export function CareFlow({ steps, copy }: { steps: CareStep[]; copy: CareFlowCop
             <div
               className="absolute left-0 top-[9px] h-px transition-[width] duration-[900ms]"
               style={{
-                width: `${(i / (careSequence.length - 1)) * 100}%`,
+                width: `${progress}%`,
                 background:
                   "linear-gradient(90deg, var(--color-rule) 0%, var(--color-ink) 100%)",
                 transitionTimingFunction: "var(--ease-out-expo)",
@@ -89,8 +103,8 @@ export function CareFlow({ steps, copy }: { steps: CareStep[]; copy: CareFlowCop
             />
             <ol className="relative grid grid-cols-9">
               {careSequence.map((s, n) => {
-                const done = n < i;
-                const on = n === i;
+                const done = n < at;
+                const on = n === at;
                 return (
                   <li key={s.id} className="flex flex-col items-center">
                     <span
@@ -155,8 +169,8 @@ export function CareFlow({ steps, copy }: { steps: CareStep[]; copy: CareFlowCop
         <div className="mt-14 md:hidden">
           <ol>
             {careSequence.map((s, n) => {
-              const on = n === i;
-              const done = n < i;
+              const on = n === at;
+              const done = n < at;
               return (
                 <li key={s.id} className="flex gap-4">
                   <span

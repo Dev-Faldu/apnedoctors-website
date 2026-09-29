@@ -318,7 +318,7 @@ export const careersDefault: CareerArea[] = [
 
 /* ---- legal — app/legal/privacy/page.tsx `site` + `product`, app/legal/terms/page.tsx `terms` ---- */
 export const legalDefault: LegalRow[] = [
-  { id: "privacy-site-1", doc: "privacy", group: "site", k: "This website", v: "An enquiry form sends what you type to ApneDoctors, where it is stored so the team can read it and reply. Nothing else you do on this site is stored, and no third-party analytics or advertising trackers are loaded." },
+  { id: "privacy-site-1", doc: "privacy", group: "site", k: "This website", v: "An enquiry form sends what you type to ApneDoctors, where it is stored so the team can read it and reply. Enquiries are held in a managed Postgres database hosted in the United States (AWS US East). Only ApneDoctors administrators can reach them, signing in with a password and a second factor, and every administrative action on an enquiry is recorded with who did it and when. Nothing else you do on this site is stored, and no third-party analytics or advertising trackers are loaded." },
   { id: "privacy-site-2", doc: "privacy", group: "site", k: "Analytics", v: "No third-party analytics or advertising trackers are loaded by this site." },
   { id: "privacy-site-3", doc: "privacy", group: "site", k: "Service worker", v: "Pages you have opened are cached in your own browser so the site works offline. That cache is on your device and is not readable by us." },
   { id: "privacy-site-4", doc: "privacy", group: "site", k: "Email you send us", v: "If you write to us, we hold that correspondence in order to reply to it and to run the conversation it starts." },
@@ -341,7 +341,14 @@ export const COLLECTIONS = {
   partners: { label: "Partners", schema: z.array(Partner), defaults: partnersDefault, itemLabel: (i: Partner) => i.name },
   team: { label: "Team", schema: z.array(Person), defaults: teamDefault, itemLabel: (i: Person) => i.name },
   proof: { label: "Proof stats", schema: z.array(ProofStat), defaults: proofDefault, itemLabel: (i: ProofStat) => i.value },
-  careSequence: { label: "Care sequence", schema: z.array(CareStep), defaults: careSequenceDefault, itemLabel: (i: CareStep) => i.node },
+  /* `.min(1)`: components/home/CareFlow.tsx indexes this collection
+     positionally (`careSequence[i]`, `% careSequence.length`), so an empty
+     array is not a degraded home page — it is a broken build. Rejecting it
+     here is what makes CollectionEditor refuse the save and what makes
+     `collection()` fall back to the defaults if an empty list ever reaches a
+     build anyway. Every other collection is only ever `.map`ped, so an empty
+     one renders nothing and stays valid. */
+  careSequence: { label: "Care sequence", schema: z.array(CareStep).min(1, "The care sequence must keep at least one step — the home page renders it positionally."), defaults: careSequenceDefault, itemLabel: (i: CareStep) => i.node },
   nav: { label: "Navigation", schema: z.array(NavGroup), defaults: navDefault, itemLabel: (i: NavGroup) => i.label },
   footerColumns: { label: "Footer columns", schema: z.array(FooterColumn), defaults: footerColumnsDefault, itemLabel: (i: FooterColumn) => i.title },
   accessRoutes: { label: "Access routes", schema: z.array(AccessRoute), defaults: accessRoutesDefault, itemLabel: (i: AccessRoute) => i.role },
@@ -355,6 +362,13 @@ export type Redirect = z.infer<typeof RedirectSchema>;
 export const SettingsSchema = z.object({
   announcement: z.object({ on: z.boolean(), text: z.string(), href: z.string().optional() }).optional(),
   redirects: z.array(RedirectSchema).optional(),
+  /* Extra Disallow paths, appended to the committed defaults by app/robots.ts. */
+  robots: z.object({ disallow: z.array(z.string()) }).optional(),
+  /* Kept only so a `settings.seo` row saved by an earlier build still parses
+     and still shows up in the Publish diff. Nothing on the site reads it: the
+     global title, description and share image come from the `global.seo.*`
+     content keys in app/layout.tsx, edited through Pages. The SEO module no
+     longer offers a control that writes this key. */
   seo: z.object({ titleTemplate: z.string(), defaultDescription: z.string(), ogImage: z.string() }).optional(),
 });
 
@@ -364,10 +378,18 @@ export const SettingsSchema = z.object({
    next redirect's destination -> ...) rather than just one hop, so a cycle
    reports the whole path back to the start. Once a cycle is reported, every
    source on that cycle is marked so the same loop is not reported again from
-   each of its other members. */
-export function validateRedirects(list: Redirect[]): string[] {
+   each of its other members.
+
+   `committed` is the redirect list already in vercel.json, which
+   scripts/vercel-config.mjs always keeps ahead of the drafts. Hops are traced
+   through both lists so a draft that loops *via* a committed redirect is
+   caught; only the draft rows are reported on, because a committed row is not
+   something this UI can fix. Committed entries win on a duplicate source,
+   matching what the build script does. Defaults to empty so a caller that
+   only has the draft list keeps its old behaviour. */
+export function validateRedirects(list: Redirect[], committed: Redirect[] = []): string[] {
   const problems: string[] = [];
-  const bySource = new Map(list.map((r) => [r.source.replace(/\/$/, ""), r]));
+  const bySource = new Map([...list, ...committed].map((r) => [r.source.replace(/\/$/, ""), r]));
   const reported = new Set<string>();
   for (const r of list) {
     if (!r.source.startsWith("/")) { problems.push(`source "${r.source}" must start with /`); continue; }

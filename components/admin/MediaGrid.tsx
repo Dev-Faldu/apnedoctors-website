@@ -19,8 +19,14 @@ import { Field, HAIRLINE, INK, Input, Spinner } from "./ui";
 
 /* ---------------------------------------------------------------- helpers */
 
-const ALLOWED_TYPES = ["image/png", "image/jpeg", "image/webp", "image/svg+xml", "image/gif"];
-const ALLOWED_LABEL = "PNG, JPEG, WEBP, SVG or GIF";
+/* No SVG. An SVG is executable markup, so one served from the media bucket is a
+   script-execution vector; the bucket's own `allowed_mime_types` no longer
+   accepts it either. These two constants are the single source for the file
+   input's `accept`, the client-side check and the label the founder reads, so
+   the UI can never offer an upload the storage layer will reject. Keep them in
+   step with the bucket policy in supabase/. */
+const ALLOWED_TYPES = ["image/png", "image/jpeg", "image/webp", "image/gif"];
+const ALLOWED_LABEL = "PNG, JPEG, WEBP or GIF";
 const MAX_BYTES = 5 * 1024 * 1024;
 const MAX_LABEL = "5 MB";
 
