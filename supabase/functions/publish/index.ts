@@ -34,7 +34,10 @@ export async function handle(req: Request): Promise<Response> {
         db.from("settings").select("key,value"),
       ]);
       const failed = c.error ?? k.error ?? s.error;
-      if (failed) return json(req, { error: `read drafts: ${failed.message}` }, 500);
+      if (failed) {
+        console.error("publish: reading drafts failed", failed);
+        return json(req, { error: "could not read drafts" }, 500);
+      }
       snapshot = {
         content: Object.fromEntries((c.data ?? []).map((r: Row<"key" | "value">) => [r.key, r.value])),
         collections: Object.fromEntries((k.data ?? []).map((r: Row<"name" | "items">) => [r.name, r.items])),
@@ -47,20 +50,26 @@ export async function handle(req: Request): Promise<Response> {
       .insert({ snapshot, note: note ?? (revertOf ? `revert of ${revertOf}` : null), created_by: user.id })
       .select("id")
       .single();
-    if (error || !pub) return json(req, { error: "insert" }, 500);
+    if (error || !pub) {
+      console.error("publish: insert failed", error);
+      return json(req, { error: "could not save publish" }, 500);
+    }
 
     // The snapshot row is already stored, so a failed deploy is recorded on it
     // rather than lost — the dashboard shows the error and offers a retry.
     const deploy = await redeploy("production");
     if (!deploy.ok) {
+      console.error("publish: redeploy failed", deploy.error);
       await db.from("publishes").update({ status: "error", error: deploy.error }).eq("id", pub.id);
-      return json(req, { error: deploy.error, id: pub.id }, deploy.status);
+      return json(req, { error: "publish saved but deploy failed", id: pub.id }, deploy.status);
     }
     const jobId = deploy.value;
     await db.from("publishes").update({ deployment_id: jobId }).eq("id", pub.id);
     return json(req, { id: pub.id, jobId });
   } catch (e) {
-    return e instanceof Response ? e : json(req, { error: String(e) }, 500);
+    if (e instanceof Response) return e;
+    console.error("publish: unexpected error", e);
+    return json(req, { error: "publish failed" }, 500);
   }
 }
 

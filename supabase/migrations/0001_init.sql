@@ -178,7 +178,7 @@ create policy audit_select on public.audit for select to authenticated using (pu
 
 -- Storage
 insert into storage.buckets (id, name, public, file_size_limit, allowed_mime_types)
-values ('media', 'media', true, 5242880, array['image/png','image/jpeg','image/webp','image/svg+xml','image/gif'])
+values ('media', 'media', true, 5242880, array['image/png','image/jpeg','image/webp','image/gif'])
 on conflict (id) do nothing;
 create policy media_public_read on storage.objects for select to public using (bucket_id = 'media');
 create policy media_admin_write on storage.objects for insert to authenticated with check (bucket_id = 'media' and public.is_admin());

@@ -14,10 +14,15 @@ export async function handle(req: Request): Promise<Response> {
   try {
     await requireAdmin(req);
     const deploy = await redeploy("preview");
-    if (!deploy.ok) return json(req, { error: deploy.error }, deploy.status);
+    if (!deploy.ok) {
+      console.error("preview: redeploy failed", deploy.error);
+      return json(req, { error: "preview deploy failed" }, deploy.status);
+    }
     return json(req, { jobId: deploy.value });
   } catch (e) {
-    return e instanceof Response ? e : json(req, { error: String(e) }, 500);
+    if (e instanceof Response) return e;
+    console.error("preview: unexpected error", e);
+    return json(req, { error: "preview failed" }, 500);
   }
 }
 

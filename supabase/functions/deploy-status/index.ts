@@ -15,7 +15,10 @@ export async function handle(req: Request): Promise<Response> {
     const publishId = url.searchParams.get("publishId");
 
     const latest = await latestDeployment(target);
-    if (!latest.ok) return json(req, { error: latest.error }, latest.status);
+    if (!latest.ok) {
+      console.error("deploy-status: latestDeployment failed", latest.error);
+      return json(req, { error: "could not get deploy status" }, latest.status);
+    }
     const d = latest.value;
     if (!d) return json(req, { status: "building" });
 
@@ -33,7 +36,9 @@ export async function handle(req: Request): Promise<Response> {
     }
     return json(req, { status, url: d.url ? `https://${d.url}` : undefined, createdAt: d.createdAt });
   } catch (e) {
-    return e instanceof Response ? e : json(req, { error: String(e) }, 500);
+    if (e instanceof Response) return e;
+    console.error("deploy-status: unexpected error", e);
+    return json(req, { error: "could not get deploy status" }, 500);
   }
 }
 

@@ -18,7 +18,10 @@ export async function handle(req: Request): Promise<Response> {
     // inviteUserByEmail needs the service role (auth admin API).
     const db = service();
     const { data, error } = await db.auth.admin.inviteUserByEmail(email, { redirectTo: `${SITE}/admin/` });
-    if (error || !data?.user) return json(req, { error: error?.message ?? "invite failed" }, 400);
+    if (error || !data?.user) {
+      console.error("invite: inviteUserByEmail failed", error);
+      return json(req, { error: "invite failed" }, 400);
+    }
 
     const { error: grantError } = await db.from("admins").insert({
       user_id: data.user.id,
@@ -27,15 +30,18 @@ export async function handle(req: Request): Promise<Response> {
       invited_by: caller.id,
     });
     if (grantError) {
+      console.error("invite: admins insert failed", grantError);
       return json(req, {
         error: "invited but not granted",
-        detail: `${email} was invited but the admins row could not be written (${grantError.message}); retry the grant from Settings.`,
+        detail: `${email} was invited but could not be granted admin access; retry the grant from Settings.`,
         userId: data.user.id,
       }, 500);
     }
     return json(req, { ok: true });
   } catch (e) {
-    return e instanceof Response ? e : json(req, { error: String(e) }, 500);
+    if (e instanceof Response) return e;
+    console.error("invite: unexpected error", e);
+    return json(req, { error: "invite failed" }, 500);
   }
 }
 
