@@ -1,8 +1,14 @@
 // Freeze the drafts into a publishes row and trigger the production deploy.
 // With `revertOf`, copy an earlier publish's snapshot into a new row instead.
+//
+// The deploy is a *redeploy* of the latest production deployment through the
+// Vercel REST API, not a deploy hook: this project is not git-connected, so no
+// hook can exist for it. See _shared/vercel.ts — a publish puts new content
+// live, code changes still need `vercel --prod`.
 import { requireAdmin } from "../_shared/auth.ts";
 import { service } from "../_shared/clients.ts";
 import { cors, json } from "../_shared/cors.ts";
+import { redeploy } from "../_shared/vercel.ts";
 
 type Row<K extends string> = Record<K, unknown>;
 
@@ -43,18 +49,14 @@ export async function handle(req: Request): Promise<Response> {
       .single();
     if (error || !pub) return json(req, { error: "insert" }, 500);
 
-    const hookUrl = Deno.env.get("VERCEL_DEPLOY_HOOK_PROD");
-    if (!hookUrl) {
-      await db.from("publishes").update({ status: "error", error: "VERCEL_DEPLOY_HOOK_PROD not set" }).eq("id", pub.id);
-      return json(req, { error: "deploy hook not configured", id: pub.id }, 500);
+    // The snapshot row is already stored, so a failed deploy is recorded on it
+    // rather than lost — the dashboard shows the error and offers a retry.
+    const deploy = await redeploy("production");
+    if (!deploy.ok) {
+      await db.from("publishes").update({ status: "error", error: deploy.error }).eq("id", pub.id);
+      return json(req, { error: deploy.error, id: pub.id }, deploy.status);
     }
-    const hook = await fetch(hookUrl, { method: "POST" });
-    if (!hook.ok) {
-      await db.from("publishes").update({ status: "error", error: `deploy hook ${hook.status}` }).eq("id", pub.id);
-      return json(req, { error: "deploy hook failed", id: pub.id }, 502);
-    }
-    const { job } = (await hook.json().catch(() => ({}))) as { job?: { id?: string } };
-    const jobId = job?.id ?? null;
+    const jobId = deploy.value;
     await db.from("publishes").update({ deployment_id: jobId }).eq("id", pub.id);
     return json(req, { id: pub.id, jobId });
   } catch (e) {

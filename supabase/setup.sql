@@ -86,14 +86,29 @@ create table public.audit (
 );
 create index audit_at_idx on public.audit (at desc);
 
--- who is an admin
+-- Who is an admin — and did they clear the second factor.
+--
+-- The aal2 assertion lives in these two functions because every policy below
+-- that grants admin access calls one of them, so the second factor is
+-- enforced in one place instead of thirteen.
+--
+-- It has to live *here*. The UI gate in components/admin/useSession.ts only
+-- decides what the dashboard renders; it is not the boundary. Anyone can take
+-- a stolen password and the public anon key straight to
+-- POST /auth/v1/token?grant_type=password and get a valid `authenticated`
+-- token without ever touching the TOTP device — that token never loads the
+-- dashboard, so no hook can refuse it. Its claims carry "aal":"aal1", and it
+-- is refused right here, for PostgREST and Storage alike, which is the only
+-- refusal that counts. A missing claim is read as aal1: fail closed.
 create or replace function public.is_admin() returns boolean
 language sql stable security definer set search_path = public as $$
-  select exists (select 1 from public.admins where user_id = auth.uid());
+  select coalesce(auth.jwt() ->> 'aal', 'aal1') = 'aal2'
+     and exists (select 1 from public.admins where user_id = auth.uid());
 $$;
 create or replace function public.is_owner() returns boolean
 language sql stable security definer set search_path = public as $$
-  select exists (select 1 from public.admins where user_id = auth.uid() and role = 'owner');
+  select coalesce(auth.jwt() ->> 'aal', 'aal1') = 'aal2'
+     and exists (select 1 from public.admins where user_id = auth.uid() and role = 'owner');
 $$;
 
 -- audit trigger
@@ -144,6 +159,8 @@ alter table public.rate_limits enable row level security;
 alter table public.media enable row level security;
 alter table public.audit enable row level security;
 
+-- Every policy that grants admin access goes through is_admin()/is_owner(),
+-- which require aal2 — so the second factor is asserted on every one of them.
 create policy admins_select on public.admins for select to authenticated using (public.is_admin());
 create policy admins_delete on public.admins for delete to authenticated using (public.is_owner() and user_id <> auth.uid());
 

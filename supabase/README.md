@@ -40,13 +40,24 @@ Run these once, from the repo root, to stand up the hosted project:
 
    ```sh
    npx supabase secrets set \
-     VERCEL_DEPLOY_HOOK_PROD=... \
-     VERCEL_DEPLOY_HOOK_PREVIEW=... \
      VERCEL_TOKEN=... \
      VERCEL_PROJECT_ID=... \
-     IP_HASH_SALT=$(openssl rand -hex 16) \
+     VERCEL_TEAM_ID=... \
+     IP_HASH_SALT=$(openssl rand -hex 32) \
      SITE_URL=https://apnedoctors.in
    ```
+
+   `VERCEL_TOKEN` / `VERCEL_PROJECT_ID` / `VERCEL_TEAM_ID` are what `publish`, `preview` and
+   `deploy-status` use against the Vercel REST API. `VERCEL_TEAM_ID` is only needed when the
+   project belongs to a Vercel team; leave it unset for a personal account (the functions
+   omit the `teamId` parameter entirely when it is absent, which is what a personal project
+   expects). There are **no deploy-hook secrets** — see "Publishing" below for why.
+
+   `IP_HASH_SALT` salts the `enquiries.ip_hash` column. If it is unset the `enquiry`
+   function stores `ip_hash` as `null` and logs a warning once, rather than storing an
+   unsalted SHA-256 of the IP — which is reversible for IPv4 with a rainbow table and would
+   be a plaintext visitor IP log wearing the word "hash". Rate limiting is unaffected: it
+   only needs a stable key, not a secret one. Set it before the first deploy.
 
    `SITE_URL` is where the `enquiry` function redirects form posts (`${SITE_URL}/thanks/`,
    `/thanks/rate/`, `/thanks/invalid/`); it defaults to `https://apnedoctors.in` when unset,
@@ -71,6 +82,28 @@ Run these once, from the repo root, to stand up the hosted project:
    After this, `er.devfaldu@gmail.com` can sign in to `/admin` with the `owner` role and
    invite further editors from inside the dashboard (which inserts further rows into
    `public.admins` with `role = 'editor'`).
+
+## Publishing — what the Publish button actually does
+
+The Vercel project is **not git-connected**: the site is deployed from the maintainer's
+machine with the Vercel CLI. Deploy hooks only exist for git-connected projects, so
+`publish` and `preview` cannot use one. Instead they call the Vercel REST API and **redeploy
+the most recent deployment** for the target (`POST /v13/deployments` with `{ name,
+deploymentId, target }`, reading the id from `GET /v6/deployments?projectId=…&target=…&limit=1`).
+The new deployment's id is returned as the job id, which `deploy-status` then polls.
+
+What this means in practice:
+
+- **Content changes go live.** A redeploy re-runs the build, and the build's `prebuild` step
+  fetches the latest `status = 'ready'` snapshot from `publishes`. So pressing Publish is
+  enough to put edited copy, collections and settings on the live site.
+- **Code changes do not.** A redeploy rebuilds the *source of that deployment* — whatever was
+  last uploaded from the maintainer's machine. New components, new pages or new dependencies
+  still need `vercel --prod` (or `vercel` for a preview) from the repo.
+- **Each target needs one deployment to exist first.** Run `vercel --prod` once for
+  production and `vercel` once for preview; until then the corresponding button returns
+  `no production deployment to redeploy` / `no preview deployment to redeploy` (409), because
+  there is no source to rebuild.
 
 ## Local development
 

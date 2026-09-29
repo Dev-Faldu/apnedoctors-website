@@ -3,8 +3,7 @@
 import { requireAdmin } from "../_shared/auth.ts";
 import { service } from "../_shared/clients.ts";
 import { cors, json } from "../_shared/cors.ts";
-
-type Deployment = { readyState?: string; url?: string; createdAt?: number };
+import { latestDeployment } from "../_shared/vercel.ts";
 
 export async function handle(req: Request): Promise<Response> {
   if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: cors(req) });
@@ -15,17 +14,9 @@ export async function handle(req: Request): Promise<Response> {
     const target = url.searchParams.get("target") === "preview" ? "preview" : "production";
     const publishId = url.searchParams.get("publishId");
 
-    const projectId = Deno.env.get("VERCEL_PROJECT_ID");
-    const token = Deno.env.get("VERCEL_TOKEN");
-    if (!projectId || !token) return json(req, { error: "vercel not configured" }, 500);
-
-    const q = new URLSearchParams({ projectId, target, limit: "1" });
-    const res = await fetch(`https://api.vercel.com/v6/deployments?${q}`, {
-      headers: { Authorization: `Bearer ${token}` },
-    });
-    if (!res.ok) return json(req, { error: `vercel ${res.status}` }, 502);
-    const { deployments } = (await res.json()) as { deployments?: Deployment[] };
-    const d = deployments?.[0];
+    const latest = await latestDeployment(target);
+    if (!latest.ok) return json(req, { error: latest.error }, latest.status);
+    const d = latest.value;
     if (!d) return json(req, { status: "building" });
 
     const status = d.readyState === "READY"
