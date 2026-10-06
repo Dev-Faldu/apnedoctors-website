@@ -5,9 +5,11 @@
    by a TOTP challenge in this browser, and the user has a row in `admins`.
 
    The RLS policies in supabase/migrations/0001_init.sql are the real
-   enforcement — this hook only decides what to render. A session that skipped
-   the second factor would still be refused by the database; the difference is
-   that here it is refused legibly. */
+   enforcement — this hook only decides what to render. public.is_admin() and
+   public.is_owner(), which every admin policy calls, require
+   coalesce(auth.jwt()->>'aal','aal1') = 'aal2', so a session that skipped the
+   second factor is refused by the database whether or not it ever reaches this
+   hook; the difference is that here it is refused legibly. */
 
 import { useCallback, useEffect, useState } from "react";
 import type { User } from "@supabase/supabase-js";
