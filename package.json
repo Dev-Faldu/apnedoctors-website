@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev -p 4310",
-    "prebuild": "node scripts/fetch-content.mjs && node scripts/content-manifest.mjs --check",
+    "prebuild": "node --env-file-if-exists=.env.local scripts/fetch-content.mjs && node scripts/content-manifest.mjs --check",
     "build": "next build && node scripts/vercel-config.mjs",
     "vercel:config": "node scripts/vercel-config.mjs",
     "start": "next start -p 4310",
@@ -12,7 +12,7 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "content:manifest": "node scripts/content-manifest.mjs",
-    "content:fetch": "node scripts/fetch-content.mjs",
+    "content:fetch": "node --env-file-if-exists=.env.local scripts/fetch-content.mjs",
     "check": "npm run typecheck && npm test && npm run build && node scripts/check-links.mjs out",
     "preview": "node scripts/serve-static.mjs out 4399",
     "package": "node scripts/package.mjs"
