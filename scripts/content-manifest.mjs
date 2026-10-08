@@ -13,8 +13,11 @@ const ROOT = join(fileURLToPath(import.meta.url), "..", "..");
 const OUT = join(ROOT, "lib", "content", "manifest.json");
 const ACCESSORS = new Set(["c", "section", "collection", "meta"]);
 
+/* Entries are sorted before descending: readdirSync returns filesystem order,
+   which differs between the NTFS checkout a manifest is generated on and the
+   ext4 builder that verifies it with --check. */
 export function walk(dir, out = []) {
-  for (const e of readdirSync(dir)) {
+  for (const e of readdirSync(dir).sort()) {
     const p = join(dir, e);
     if (statSync(p).isDirectory()) { if (e !== "admin") walk(p, out); }
     else if (/\.tsx?$/.test(e)) out.push(p);
@@ -85,13 +88,19 @@ export function scanFiles(files, root) {
     };
     visit(sf);
   }
-  const byRoute = (a, b) => a.route.localeCompare(b.route) || a.line - b.line;
+  /* Plain code-unit comparison, never localeCompare: ICU collation varies
+     between Node builds, so the same source would sort two ways. Every
+     comparator ends in a unique tie-break so the order is total and does not
+     inherit the order files happened to be read in. */
+  const cmp = (a, b) => (a < b ? -1 : a > b ? 1 : 0);
+  const byRoute = (a, b) =>
+    cmp(a.route, b.route) || a.line - b.line || cmp(a.file, b.file) || cmp(a.key ?? a.name, b.key ?? b.name);
   return {
     generatedAt: "",
     fields: fields.sort(byRoute),
     sections: sections.sort(byRoute),
     collections: collections.sort(byRoute),
-    routes: routes.sort((a, b) => a.route.localeCompare(b.route)),
+    routes: routes.sort((a, b) => cmp(a.route, b.route) || cmp(a.file, b.file)),
   };
 }
 

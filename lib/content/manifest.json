@@ -714,16 +714,16 @@
       "line": 21
     },
     {
-      "key": "home.pharmacy.demo.script_1_id",
-      "default": "#9047",
+      "key": "home.pharmacy.demo.script_1",
+      "default": "A. Mehta",
       "type": "text",
       "route": "/",
       "file": "components/home/Pharmacy.tsx",
       "line": 21
     },
     {
-      "key": "home.pharmacy.demo.script_1",
-      "default": "A. Mehta",
+      "key": "home.pharmacy.demo.script_1_id",
+      "default": "#9047",
       "type": "text",
       "route": "/",
       "file": "components/home/Pharmacy.tsx",
@@ -802,16 +802,16 @@
       "line": 22
     },
     {
-      "key": "home.pharmacy.demo.script_2_id",
-      "default": "#9048",
+      "key": "home.pharmacy.demo.script_2",
+      "default": "K. Sharma",
       "type": "text",
       "route": "/",
       "file": "components/home/Pharmacy.tsx",
       "line": 22
     },
     {
-      "key": "home.pharmacy.demo.script_2",
-      "default": "K. Sharma",
+      "key": "home.pharmacy.demo.script_2_id",
+      "default": "#9048",
       "type": "text",
       "route": "/",
       "file": "components/home/Pharmacy.tsx",
@@ -874,16 +874,16 @@
       "line": 23
     },
     {
-      "key": "home.pharmacy.demo.script_3_id",
-      "default": "#9049",
+      "key": "home.pharmacy.demo.script_3",
+      "default": "R. Iyer",
       "type": "text",
       "route": "/",
       "file": "components/home/Pharmacy.tsx",
       "line": 23
     },
     {
-      "key": "home.pharmacy.demo.script_3",
-      "default": "R. Iyer",
+      "key": "home.pharmacy.demo.script_3_id",
+      "default": "#9049",
       "type": "text",
       "route": "/",
       "file": "components/home/Pharmacy.tsx",
@@ -1082,16 +1082,16 @@
       "line": 26
     },
     {
-      "key": "home.provisioning.phase_1.t",
-      "default": "T+0",
+      "key": "home.provisioning.phase_1.k",
+      "default": "Tenant provisioned",
       "type": "text",
       "route": "/",
       "file": "components/home/ProvisioningSection.tsx",
       "line": 26
     },
     {
-      "key": "home.provisioning.phase_1.k",
-      "default": "Tenant provisioned",
+      "key": "home.provisioning.phase_1.t",
+      "default": "T+0",
       "type": "text",
       "route": "/",
       "file": "components/home/ProvisioningSection.tsx",
@@ -1162,16 +1162,16 @@
       "line": 27
     },
     {
-      "key": "home.provisioning.phase_2.t",
-      "default": "T+4",
+      "key": "home.provisioning.phase_2.k",
+      "default": "Configured",
       "type": "text",
       "route": "/",
       "file": "components/home/ProvisioningSection.tsx",
       "line": 27
     },
     {
-      "key": "home.provisioning.phase_2.k",
-      "default": "Configured",
+      "key": "home.provisioning.phase_2.t",
+      "default": "T+4",
       "type": "text",
       "route": "/",
       "file": "components/home/ProvisioningSection.tsx",
@@ -1226,16 +1226,16 @@
       "line": 28
     },
     {
-      "key": "home.provisioning.phase_3.t",
-      "default": "T+8",
+      "key": "home.provisioning.phase_3.k",
+      "default": "Staff trained",
       "type": "text",
       "route": "/",
       "file": "components/home/ProvisioningSection.tsx",
       "line": 28
     },
     {
-      "key": "home.provisioning.phase_3.k",
-      "default": "Staff trained",
+      "key": "home.provisioning.phase_3.t",
+      "default": "T+8",
       "type": "text",
       "route": "/",
       "file": "components/home/ProvisioningSection.tsx",
@@ -1298,16 +1298,16 @@
       "line": 29
     },
     {
-      "key": "home.provisioning.phase_4.t",
-      "default": "LIVE",
+      "key": "home.provisioning.phase_4.k",
+      "default": "First patient",
       "type": "text",
       "route": "/",
       "file": "components/home/ProvisioningSection.tsx",
       "line": 29
     },
     {
-      "key": "home.provisioning.phase_4.k",
-      "default": "First patient",
+      "key": "home.provisioning.phase_4.t",
+      "default": "LIVE",
       "type": "text",
       "route": "/",
       "file": "components/home/ProvisioningSection.tsx",
@@ -2002,16 +2002,16 @@
       "line": 49
     },
     {
-      "key": "home.pharmacy.step_1.n",
-      "default": "01",
+      "key": "home.pharmacy.step_1.k",
+      "default": "Intake",
       "type": "text",
       "route": "/",
       "file": "components/home/Pharmacy.tsx",
       "line": 49
     },
     {
-      "key": "home.pharmacy.step_1.k",
-      "default": "Intake",
+      "key": "home.pharmacy.step_1.n",
+      "default": "01",
       "type": "text",
       "route": "/",
       "file": "components/home/Pharmacy.tsx",
@@ -2034,16 +2034,16 @@
       "line": 50
     },
     {
-      "key": "home.pharmacy.step_2.n",
-      "default": "02",
+      "key": "home.pharmacy.step_2.k",
+      "default": "Verification",
       "type": "text",
       "route": "/",
       "file": "components/home/Pharmacy.tsx",
       "line": 50
     },
     {
-      "key": "home.pharmacy.step_2.k",
-      "default": "Verification",
+      "key": "home.pharmacy.step_2.n",
+      "default": "02",
       "type": "text",
       "route": "/",
       "file": "components/home/Pharmacy.tsx",
@@ -2066,16 +2066,16 @@
       "line": 51
     },
     {
-      "key": "home.pharmacy.step_3.n",
-      "default": "03",
+      "key": "home.pharmacy.step_3.k",
+      "default": "Inventory",
       "type": "text",
       "route": "/",
       "file": "components/home/Pharmacy.tsx",
       "line": 51
     },
     {
-      "key": "home.pharmacy.step_3.k",
-      "default": "Inventory",
+      "key": "home.pharmacy.step_3.n",
+      "default": "03",
       "type": "text",
       "route": "/",
       "file": "components/home/Pharmacy.tsx",
@@ -2098,16 +2098,16 @@
       "line": 52
     },
     {
-      "key": "home.pharmacy.step_4.n",
-      "default": "04",
+      "key": "home.pharmacy.step_4.k",
+      "default": "Dispensing",
       "type": "text",
       "route": "/",
       "file": "components/home/Pharmacy.tsx",
       "line": 52
     },
     {
-      "key": "home.pharmacy.step_4.k",
-      "default": "Dispensing",
+      "key": "home.pharmacy.step_4.n",
+      "default": "04",
       "type": "text",
       "route": "/",
       "file": "components/home/Pharmacy.tsx",
@@ -2122,16 +2122,16 @@
       "line": 52
     },
     {
-      "key": "home.pharmacy.step_5.n",
-      "default": "05",
+      "key": "home.pharmacy.step_5.k",
+      "default": "Billing",
       "type": "text",
       "route": "/",
       "file": "components/home/Pharmacy.tsx",
       "line": 53
     },
     {
-      "key": "home.pharmacy.step_5.k",
-      "default": "Billing",
+      "key": "home.pharmacy.step_5.n",
+      "default": "05",
       "type": "text",
       "route": "/",
       "file": "components/home/Pharmacy.tsx",
@@ -2514,14 +2514,6 @@
       "line": 173
     },
     {
-      "key": "home.pharmacy.demo.counter_1.v",
-      "default": "94",
-      "type": "text",
-      "route": "/",
-      "file": "components/home/Pharmacy.tsx",
-      "line": 176
-    },
-    {
       "key": "home.pharmacy.demo.counter_1.k",
       "default": "DISPENSED",
       "type": "text",
@@ -2530,12 +2522,12 @@
       "line": 176
     },
     {
-      "key": "home.pharmacy.demo.counter_2.v",
-      "default": "12",
+      "key": "home.pharmacy.demo.counter_1.v",
+      "default": "94",
       "type": "text",
       "route": "/",
       "file": "components/home/Pharmacy.tsx",
-      "line": 177
+      "line": 176
     },
     {
       "key": "home.pharmacy.demo.counter_2.k",
@@ -2546,12 +2538,12 @@
       "line": 177
     },
     {
-      "key": "home.pharmacy.demo.counter_3.v",
-      "default": "3",
+      "key": "home.pharmacy.demo.counter_2.v",
+      "default": "12",
       "type": "text",
       "route": "/",
       "file": "components/home/Pharmacy.tsx",
-      "line": 178
+      "line": 177
     },
     {
       "key": "home.pharmacy.demo.counter_3.k",
@@ -2562,16 +2554,24 @@
       "line": 178
     },
     {
-      "key": "home.pharmacy.demo.counter_4.v",
-      "default": "₹38K",
+      "key": "home.pharmacy.demo.counter_3.v",
+      "default": "3",
+      "type": "text",
+      "route": "/",
+      "file": "components/home/Pharmacy.tsx",
+      "line": 178
+    },
+    {
+      "key": "home.pharmacy.demo.counter_4.k",
+      "default": "BILLED",
       "type": "text",
       "route": "/",
       "file": "components/home/Pharmacy.tsx",
       "line": 179
     },
     {
-      "key": "home.pharmacy.demo.counter_4.k",
-      "default": "BILLED",
+      "key": "home.pharmacy.demo.counter_4.v",
+      "default": "₹38K",
       "type": "text",
       "route": "/",
       "file": "components/home/Pharmacy.tsx",
@@ -2914,14 +2914,6 @@
       "line": 51
     },
     {
-      "key": "access.doctor.panel.1.value",
-      "default": "3",
-      "type": "text",
-      "route": "/access/doctor",
-      "file": "app/access/doctor/page.tsx",
-      "line": 54
-    },
-    {
       "key": "access.doctor.panel.1.label",
       "default": "IN QUEUE",
       "type": "text",
@@ -2930,12 +2922,12 @@
       "line": 54
     },
     {
-      "key": "access.doctor.panel.2.value",
-      "default": "5",
+      "key": "access.doctor.panel.1.value",
+      "default": "3",
       "type": "text",
       "route": "/access/doctor",
       "file": "app/access/doctor/page.tsx",
-      "line": 55
+      "line": 54
     },
     {
       "key": "access.doctor.panel.2.label",
@@ -2946,16 +2938,24 @@
       "line": 55
     },
     {
-      "key": "access.doctor.panel.3.value",
-      "default": "03",
+      "key": "access.doctor.panel.2.value",
+      "default": "5",
+      "type": "text",
+      "route": "/access/doctor",
+      "file": "app/access/doctor/page.tsx",
+      "line": 55
+    },
+    {
+      "key": "access.doctor.panel.3.label",
+      "default": "ROOM",
       "type": "text",
       "route": "/access/doctor",
       "file": "app/access/doctor/page.tsx",
       "line": 56
     },
     {
-      "key": "access.doctor.panel.3.label",
-      "default": "ROOM",
+      "key": "access.doctor.panel.3.value",
+      "default": "03",
       "type": "text",
       "route": "/access/doctor",
       "file": "app/access/doctor/page.tsx",
@@ -3098,14 +3098,6 @@
       "line": 52
     },
     {
-      "key": "access.hospital.panel.1.value",
-      "default": "127",
-      "type": "text",
-      "route": "/access/hospital",
-      "file": "app/access/hospital/page.tsx",
-      "line": 55
-    },
-    {
       "key": "access.hospital.panel.1.label",
       "default": "ADMITTED",
       "type": "text",
@@ -3114,12 +3106,12 @@
       "line": 55
     },
     {
-      "key": "access.hospital.panel.2.value",
-      "default": "23",
+      "key": "access.hospital.panel.1.value",
+      "default": "127",
       "type": "text",
       "route": "/access/hospital",
       "file": "app/access/hospital/page.tsx",
-      "line": 56
+      "line": 55
     },
     {
       "key": "access.hospital.panel.2.label",
@@ -3130,16 +3122,24 @@
       "line": 56
     },
     {
-      "key": "access.hospital.panel.3.value",
-      "default": "8",
+      "key": "access.hospital.panel.2.value",
+      "default": "23",
+      "type": "text",
+      "route": "/access/hospital",
+      "file": "app/access/hospital/page.tsx",
+      "line": 56
+    },
+    {
+      "key": "access.hospital.panel.3.label",
+      "default": "IN SURGERY",
       "type": "text",
       "route": "/access/hospital",
       "file": "app/access/hospital/page.tsx",
       "line": 57
     },
     {
-      "key": "access.hospital.panel.3.label",
-      "default": "IN SURGERY",
+      "key": "access.hospital.panel.3.value",
+      "default": "8",
       "type": "text",
       "route": "/access/hospital",
       "file": "app/access/hospital/page.tsx",
@@ -3266,14 +3266,6 @@
       "line": 46
     },
     {
-      "key": "access.patient.panel.1.value",
-      "default": "1",
-      "type": "text",
-      "route": "/access/patient",
-      "file": "app/access/patient/page.tsx",
-      "line": 49
-    },
-    {
       "key": "access.patient.panel.1.label",
       "default": "IDENTITY",
       "type": "text",
@@ -3282,12 +3274,12 @@
       "line": 49
     },
     {
-      "key": "access.patient.panel.2.value",
-      "default": "∞",
+      "key": "access.patient.panel.1.value",
+      "default": "1",
       "type": "text",
       "route": "/access/patient",
       "file": "app/access/patient/page.tsx",
-      "line": 50
+      "line": 49
     },
     {
       "key": "access.patient.panel.2.label",
@@ -3298,16 +3290,24 @@
       "line": 50
     },
     {
-      "key": "access.patient.panel.3.value",
-      "default": "0",
+      "key": "access.patient.panel.2.value",
+      "default": "∞",
+      "type": "text",
+      "route": "/access/patient",
+      "file": "app/access/patient/page.tsx",
+      "line": 50
+    },
+    {
+      "key": "access.patient.panel.3.label",
+      "default": "FORMS",
       "type": "text",
       "route": "/access/patient",
       "file": "app/access/patient/page.tsx",
       "line": 51
     },
     {
-      "key": "access.patient.panel.3.label",
-      "default": "FORMS",
+      "key": "access.patient.panel.3.value",
+      "default": "0",
       "type": "text",
       "route": "/access/patient",
       "file": "app/access/patient/page.tsx",
@@ -3466,14 +3466,6 @@
       "line": 57
     },
     {
-      "key": "access.pharmacy.panel.1.value",
-      "default": "12",
-      "type": "text",
-      "route": "/access/pharmacy",
-      "file": "app/access/pharmacy/page.tsx",
-      "line": 60
-    },
-    {
       "key": "access.pharmacy.panel.1.label",
       "default": "TO PULL",
       "type": "text",
@@ -3482,12 +3474,12 @@
       "line": 60
     },
     {
-      "key": "access.pharmacy.panel.2.value",
-      "default": "94",
+      "key": "access.pharmacy.panel.1.value",
+      "default": "12",
       "type": "text",
       "route": "/access/pharmacy",
       "file": "app/access/pharmacy/page.tsx",
-      "line": 61
+      "line": 60
     },
     {
       "key": "access.pharmacy.panel.2.label",
@@ -3498,16 +3490,24 @@
       "line": 61
     },
     {
-      "key": "access.pharmacy.panel.3.value",
-      "default": "3",
+      "key": "access.pharmacy.panel.2.value",
+      "default": "94",
+      "type": "text",
+      "route": "/access/pharmacy",
+      "file": "app/access/pharmacy/page.tsx",
+      "line": 61
+    },
+    {
+      "key": "access.pharmacy.panel.3.label",
+      "default": "SUBSTITUTES",
       "type": "text",
       "route": "/access/pharmacy",
       "file": "app/access/pharmacy/page.tsx",
       "line": 62
     },
     {
-      "key": "access.pharmacy.panel.3.label",
-      "default": "SUBSTITUTES",
+      "key": "access.pharmacy.panel.3.value",
+      "default": "3",
       "type": "text",
       "route": "/access/pharmacy",
       "file": "app/access/pharmacy/page.tsx",
@@ -12354,24 +12354,8 @@
       "line": 59
     },
     {
-      "key": "platform.hq.demo.tenant_1.n",
-      "default": "City Hospital",
-      "type": "text",
-      "route": "global",
-      "file": "components/home/ControlPlane.tsx",
-      "line": 8
-    },
-    {
       "key": "platform.hq.demo.tenant_1.c",
       "default": "HOSP-RJK-04421",
-      "type": "text",
-      "route": "global",
-      "file": "components/home/ControlPlane.tsx",
-      "line": 8
-    },
-    {
-      "key": "platform.hq.demo.tenant_1.s",
-      "default": "Live",
       "type": "text",
       "route": "global",
       "file": "components/home/ControlPlane.tsx",
@@ -12386,24 +12370,24 @@
       "line": 8
     },
     {
-      "key": "platform.hq.demo.tenant_2.n",
-      "default": "Sterling Multispeciality",
+      "key": "platform.hq.demo.tenant_1.n",
+      "default": "City Hospital",
       "type": "text",
       "route": "global",
       "file": "components/home/ControlPlane.tsx",
-      "line": 9
+      "line": 8
+    },
+    {
+      "key": "platform.hq.demo.tenant_1.s",
+      "default": "Live",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 8
     },
     {
       "key": "platform.hq.demo.tenant_2.c",
       "default": "HOSP-AMD-01188",
-      "type": "text",
-      "route": "global",
-      "file": "components/home/ControlPlane.tsx",
-      "line": 9
-    },
-    {
-      "key": "platform.hq.demo.tenant_2.s",
-      "default": "Live",
       "type": "text",
       "route": "global",
       "file": "components/home/ControlPlane.tsx",
@@ -12418,6 +12402,22 @@
       "line": 9
     },
     {
+      "key": "platform.hq.demo.tenant_2.n",
+      "default": "Sterling Multispeciality",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 9
+    },
+    {
+      "key": "platform.hq.demo.tenant_2.s",
+      "default": "Live",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 9
+    },
+    {
       "key": "platform.roles.surface_1.code",
       "default": "APP",
       "type": "text",
@@ -12426,24 +12426,8 @@
       "line": 9
     },
     {
-      "key": "platform.hq.demo.tenant_3.n",
-      "default": "Aarogya Clinic Network",
-      "type": "text",
-      "route": "global",
-      "file": "components/home/ControlPlane.tsx",
-      "line": 10
-    },
-    {
       "key": "platform.hq.demo.tenant_3.c",
       "default": "HOSP-SUR-07734",
-      "type": "text",
-      "route": "global",
-      "file": "components/home/ControlPlane.tsx",
-      "line": 10
-    },
-    {
-      "key": "platform.hq.demo.tenant_3.s",
-      "default": "Provisioning",
       "type": "text",
       "route": "global",
       "file": "components/home/ControlPlane.tsx",
@@ -12458,20 +12442,28 @@
       "line": 10
     },
     {
+      "key": "platform.hq.demo.tenant_3.n",
+      "default": "Aarogya Clinic Network",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 10
+    },
+    {
+      "key": "platform.hq.demo.tenant_3.s",
+      "default": "Provisioning",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 10
+    },
+    {
       "key": "platform.roles.surface_1.name",
       "default": "ApneDoctors",
       "type": "text",
       "route": "global",
       "file": "components/home/Roles.tsx",
       "line": 10
-    },
-    {
-      "key": "platform.hq.demo.tenant_4.n",
-      "default": "Vatsalya Womens",
-      "type": "text",
-      "route": "global",
-      "file": "components/home/ControlPlane.tsx",
-      "line": 11
     },
     {
       "key": "platform.hq.demo.tenant_4.c",
@@ -12482,16 +12474,24 @@
       "line": 11
     },
     {
-      "key": "platform.hq.demo.tenant_4.s",
-      "default": "Config review",
+      "key": "platform.hq.demo.tenant_4.m",
+      "default": "5 modules",
       "type": "text",
       "route": "global",
       "file": "components/home/ControlPlane.tsx",
       "line": 11
     },
     {
-      "key": "platform.hq.demo.tenant_4.m",
-      "default": "5 modules",
+      "key": "platform.hq.demo.tenant_4.n",
+      "default": "Vatsalya Womens",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 11
+    },
+    {
+      "key": "platform.hq.demo.tenant_4.s",
+      "default": "Config review",
       "type": "text",
       "route": "global",
       "file": "components/home/ControlPlane.tsx",
@@ -12586,6 +12586,14 @@
       "line": 14
     },
     {
+      "key": "global.nav.signin",
+      "default": "Sign in",
+      "type": "text",
+      "route": "global",
+      "file": "components/NavServer.tsx",
+      "line": 15
+    },
+    {
       "key": "platform.hq.demo.provisioning_1",
       "default": "Requirements captured",
       "type": "text",
@@ -12626,19 +12634,19 @@
       "line": 15
     },
     {
-      "key": "global.nav.signin",
-      "default": "Sign in",
-      "type": "text",
-      "route": "global",
-      "file": "components/NavServer.tsx",
-      "line": 15
-    },
-    {
       "key": "not_found.eyebrow",
       "default": "404 · NO ROUTE",
       "type": "text",
       "route": "global",
       "file": "app/not-found.tsx",
+      "line": 16
+    },
+    {
+      "key": "global.nav.talk",
+      "default": "Talk to us",
+      "type": "text",
+      "route": "global",
+      "file": "components/NavServer.tsx",
       "line": 16
     },
     {
@@ -12698,12 +12706,12 @@
       "line": 16
     },
     {
-      "key": "global.nav.talk",
-      "default": "Talk to us",
+      "key": "global.nav.menu",
+      "default": "Menu",
       "type": "text",
       "route": "global",
       "file": "components/NavServer.tsx",
-      "line": 16
+      "line": 17
     },
     {
       "key": "global.closing.access_title",
@@ -12730,12 +12738,12 @@
       "line": 17
     },
     {
-      "key": "global.nav.menu",
-      "default": "Menu",
+      "key": "global.nav.overview",
+      "default": "Overview",
       "type": "text",
       "route": "global",
       "file": "components/NavServer.tsx",
-      "line": 17
+      "line": 18
     },
     {
       "key": "global.closing.access_title_drop",
@@ -12762,19 +12770,19 @@
       "line": 18
     },
     {
-      "key": "global.nav.overview",
-      "default": "Overview",
-      "type": "text",
-      "route": "global",
-      "file": "components/NavServer.tsx",
-      "line": 18
-    },
-    {
       "key": "not_found.title",
       "default": "This page is not",
       "type": "text",
       "route": "global",
       "file": "app/not-found.tsx",
+      "line": 19
+    },
+    {
+      "key": "global.nav.access_heading",
+      "default": "Sign in as",
+      "type": "text",
+      "route": "global",
+      "file": "components/NavServer.tsx",
       "line": 19
     },
     {
@@ -12794,14 +12802,6 @@
       "line": 19
     },
     {
-      "key": "global.nav.access_heading",
-      "default": "Sign in as",
-      "type": "text",
-      "route": "global",
-      "file": "components/NavServer.tsx",
-      "line": 19
-    },
-    {
       "key": "platform.hq.demo.provisioning_6",
       "default": "Go live",
       "type": "text",
@@ -12810,8 +12810,8 @@
       "line": 20
     },
     {
-      "key": "platform.os.demo.kpi_1.v",
-      "default": "127",
+      "key": "platform.os.demo.kpi_1.d",
+      "default": "+8 today",
       "type": "text",
       "route": "global",
       "file": "components/home/HospitalOS.tsx",
@@ -12826,8 +12826,8 @@
       "line": 20
     },
     {
-      "key": "platform.os.demo.kpi_1.d",
-      "default": "+8 today",
+      "key": "platform.os.demo.kpi_1.v",
+      "default": "127",
       "type": "text",
       "route": "global",
       "file": "components/home/HospitalOS.tsx",
@@ -12842,8 +12842,8 @@
       "line": 21
     },
     {
-      "key": "platform.os.demo.kpi_2.v",
-      "default": "23",
+      "key": "platform.os.demo.kpi_2.d",
+      "default": "avg 14 min",
       "type": "text",
       "route": "global",
       "file": "components/home/HospitalOS.tsx",
@@ -12858,8 +12858,8 @@
       "line": 21
     },
     {
-      "key": "platform.os.demo.kpi_2.d",
-      "default": "avg 14 min",
+      "key": "platform.os.demo.kpi_2.v",
+      "default": "23",
       "type": "text",
       "route": "global",
       "file": "components/home/HospitalOS.tsx",
@@ -12874,8 +12874,8 @@
       "line": 22
     },
     {
-      "key": "platform.os.demo.kpi_3.v",
-      "default": "8",
+      "key": "platform.os.demo.kpi_3.d",
+      "default": "2 theatres",
       "type": "text",
       "route": "global",
       "file": "components/home/HospitalOS.tsx",
@@ -12890,8 +12890,8 @@
       "line": 22
     },
     {
-      "key": "platform.os.demo.kpi_3.d",
-      "default": "2 theatres",
+      "key": "platform.os.demo.kpi_3.v",
+      "default": "8",
       "type": "text",
       "route": "global",
       "file": "components/home/HospitalOS.tsx",
@@ -12906,8 +12906,8 @@
       "line": 23
     },
     {
-      "key": "platform.os.demo.kpi_4.v",
-      "default": "94%",
+      "key": "platform.os.demo.kpi_4.d",
+      "default": "+3.1% wk",
       "type": "text",
       "route": "global",
       "file": "components/home/HospitalOS.tsx",
@@ -12922,8 +12922,8 @@
       "line": 23
     },
     {
-      "key": "platform.os.demo.kpi_4.d",
-      "default": "+3.1% wk",
+      "key": "platform.os.demo.kpi_4.v",
+      "default": "94%",
       "type": "text",
       "route": "global",
       "file": "components/home/HospitalOS.tsx",
@@ -12946,14 +12946,6 @@
       "line": 24
     },
     {
-      "key": "platform.hq.demo.stat_1.v",
-      "default": "99.9%",
-      "type": "text",
-      "route": "global",
-      "file": "components/home/ControlPlane.tsx",
-      "line": 24
-    },
-    {
       "key": "platform.hq.demo.stat_1.k",
       "default": "PLATFORM UPTIME",
       "type": "text",
@@ -12962,8 +12954,16 @@
       "line": 24
     },
     {
-      "key": "platform.os.demo.kpi_5.v",
-      "default": "₹47K",
+      "key": "platform.hq.demo.stat_1.v",
+      "default": "99.9%",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 24
+    },
+    {
+      "key": "platform.os.demo.kpi_5.d",
+      "default": "demo value",
       "type": "text",
       "route": "global",
       "file": "components/home/HospitalOS.tsx",
@@ -12978,8 +12978,8 @@
       "line": 24
     },
     {
-      "key": "platform.os.demo.kpi_5.d",
-      "default": "demo value",
+      "key": "platform.os.demo.kpi_5.v",
+      "default": "₹47K",
       "type": "text",
       "route": "global",
       "file": "components/home/HospitalOS.tsx",
@@ -13010,14 +13010,6 @@
       "line": 25
     },
     {
-      "key": "platform.hq.demo.stat_2.v",
-      "default": "02",
-      "type": "text",
-      "route": "global",
-      "file": "components/home/ControlPlane.tsx",
-      "line": 25
-    },
-    {
       "key": "platform.hq.demo.stat_2.k",
       "default": "OPEN INCIDENTS",
       "type": "text",
@@ -13026,8 +13018,16 @@
       "line": 25
     },
     {
-      "key": "platform.os.demo.kpi_6.v",
+      "key": "platform.hq.demo.stat_2.v",
       "default": "02",
+      "type": "text",
+      "route": "global",
+      "file": "components/home/ControlPlane.tsx",
+      "line": 25
+    },
+    {
+      "key": "platform.os.demo.kpi_6.d",
+      "default": "stock + one no-show",
       "type": "text",
       "route": "global",
       "file": "components/home/HospitalOS.tsx",
@@ -13042,8 +13042,8 @@
       "line": 25
     },
     {
-      "key": "platform.os.demo.kpi_6.d",
-      "default": "stock + one no-show",
+      "key": "platform.os.demo.kpi_6.v",
+      "default": "02",
       "type": "text",
       "route": "global",
       "file": "components/home/HospitalOS.tsx",
@@ -13058,16 +13058,16 @@
       "line": 25
     },
     {
-      "key": "platform.hq.demo.stat_3.v",
-      "default": "1.2M",
+      "key": "platform.hq.demo.stat_3.k",
+      "default": "EVENTS TODAY",
       "type": "text",
       "route": "global",
       "file": "components/home/ControlPlane.tsx",
       "line": 26
     },
     {
-      "key": "platform.hq.demo.stat_3.k",
-      "default": "EVENTS TODAY",
+      "key": "platform.hq.demo.stat_3.v",
+      "default": "1.2M",
       "type": "text",
       "route": "global",
       "file": "components/home/ControlPlane.tsx",
@@ -14350,6 +14350,12 @@
       "line": 16
     },
     {
+      "name": "nav",
+      "route": "global",
+      "file": "components/NavServer.tsx",
+      "line": 8
+    },
+    {
       "name": "careSequence",
       "route": "global",
       "file": "components/home/CareFlowSection.tsx",
@@ -14365,12 +14371,6 @@
       "name": "partners",
       "route": "global",
       "file": "components/home/PartnersSection.tsx",
-      "line": 8
-    },
-    {
-      "name": "nav",
-      "route": "global",
-      "file": "components/NavServer.tsx",
       "line": 8
     },
     {
