@@ -19,7 +19,10 @@
       "permanent": true
     },
     { "source": "/login", "destination": "/access/", "permanent": true },
-    { "source": "/signin", "destination": "/access/", "permanent": true }
+    { "source": "/signin", "destination": "/access/", "permanent": true },
+    { "source": "/privacy.html", "destination": "/privacy", "permanent": true },
+    { "source": "/terms.html", "destination": "/terms", "permanent": true },
+    { "source": "/delete-account.html", "destination": "/delete-account", "permanent": true }
   ],
   "headers": [
     {
