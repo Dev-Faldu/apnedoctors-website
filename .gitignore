@@ -42,3 +42,6 @@ Thumbs.db
 
 # pre-Phase-2 build snapshot for text-identity checks
 /out-before
+
+# the built site (Vercel builds it)
+web/out/
