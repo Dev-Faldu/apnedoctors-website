@@ -28,7 +28,17 @@
       "permanent": true
     },
     {
+      "source": "/legal/privacy/",
+      "destination": "/privacy/",
+      "permanent": true
+    },
+    {
       "source": "/legal/terms",
+      "destination": "/terms/",
+      "permanent": true
+    },
+    {
+      "source": "/legal/terms/",
       "destination": "/terms/",
       "permanent": true
     },
@@ -38,7 +48,17 @@
       "permanent": true
     },
     {
+      "source": "/company/about/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
       "source": "/company/team",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/company/team/",
       "destination": "/about/",
       "permanent": true
     },
@@ -48,7 +68,17 @@
       "permanent": true
     },
     {
+      "source": "/company/careers/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
       "source": "/company/contact",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/company/contact/",
       "destination": "/about/",
       "permanent": true
     },
@@ -58,7 +88,17 @@
       "permanent": true
     },
     {
+      "source": "/contact/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
       "source": "/company/security",
+      "destination": "/safety/",
+      "permanent": true
+    },
+    {
+      "source": "/company/security/",
       "destination": "/safety/",
       "permanent": true
     },
@@ -68,7 +108,17 @@
       "permanent": true
     },
     {
+      "source": "/security/",
+      "destination": "/safety/",
+      "permanent": true
+    },
+    {
       "source": "/pharmacy",
+      "destination": "/partners/",
+      "permanent": true
+    },
+    {
+      "source": "/pharmacy/",
       "destination": "/partners/",
       "permanent": true
     },
@@ -78,7 +128,17 @@
       "permanent": true
     },
     {
+      "source": "/doctors/join/",
+      "destination": "/doctors/",
+      "permanent": true
+    },
+    {
       "source": "/hospitals/onboarding",
+      "destination": "/hospitals/",
+      "permanent": true
+    },
+    {
+      "source": "/hospitals/onboarding/",
       "destination": "/hospitals/",
       "permanent": true
     },
@@ -88,7 +148,17 @@
       "permanent": true
     },
     {
+      "source": "/patients/qr-check-in/",
+      "destination": "/patients/",
+      "permanent": true
+    },
+    {
       "source": "/platform/patient-app",
+      "destination": "/patients/",
+      "permanent": true
+    },
+    {
+      "source": "/platform/patient-app/",
       "destination": "/patients/",
       "permanent": true
     },
@@ -98,7 +168,17 @@
       "permanent": true
     },
     {
+      "source": "/platform/doctor-console/",
+      "destination": "/doctors/",
+      "permanent": true
+    },
+    {
       "source": "/platform/apnedoc",
+      "destination": "/doctors/",
+      "permanent": true
+    },
+    {
+      "source": "/platform/apnedoc/",
       "destination": "/doctors/",
       "permanent": true
     },
@@ -108,7 +188,17 @@
       "permanent": true
     },
     {
+      "source": "/platform/apnemeds/",
+      "destination": "/partners/",
+      "permanent": true
+    },
+    {
       "source": "/platform/os",
+      "destination": "/hospitals/",
+      "permanent": true
+    },
+    {
+      "source": "/platform/os/",
       "destination": "/hospitals/",
       "permanent": true
     },
@@ -118,7 +208,17 @@
       "permanent": true
     },
     {
+      "source": "/platform/hq/",
+      "destination": "/hospitals/",
+      "permanent": true
+    },
+    {
       "source": "/platform/architecture",
+      "destination": "/safety/",
+      "permanent": true
+    },
+    {
+      "source": "/platform/architecture/",
       "destination": "/safety/",
       "permanent": true
     },
@@ -128,7 +228,17 @@
       "permanent": true
     },
     {
+      "source": "/platform/ai/",
+      "destination": "/patients/",
+      "permanent": true
+    },
+    {
       "source": "/platform",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/platform/",
       "destination": "/",
       "permanent": true
     },
@@ -143,12 +253,27 @@
       "permanent": true
     },
     {
+      "source": "/access/",
+      "destination": "/download/",
+      "permanent": true
+    },
+    {
       "source": "/login",
       "destination": "/download/",
       "permanent": true
     },
     {
+      "source": "/login/",
+      "destination": "/download/",
+      "permanent": true
+    },
+    {
       "source": "/signin",
+      "destination": "/download/",
+      "permanent": true
+    },
+    {
+      "source": "/signin/",
       "destination": "/download/",
       "permanent": true
     },
@@ -163,7 +288,17 @@
       "permanent": true
     },
     {
+      "source": "/thanks/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/offline",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/offline/",
       "destination": "/",
       "permanent": true
     },
@@ -174,6 +309,11 @@
     },
     {
       "source": "/admin",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/admin/",
       "destination": "/",
       "permanent": true
     }
