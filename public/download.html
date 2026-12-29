@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Download ApneDoctors for Android</title>
+<meta name="description" content="Download the ApneDoctors app for Android, free, and how to install it.">
+<style>
+  body { margin: 0; background: #ffffff; color: #17161a; font: 17px/1.6 -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 32px; line-height: 1.2; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 32px 0 8px; }
+  .meta { color: #5c5a63; margin: 0 0 24px; }
+  .button { display: inline-block; background: #17161a; color: #ffffff; text-decoration: none; font-weight: 700;
+    padding: 14px 28px; border-radius: 999px; }
+  a { color: #17161a; }
+  [hidden] { display: none; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #0e0e10; color: #f2f1f4; }
+    .meta { color: #a9a7b0; }
+    a { color: #f2f1f4; }
+    .button { background: #f2f1f4; color: #0e0e10; }
+  }
+</style>
+</head>
+<body>
+<main>
+<h1>ApneDoctors for Android</h1>
+<p class="meta" id="state">Checking for the newest version…</p>
+<p id="get" hidden><a class="button" href="https://github.com/Dev-Faldu/apnedoctors_app/releases/latest/download/ApneDoctors.apk">Download for Android</a></p>
+<p id="soon" hidden>The Android download opens soon. This page shows it here as soon as it's ready.</p>
+<h2>How to install it</h2>
+<ol>
+  <li>Open this page on your Android phone and tap Download.</li>
+  <li>Open ApneDoctors.apk. If your phone asks, allow your browser to install apps.</li>
+  <li>Open ApneDoctors and sign in.</li>
+</ol>
+<p>It's free. It isn't on Google Play yet, so your phone may say it's from an unknown source. Download it only from this page.</p>
+<p>iPhone: coming later.</p>
+<h2>In an emergency</h2>
+<p>Call 112. To talk to someone now, call Tele-MANAS on 14416.</p>
+<p><a href="/privacy">Privacy notice</a> · <a href="/terms">Terms of use</a> · <a href="/delete-account">Delete your account</a></p>
+</main>
+<script>
+  fetch("https://api.github.com/repos/Dev-Faldu/apnedoctors_app/releases/latest")
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (rel) {
+      var ok = rel && (rel.assets || []).some(function (a) { return a.name === "ApneDoctors.apk"; });
+      document.getElementById(ok ? "get" : "soon").hidden = false;
+      document.getElementById("state").textContent = ok ? "Version " + rel.tag_name.replace(/^v/, "") + " · free" : "Free";
+    })
+    .catch(function () {
+      document.getElementById("get").hidden = false;
+      document.getElementById("state").textContent = "Free";
+    });
+</script>
+</body>
+</html>
